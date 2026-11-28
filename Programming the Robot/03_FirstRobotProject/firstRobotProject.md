@@ -23,15 +23,16 @@ for.
 
 ## Step 1. Make a folder for your project
 
-1. In VS Code, in the **Explorer** (top icon on the left), make sure the
-   `UserChallenges` folder exists. If not, create it in the repository root.
+1. In VS Code, in the **Explorer** (top icon on the left), navigate to the
+   `Programming the Robot` folder and find the `UserChallenges` subfolder.
+   If `UserChallenges` doesn't exist, create it there.
 2. Inside `UserChallenges`, create a new folder named after yourself (for example,
    `donn`).
 3. Open a terminal (**Terminal --> New Terminal**) and move into that
    folder with `cd`:
 
    ```powershell
-   cd UserChallenges/donn
+   cd "Programming the Robot/UserChallenges/donn"
    ```
 
    (Replace `donn` with your name.)

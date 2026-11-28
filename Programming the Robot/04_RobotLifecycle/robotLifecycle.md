@@ -53,7 +53,7 @@ When a mode changes, WPILib calls the old mode's exit method, then the new mode'
 
 ***
 ## Activity A. See it for yourself
-1. In your `UserChallenges/yourName/` folder, replace `robot.py` with this:
+1. In your `Programming the Robot/UserChallenges/yourName/` folder, replace `robot.py` with this:
 ```python
 import wpilib
 

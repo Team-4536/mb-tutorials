@@ -9,7 +9,7 @@ By the end you will be able to run the built-in robot tests, read the results, a
 
 ***
 ## Step 1. Add the built-in tests
-In your `UserChallenges/yourName/` folder:
+In your `Programming the Robot/UserChallenges/yourName/` folder:
 ```
 py -3.14 -m robotpy add-tests
 ```
