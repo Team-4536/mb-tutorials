@@ -1,4 +1,4 @@
-# import ntcore
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                # import ntcore
 # import wpilib
 
 # class MyRobot(wpilib.TimedRobot):
@@ -34,7 +34,8 @@ class MyRobot(wpilib.TimedRobot):
         self.loops += 1
 
     def disabledInit(self) -> None:
-        print("disabledInit  loops so far:", self.loops)
+        pass
+        # print("disabledInit  loops so far:", self.loops)
 
     def autonomousInit(self) -> None:
         print("autonomousInit  loops so far:", self.loops)
@@ -50,4 +51,4 @@ class MyRobot(wpilib.TimedRobot):
             print("teleopPeriodic is still running... loops:", self.loops)
 
     def teleopExit(self) -> None:
-        print("teleopExit  loops so far:", self.loops)
+        print("teleopExit  Loops Run:", self.loops)
