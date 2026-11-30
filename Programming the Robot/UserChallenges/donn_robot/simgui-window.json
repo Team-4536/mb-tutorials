@@ -19,26 +19,31 @@
     "###FMS": {
       "Collapsed": "0",
       "Pos": "10,1080",
-      "Size": "326,304"
+      "Size": "302,304"
     },
     "###Joysticks": {
       "Collapsed": "0",
-      "Pos": "529,970",
-      "Size": "1516,109"
+      "Pos": "616,769",
+      "Size": "1516,336"
+    },
+    "###Keyboard 0 Settings": {
+      "Collapsed": "0",
+      "Pos": "2079,107",
+      "Size": "300,983"
     },
     "###NetworkTables": {
       "Collapsed": "0",
-      "Pos": "500,554",
-      "Size": "1500,403"
+      "Pos": "488,134",
+      "Size": "1500,501"
     },
     "###NetworkTables Info": {
-      "Collapsed": "0",
-      "Pos": "500,260",
+      "Collapsed": "1",
+      "Pos": "496,88",
       "Size": "1500,290"
     },
     "###Other Devices": {
       "Collapsed": "0",
-      "Pos": "1181,40",
+      "Pos": "1502,65",
       "Size": "500,1390"
     },
     "###System Joysticks": {
@@ -58,7 +63,7 @@
     },
     "Robot State": {
       "Collapsed": "0",
-      "Pos": "5,20",
+      "Pos": "6,47",
       "Size": "175,188"
     }
   }

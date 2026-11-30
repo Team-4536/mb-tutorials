@@ -80,7 +80,7 @@ py -3.14 -m robotpy sync
 
 1. It installs the exact RobotPy version (and any extra packages) **on your
    laptop**.
-2. It downloads the files the **Systemcore** will need, so you can deploy
+2. It downloads the files the **roboRIO** will need, so you can deploy
    later without internet.
 
 > Run `sync` again any time `pyproject.toml` changes and whenever you

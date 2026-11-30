@@ -1,5 +1,5 @@
-# 1. Laptop Setup for 2027 Robot Programming
-In this tutorial you will check the tools needed to write, test and simulate MinuteBots robot code for the 2027 Systemcore.
+# 1. Laptop Setup for 2026 Robot Programming
+In this tutorial you will check the tools needed to write, test and simulate MinuteBots robot code with RobotPy 2026.
 
 ## Goal
 By the end you will have Python, VS Code, Git and RobotPy installed, and you will have proved that they all work.
@@ -33,7 +33,7 @@ For this tutorial, use Python **3.14.x**. If the command is missing or prints a 
 1. On Windows, run the installer. **On the first screen, check "Add python.exe to PATH".**
 1. Close and reopen the terminal, then repeat the version check above.
 
-> **Why does the version matter?** RobotPy contains compiled libraries, so not every RobotPy release supports every Python release. RobotPy `2027.0.0a8` was tested here with Python 3.14.4; ask a mentor to confirm Python 3.14 is supported by the exact version the team has pinned. The Systemcore's Python is installed separately.
+> **Why does the version matter?** RobotPy contains compiled libraries, so not every RobotPy release supports every Python release. RobotPy `2026.2.2` was tested here with Python 3.14; ask a mentor to confirm Python 3.14 is supported by the exact version the team has pinned. The roboRIO's Python is installed separately when you deploy.
 
 ***
 ## Step 2. Install the Microsoft Visual C++ Redistributable (Windows only)
@@ -79,29 +79,29 @@ Look for **Visual Studio Code** in the Start menu, Applications folder or app la
 
 ***
 ## Step 5. Install RobotPy
-RobotPy is the set of Python packages that lets Python control an FRC robot. Install the **exact 2027 version approved by the team**; an unpinned `pip install robotpy` may install the latest stable version instead of the team's 2027 version. Ask a mentor for the version in the current team project's `pyproject.toml`.
+RobotPy is the set of Python packages that lets Python control an FRC robot. Install the **exact 2026 version approved by the team**; an unpinned `pip install robotpy` may install a different version than the team's. Ask a mentor for the version in the current team project's `pyproject.toml`.
 
 In VS Code, open a terminal with **Terminal --> New Terminal**. Upgrade pip and install the version your mentor gave you:
 
-**Windows** (replace `2027.0.0a8` with the team's exact version):
+**Windows** (replace `2026.2.2` with the team's exact version):
 ```
 py -3.14 -m pip install --upgrade pip
-py -3.14 -m pip install "robotpy==2027.0.0a8"
+py -3.14 -m pip install "robotpy==2026.2.2"
 ```
 
-**macOS** (replace `2027.0.0a8` with the team's exact version):
+**macOS** (replace `2026.2.2` with the team's exact version):
 ```
 python3 -m pip install --upgrade pip
-python3 -m pip install "robotpy==2027.0.0a8"
+python3 -m pip install "robotpy==2026.2.2"
 ```
 This downloads a lot of packages, so it can take a few minutes.
 
 **Linux:** Prefer a virtual environment rather than installing into the operating-system Python. On Ubuntu, install Python 3.14 and its venv support (`sudo apt install python3.14 python3.14-venv`), then run:
 ```
-python3 -m venv ~/robotpy-2027
-source ~/robotpy-2027/bin/activate
+python3 -m venv ~/robotpy-2026
+source ~/robotpy-2026/bin/activate
 python -m pip install --upgrade pip
-python -m pip install "robotpy==2027.0.0a8"
+python -m pip install "robotpy==2026.2.2"
 ```
 Use `python -m robotpy ...` while the environment is active. Activate it again in each new terminal.
 
@@ -129,16 +129,14 @@ You should see a list of commands that includes `init`, `sim`, `sync`, `test` an
 ## Step 6. Driver Station software
 You do not need a Driver Station to run the simulator.
 
-For the primary 2027 Systemcore path, install the **FIRST Driver Station** as described in [Tutorial 8](../08.2_DeployToSystemcore/deployToSystemcore.md). It supports Windows, macOS and Linux, but Linux may need extra input-device setup.
-
-The older NI **FRC Driver Station** is for roboRIO projects and runs only on Windows. Use it only for the optional [legacy roboRIO tutorial](../08_DeployToRobot/deployToRobot.md), and ask a mentor which season's FRC Game Tools to install.
+To drive the real robot in [Tutorial 8](../08_DeployToRobot/deployToRobot.md), you need the NI **FRC Driver Station**, which comes with the **2026 FRC Game Tools**. It runs only on Windows. Ask a mentor before installing it; team laptops usually already have it.
 
 ***
 ## Mac and Linux notes
 * Skip the Microsoft Visual C++ Redistributable step.
 * Use `python3` for RobotPy commands and confirm it is Python 3.14 before installing packages.
 * On Linux, install the matching Python 3.14 `pip` and `venv` packages if they are not included with Python. Do not mix packages from different Python versions.
-* The FIRST Driver Station supports macOS and Linux. Follow its current installation guide and ask a mentor for Linux input-device setup.
+* The FRC Driver Station runs only on Windows. You can write, test and simulate code on macOS or Linux, but use a Windows laptop to drive the real robot.
 
 ***
 ## Challenge
