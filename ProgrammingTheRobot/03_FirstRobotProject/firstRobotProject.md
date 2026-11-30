@@ -24,7 +24,7 @@ for.
 ## Step 1. Make a folder for your project
 
 1. In VS Code, in the **Explorer** (top icon on the left), navigate to the
-   `Programming the Robot` folder and find the `UserChallenges` subfolder.
+   `ProgrammingTheRobot` folder and find the `UserChallenges` subfolder.
    If `UserChallenges` doesn't exist, create it there.
 2. Inside `UserChallenges`, create a new folder named after yourself (for example,
    `donn`).
@@ -32,7 +32,7 @@ for.
    folder with `cd`:
 
    ```powershell
-   cd "Programming the Robot/UserChallenges/donn"
+   cd ProgrammingTheRobot/UserChallenges/donn
    ```
 
    (Replace `donn` with your name.)
