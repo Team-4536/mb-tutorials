@@ -14,29 +14,34 @@ In your `Programming the Robot/UserChallenges/yourName/` folder, replace `robot.
 ```python
 import ntcore
 import wpilib
-import wpilib_drivers
-
+import wpimath
 
 class MyRobot(wpilib.TimedRobot):
     def __init__(self) -> None:
         super().__init__()
-        self.controller = wpilib.Gamepad(0)
-        self.motor = wpilib_drivers.PWMSparkMax(0)
-        table = ntcore.NetworkTableInstance.get_default().get_table("Tutorial")
-        self.speed_publisher = table.get_double_topic("Motor Speed").publish()
+        self.controller = wpilib.XboxController(0)
+        self.motor = wpilib.PWMSparkMax(0)
+        table = ntcore.NetworkTableInstance.getDefault().getTable("Tutorial")
+        self.speed_publisher = table.getDoubleTopic("Motor Speed").publish()
 
-    def teleop_periodic(self) -> None:
-        speed = -self.controller.get_left_y()
-        self.motor.set_throttle(speed)
+    def robotPeriodic(self) -> None:
+        speed = self.motor.get()
         self.speed_publisher.set(speed)
 
-    def disabled_init(self) -> None:
-        self.motor.set_throttle(0)
+    def teleopPeriodic(self) -> None:
+        speed = -self.controller.getLeftY()
+        speed = wpimath.applyDeadband(speed, 0.05)
+        self.motor.set(speed)
+
+    def disabledInit(self) -> None:
+        self.motor.stopMotor()
 ```
-* `Gamepad(0)` reads the controller plugged into **port 0** of the Driver Station.
-* `PWMSparkMax(0)` is a motor controller plugged into **PWM/SmartIO port 0** on the Systemcore. (A simulated PWM motor is the easiest way to see the value change.)
-* `motor.set_throttle()` takes a number from **-1.0** (full backward) to **1.0** (full forward).
+* `XboxController(0)` reads the controller plugged into **port 0** of the Driver Station.
+* `PWMSparkMax(0)` is a motor controller plugged into **PWM port 0** on the roboRIO. (A simulated PWM motor is the easiest way to see the value change.)
+* `motor.set()` takes a number from **-1.0** (full backward) to **1.0** (full forward). `motor.stopMotor()` sets it to 0.
 * **Why the minus sign?** On a controller, pushing the stick **up** gives a **negative** Y value. We flip it so up = forward.
+* `wpimath.applyDeadband(speed, 0.05)` treats anything between -0.05 and 0.05 as **0**. Real sticks rarely rest at exactly 0, so without a deadband the motor would creep.
+* `robotPeriodic` runs in **every** mode, so the dashboard shows the motor's real value (`motor.get()`) even while disabled.
 * The publisher writes the number to the `Tutorial/Motor Speed` NetworkTables topic. RobotPy 2026 uses `ntcore` for this direct NetworkTables example.
 
 ## Step 2. Start the simulator
@@ -48,13 +53,13 @@ The **Robot Simulation** window opens. Here are the parts you'll use most:
 
 | Window | What it's for |
 |--------|---------------|
-| **Robot State** | Choose **Disconnected**, **Disabled**, **Autonomous**, **Teleoperated** or **Utility**. This is like the Driver Station's enable button. |
+| **Robot State** | Choose **Disconnected**, **Disabled**, **Autonomous**, **Teleoperated** or **Test**. This is like the Driver Station's enable button. |
 | **System Joysticks** | Every controller the laptop can see, plus fake "Keyboard 0-3" controllers |
 | **Joysticks** | Ports 0-5, like the Driver Station's USB tab. Your code reads from these. |
 | **PWM Outputs** | Shows the value being sent to each PWM motor |
 | **NetworkTables** | Shows values published by robot code, including the `Tutorial/Motor Speed` topic |
 
-> Can't find a window? Look in the menus at the top of the simulator window (for example **NetworkTables**, or **Hardware** for PWM Outputs). Drag windows by their title bars to arrange them. The simulator remembers its layout in `simgui.json` and `simgui-window.json`. Those files are in `.gitignore`, so they don't get committed.
+> Can't find a window? Look in the menus at the top of the simulator window (for example **NetworkTables**, or **Hardware** for PWM Outputs). Drag windows by their title bars to arrange them. The simulator saves its layout and joystick setup in `simgui.json`, `simgui-window.json` and `simgui-ds.json` next to your `robot.py`. These files are just your own window setup, so you don't need to commit changes to them.
 
 ## Step 3. Connect a controller
 **Keyboard:** drag **Keyboard 0** from **System Joysticks** onto **Joystick[0]** in the **Joysticks** window. To see which keys move which axis, open **DS --> Keyboard 0 Settings**. (Usually **W/S** is axis 1, which is the left stick Y.)
@@ -65,7 +70,7 @@ The **Robot Simulation** window opens. Here are the parts you'll use most:
 1. In **Robot State**, click **Teleoperated**.
 1. Push the left stick up and down (or press W/S).
 1. Watch **PWM[0]** in **PWM Outputs** and `/Tutorial/Motor Speed` in **NetworkTables** change.
-1. Click **Disabled** and push the stick again. `disabled_init` sets the motor command to 0, and WPILib also blocks motor output while the robot is disabled.
+1. Click **Disabled** and push the stick again. `disabledInit` calls `stopMotor()`, which sets the motor to 0, and WPILib also blocks motor output while the robot is disabled.
 
 ## Step 5. Stop the simulator
 Close the simulator window, or click in the terminal and press **CTRL-C**.
@@ -85,8 +90,8 @@ Close the simulator window, or click in the terminal and press **CTRL-C**.
 
 ***
 ## Challenge
-1. Use the **right** stick's Y axis (`get_right_y()`) to control a second motor on port 1. Stop both motors in `disabled_init`.
-1. When the **A** button is held (`self.controller.get_face_down_button()`; Xbox A when **Map gamepad** is enabled), scale both motors' commands to **half** speed.
+1. Use the **right** stick's Y axis (`getRightY()`) to control a second motor on port 1. Stop both motors in `disabledInit`.
+1. When the **A** button is held (`self.controller.getAButton()`; Xbox A when **Map gamepad** is enabled), scale both motors' commands to **half** speed.
 1. Publish a Boolean topic named `A Button` in the `Tutorial` NetworkTables table and set it to the button's current state.
 1. Show a mentor or captain all three working in the simulator.
 

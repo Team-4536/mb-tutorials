@@ -6,8 +6,6 @@
 > * Everyone near the robot knows it's about to move. Say **"ENABLING!"** loudly.
 > * Your hand is ready to disable: **Enter** disables the robot, **Space bar** is the emergency stop. (After an emergency stop, the robot has to be rebooted.)
 
-> **Using a Systemcore (2027)?** This tutorial is for the **roboRIO** with RobotPy 2026. For Systemcore, use [8.2 Deploying to Systemcore](../08.2_DeployToSystemcore/deployToSystemcore.md) instead.
-
 ## Goal
 By the end you will have deployed code to the robot, enabled it from the Driver Station, driven it, and seen its printed messages.
 
@@ -20,13 +18,13 @@ By the end you will have deployed code to the robot, enabled it from the Driver 
 ## Step 1. Before you leave the internet: `sync`
 The robot has **no internet**, so the laptop has to download everything the robot needs **first**, while it's still on the MinuteBots wifi. In the folder with `robot.py`:
 ```
-py -m robotpy sync
+py -3.14 -m robotpy sync
 ```
 Run it again whenever `pyproject.toml` changes (a new RobotPy version, or a new component like `rev` or `phoenix6`).
 
 ## Step 2. Make sure the tests pass
 ```
-py -m robotpy test
+py -3.14 -m robotpy test
 ```
 Deploy runs these anyway. It's faster to find problems here.
 
@@ -45,7 +43,7 @@ Our team number is **4536**, so the tools look for the robot at `roboRIO-4536-FR
 ***
 ## Step 4. Deploy
 ```
-py -m robotpy deploy
+py -3.14 -m robotpy deploy
 ```
 * **The first time** in a project, it asks `Team number or robot hostname:`. Type `4536`. It saves the answer in `.wpilib/wpilib_preferences.json` (the sample project already has this file).
 * It runs the tests. If any fail, **it stops and does not deploy**. Fix the code!
@@ -75,7 +73,7 @@ When it finishes, you'll see something like `SUCCESS: Deploy was successful!`
 ## Step 6. See what the robot prints
 `print()` messages from the robot show up in the Driver Station's message window. To also see them in the VS Code terminal, deploy with:
 ```
-py -m robotpy deploy --nc
+py -3.14 -m robotpy deploy --nc
 ```
 `--nc` (NetConsole) keeps showing the robot's output after deploying. Press **CTRL-C** to stop watching. That doesn't stop the robot.
 
@@ -83,15 +81,15 @@ py -m robotpy deploy --nc
 ## Other useful commands
 | Command | What it does |
 |---------|--------------|
-| `py -m robotpy deploy-info` | Shows what code is on the robot: which laptop user deployed it, when, and from which git branch/commit |
-| `py -m robotpy undeploy` | Removes our Python code from the robot |
-| `py -m robotpy deploy --skip-tests` | Deploys without testing. **Mentor approval only.** |
+| `py -3.14 -m robotpy deploy-info` | Shows what code is on the robot: which laptop user deployed it, when, and from which git branch/commit |
+| `py -3.14 -m robotpy undeploy` | Removes our Python code from the robot |
+| `py -3.14 -m robotpy deploy --skip-tests` | Deploys without testing. **Mentor approval only.** |
 
 ## Common problems
 | What you see | What to try |
 |--------------|-------------|
 | Can't find / connect to `roboRIO-4536-FRC.local` | Is the robot on and booted? Are you connected to the robot (USB/ethernet/robot wifi), not the school wifi? Try USB. |
-| Errors about missing packages, or `sync` | You skipped Step 1 or `pyproject.toml` changed. Get back on the internet and run `py -m robotpy sync`. |
+| Errors about missing packages, or `sync` | You skipped Step 1 or `pyproject.toml` changed. Get back on the internet and run `py -3.14 -m robotpy sync`. |
 | **Robot Code** light is red after deploying | Our code crashed on the robot. Read the Driver Station messages (or deploy with `--nc`) and look for a traceback. |
 | **Joysticks** light is red | Plug the controller in, then check the USB tab. |
 | Robot enables but nothing moves | Is the controller in USB slot 0? Are you in TeleOperated? Do the motor CAN IDs/ports in the code match the robot? |
@@ -101,6 +99,6 @@ py -m robotpy deploy --nc
 With a mentor or captain watching:
 1. Deploy the controller robot from [Tutorial 5](../05_Simulator/simulator.md) (or this season's robot code from your branch).
 1. Enable in teleop and drive.
-1. Run `py -m robotpy deploy-info` and show that **your branch** is the one on the robot.
+1. Run `py -3.14 -m robotpy deploy-info` and show that **your branch** is the one on the robot.
 
 🎉 **You're done with Programming the Robot!** Next, find a robot code issue on GitHub and assign yourself to it (see the [using GitHub tutorial](../../using%20GitHub%20tutorial.md)).

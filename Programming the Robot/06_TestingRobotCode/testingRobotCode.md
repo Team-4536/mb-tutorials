@@ -13,9 +13,9 @@ In your `Programming the Robot/UserChallenges/yourName/` folder:
 ```
 py -3.14 -m robotpy add-tests
 ```
-For RobotPy 2026, this creates `tests/robot_test.py`. It imports the basic tests supplied by WPILib:
+For RobotPy 2026, this creates `tests/pyfrc_test.py`. It imports the basic tests supplied by **pyfrc** (RobotPy's testing package):
 ```python
-from wpilib.testing.robot_tests import *
+from pyfrc.tests import *
 ```
 These tests exercise common robot modes and check that the robot code starts and runs without crashing. The exact test names and number may vary with the pinned RobotPy release.
 
@@ -23,16 +23,18 @@ These tests exercise common robot modes and check that the robot code starts and
 ```
 py -3.14 -m robotpy test
 ```
-When everything works, the end of the output has a pytest summary with no failures. A test may be marked **skipped** by the framework:
+When everything works, the end of the output has a pytest summary with no failures. For example:
 ```
-============================== 4 passed, 1 skipped ==============================
+tests/pyfrc_test.py ....                                                 [100%]
+
+============================== 4 passed in 2.89s ===============================
 ```
 Each `.` is a test that passed. A failed test shows an **F**, along with a report about what went wrong. Like any traceback, read it from the bottom up.
 
-> For the tested RobotPy `2026.2.2` release, the generated tests produced 4 passes and 1 skip. Your mentor-pinned release may report a different count.
+> For the tested RobotPy `2026.2.2` release, the generated tests are `test_autonomous`, `test_disabled`, `test_operator_control` and `test_practice` (4 passes). Your mentor-pinned release may report a different count.
 
 ## Step 3. Break it on purpose
-1. In `teleop_periodic`, add a line that will crash, like `print(10 / 0)`.
+1. In `teleopPeriodic`, add a line that will crash, like `print(10 / 0)`.
 1. Run `py -3.14 -m robotpy test` again. Which tests fail? Find `ZeroDivisionError` and the line number in the output.
 1. Remove the bad line and make sure all runnable tests pass again.
 
@@ -59,22 +61,23 @@ Run `py -3.14 -m robotpy test` and confirm the new test passes.
 
 ***
 ## Historical team example
-[`RobotCode/robotPeriodicAndInit/src/conftest.py`](../../RobotCode/robotPeriodicAndInit/src/conftest.py) belongs to the archived RobotPy 2026 project and imports `pyfrc`. Do not run that project with the 2026 tutorial setup. A current 2026 team project may have its own `conftest.py`; follow that project's instructions.
+[`RobotCode/robotPeriodicAndInit/src/conftest.py`](../../RobotCode/robotPeriodicAndInit/src/conftest.py) belongs to the archived RobotPy 2025 project. Do not run that project with the 2026 tutorial setup. A current 2026 team project may have its own `conftest.py`; follow that project's instructions.
 
 ***
 ## Challenge
 Use the controller robot from [Tutorial 5](../05_Simulator/simulator.md) for this one.
 
 1. Make sure `py -3.14 -m robotpy test` passes for it.
-1. Write a test that checks the motor command is **zero** after the robot is disabled. Use the 2027 motor API (`get_throttle()`), and make sure your test first sets it to a nonzero value:
+1. Write a test that checks the motor command is **zero** after the robot is disabled. Use `motor.get()` to read the motor command. The test runs teleop first, sets the motor to a nonzero value, then disables the robot:
    ```python
    def test_motor_stops_when_disabled(control, robot):
        with control.run_robot():
-           robot.motor.set_throttle(0.5)
+           control.step_timing(seconds=1, autonomous=False, enabled=True)
+           robot.motor.set(0.5)
            control.step_timing(seconds=1, autonomous=False, enabled=False)
-           assert robot.motor.get_throttle() == 0
+           assert robot.motor.get() == 0
    ```
-   This passes because the Tutorial 5 robot explicitly sets the motor to zero in `disabled_init`. WPILib blocks hardware output while disabled, but a motor controller's getter can still report its last commanded setpoint unless your code clears it.
-1. Explain why the archived example's `sleep(1)` in a periodic method makes it unsuitable for fast automated tests. Do not run the archived 2026 project as part of this 2026 workflow.
+   This passes because the Tutorial 5 robot calls `stopMotor()` in `disabledInit`. WPILib blocks hardware output while disabled, but a motor controller's getter can still report its last commanded setpoint unless your code clears it.
+1. Explain why the archived example's `sleep(1)` in a periodic method makes it unsuitable for fast automated tests. Do not run the archived 2025 project as part of this workflow.
 
 **Next:** [7. Debugging Robot Code](../07_DebuggingRobotCode/debuggingRobotCode.md)
