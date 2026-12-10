@@ -1,3 +1,6 @@
 # Python cache files (generated when code runs)
 __pycache__/
 *.pyc
+
+# uv virtual environments (rebuilt with `uv sync`)
+.venv/

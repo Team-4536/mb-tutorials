@@ -8,7 +8,7 @@ By the end you will be able to press **F5** to start the simulator in the debugg
 * [debugger tutorial](../../debugger%20tutorial.md) (how breakpoints, step over, step into and continue work)
 * [6. Testing Robot Code](../06_TestingRobotCode/testingRobotCode.md)
 * The **Python** extension from Microsoft installed in VS Code (from [Tutorial 1](../01_LaptopSetup/laptopSetup.md))
-* VS Code selected the Python 3.14 interpreter where the team's RobotPy version is installed
+* VS Code is using your project's `.venv` Python (**Python: Select Interpreter**, see [Tutorial 3](../03_FirstRobotProject/firstRobotProject.md)). The debugger runs RobotPy with that interpreter, so if it shows `No module named robotpy`, you picked the wrong one. Run `uv sync` in the project folder, then select the `.venv` interpreter again.
 
 ***
 ## Step 1. Make a `launch.json`
@@ -43,7 +43,7 @@ By the end you will be able to press **F5** to start the simulator in the debugg
 }
 ```
 What these settings mean:
-* `"module": "robotpy"` and `"args": ["sim"]` mean "run the RobotPy simulator using the Python interpreter selected in VS Code".
+* `"module": "robotpy"` and `"args": ["sim"]` mean "run the RobotPy simulator using the Python interpreter selected in VS Code" (your project's `.venv`). This is the debugger's version of `uv run robotpy sim`.
 * `"cwd": "${fileDirname}"` means "run it in the folder of the file I have open right now". **So open `robot.py` (click on its tab) before you press F5.**
 * `"--no-isolation"` makes the tests run inside the debugger. Normally each test runs in its own separate process, and the debugger can't see into those.
 * `"justMyCode": true` means "only stop in our code, not inside WPILib".
