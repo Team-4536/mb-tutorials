@@ -1,0 +1,3 @@
+# Python cache files (generated when code runs)
+__pycache__/
+*.pyc
