@@ -6,16 +6,16 @@ learn what each file in it does.
 ## Goal
 
 By the end you will have a working robot project that you made yourself,
-and you will know what `robot.py`, `pyproject.toml`, and `.gitignore` are
-for.
+and you will know what `robot.py`, `pyproject.toml`, `uv.lock`,
+`.python-version` and `.gitignore` are for.
 
 ## Prerequisites
 
 * [2. Clone and Branch](../02_CloneAndBranch/cloneAndBranch.md). You should
   be on your own branch of **mb-tutorials**.
-* RobotPy 2026 installed as described in
-  [Tutorial 1](../01_LaptopSetup/laptopSetup.md), using the exact version
-  approved by a mentor.
+* uv and Python 3.14 installed as described in
+  [Tutorial 1](../01_LaptopSetup/laptopSetup.md). Ask a mentor for the
+  team's exact RobotPy version (these tutorials use `2026.2.2`).
 * Know what a **class** is. If you don't, that's OK. Read the
   "What is a class?" box below.
 
@@ -43,50 +43,67 @@ for.
 
 ***
 
-## Step 2. Create the project
+## Step 2. Create the uv project
+
+Run these three commands, one at a time, in your folder. Replace
+`donn-robot` with your own name (use only lowercase letters, numbers and
+`-`), and `2026.2.2` with the team's exact RobotPy version if a mentor
+gave you a different one:
 
 ```powershell
-py -3.14 -m robotpy init
+uv init --bare --name donn-robot --python 3.14
+uv python pin 3.14
+uv add "robotpy==2026.2.2"
+```
+
+* `uv init --bare` creates `pyproject.toml`.
+* `uv python pin 3.14` creates `.python-version`, so this project always
+  uses Python 3.14.
+* `uv add` adds RobotPy to `pyproject.toml`, creates the `.venv` folder,
+  installs RobotPy into it and writes `uv.lock`. The first time takes a
+  few minutes.
+
+## Step 3. Create the robot files
+
+```powershell
+uv run robotpy init
 ```
 
 You should see:
 
 ```text
 INFO : init : Created empty ...\robot.py
-INFO : init : Created ...\pyproject.toml
 INFO : init : Created ...\.gitignore
 ```
 
-## Step 3. Check and install the right RobotPy version
+(`robotpy init` doesn't change `pyproject.toml` because uv already made it.)
 
-Open `pyproject.toml` and check `robotpy_version`. It must match the exact
-version the team is using. `robotpy init` writes the version of the
-RobotPy command you installed, so correct it if it does not match the
-mentor's version.
+## Step 4. Tell RobotPy what the robot needs
 
-Use the RobotPy 2026.2.2 version approved for this tutorial:
+RobotPy reads its own `[tool.robotpy]` section of `pyproject.toml` to
+decide what to install **on the roboRIO**. uv doesn't make this section,
+so you add it. Open `pyproject.toml` and paste this at the bottom:
 
 ```toml
+[tool.robotpy]
+# Must match the robotpy version in [project] dependencies above
 robotpy_version = "2026.2.2"
+components = []
+requires = []
 ```
 
-Then run:
+Then, while you are on the internet, run:
 
 ```powershell
-py -3.14 -m robotpy sync
+uv run robotpy sync --no-install
 ```
 
-`sync` reads `pyproject.toml` and does two things:
+This downloads the files the **roboRIO** will need, so you can deploy
+later without internet. `--no-install` tells RobotPy not to install
+anything on your laptop, because uv already did that.
 
-1. It installs the exact RobotPy version (and any extra packages) **on your
-   laptop**.
-2. It downloads the files the **roboRIO** will need, so you can deploy
-   later without internet.
-
-> Run `sync` again any time `pyproject.toml` changes and whenever you
-> start working on a different robot project; it needs internet. On
-> Windows, use `py -3.14 -m robotpy ...`. On macOS/Linux, use
-> `python3 -m robotpy ...` after checking that `python3` is Python 3.14.
+> If you forget Step 4, `sync` and `deploy` stop with
+> `pyproject.toml must have [tool.robotpy] section`.
 
 ***
 
@@ -94,35 +111,89 @@ py -3.14 -m robotpy sync
 
 ### `pyproject.toml`: the shopping list
 
-Open it. The important parts are:
+Open it. It should look like this:
 
 ```toml
-[tool.robotpy]
-
-# Version of RobotPy this project depends on; replace with the team's exact pin
-robotpy_version = "2026.2.2"
-
-# Which optional robotpy components should be installed?
-components = [
-    # "commands2",
-    # "sim",
+[project]
+name = "donn-robot"
+version = "0.1.0"
+requires-python = ">=3.14"
+dependencies = [
+    "robotpy==2026.2.2",
 ]
 
-# Other pip packages to install, such as vendor packages
+[tool.robotpy]
+# Must match the robotpy version in [project] dependencies above
+robotpy_version = "2026.2.2"
+components = []
 requires = []
 ```
 
-* `robotpy_version` is the version of RobotPy the robot runs. **Everyone
-  on the team should use the same one.** Replace the example with the
-  version pinned by a mentor or the current team project.
-* `components` are optional RobotPy add-ons. Ask a mentor which vendor
-  packages belong in `requires`.
-* `requires` is for any other Python packages the robot needs.
+It has two parts, for two different computers:
+
+| Section | Used by | For which computer |
+|---------|---------|--------------------|
+| `[project]` | **uv** | Your **laptop** (`uv run`, the simulator and tests) |
+| `[tool.robotpy]` | **RobotPy** (`sync`, `deploy`) | The **roboRIO** |
+
+**Both sections must list the same packages and versions**, or the code
+that passes tests on your laptop might crash on the robot.
+
+* `robotpy_version` and `"robotpy==..."` are the version of RobotPy.
+  **Everyone on the team should use the same one.**
+* `components` are optional RobotPy add-ons, such as `"commands2"`.
+* `requires` is for other packages the robot needs, such as vendor
+  libraries for motor controllers. Ask a mentor which ones belong here.
+
+To add a package, change **both** sections. For example, to add the
+commands2 component:
+
+1. `uv add "robotpy[commands2]==2026.2.2"` (updates `[project]` and
+   `uv.lock`)
+1. Add `"commands2"` to `components` in `[tool.robotpy]`
+1. `uv run robotpy sync --no-install` (downloads it for the roboRIO)
+
+For a vendor library, use `uv add "<package>==<version>"` and add the
+same `"<package>==<version>"` to `requires`.
+
+To change the RobotPy version, change `robotpy_version` **and** run
+`uv add "robotpy==<new version>"`.
+
+### `uv.lock`: the exact versions
+
+uv writes this file. It lists the exact version of every package in
+`.venv`, so every laptop gets the same versions. Never edit it by hand.
+**Commit it** whenever it changes.
+
+### `.python-version`: the Python version
+
+It contains `3.14`. uv reads it to choose Python. Commit it.
+
+### `.venv`: the installed packages
+
+The packages uv installed for this project. It is big and different on
+each laptop, so it is **never** committed (the `.gitignore` already
+skips it). If it ever gets broken, delete the `.venv` folder and run
+`uv sync` to rebuild it.
 
 ### `.gitignore`: files Git should NOT save
 
 It lists files that are created automatically when you run code, like
-`__pycache__` folders and simulator settings. We don't commit those.
+`__pycache__` folders, `.venv` and simulator settings. We don't commit
+those.
+
+### Point VS Code at the project's `.venv`
+
+So that VS Code understands `import wpilib` (and the debugger in
+[Tutorial 7](../07_DebuggingRobotCode/debuggingRobotCode.md) works):
+
+1. Open `robot.py`.
+1. Press **CTRL-SHIFT-P** (**CMD-SHIFT-P** on macOS) and run
+   **Python: Select Interpreter**.
+1. Choose the one in your project's `.venv` folder. If it isn't listed,
+   choose **Enter interpreter path...** and pick
+   `.venv\Scripts\python.exe` (Windows) or `.venv/bin/python`
+   (macOS/Linux) inside your project folder.
 
 ### `robot.py`: your robot
 
@@ -130,7 +201,7 @@ Right now it just says `# TODO: insert robot code here`. Let's fix that.
 
 ***
 
-## Step 4. Write your robot
+## Step 5. Write your robot
 
 > **What is a class?** A class is a blueprint for an object.
 > `class MyRobot(wpilib.TimedRobot):` means "MyRobot is a kind of
@@ -174,10 +245,10 @@ What it does:
 
 (You'll learn exactly when every method runs in the next tutorial.)
 
-## Step 5. Run it
+## Step 6. Run it
 
 ```powershell
-py -3.14 -m robotpy sim
+uv run robotpy sim
 ```
 
 A simulator window opens. You will learn to use it in
@@ -192,6 +263,13 @@ click in the terminal and press **CTRL-C**) to stop the robot.
 1. Add a `teleopExit` method that prints `Teleop is over!`:
    `def teleopExit(self) -> None:`.
 1. Run the simulator, then commit and push `robot.py`, `pyproject.toml`,
-   and `.gitignore` on your branch.
+   `uv.lock`, `.python-version` and `.gitignore` on your branch. Check
+   that `.venv` is **not** in the list of changes.
+
+> **Working on someone else's robot project** (for example after cloning
+> the team's robot code)? You don't run `init` or `add`. Just `cd` into
+> the folder with `robot.py` and run `uv sync`. uv reads
+> `pyproject.toml`, `uv.lock` and `.python-version` and builds a `.venv`
+> that matches everyone else's.
 
 **Next:** [4. The Robot Lifecycle](../04_RobotLifecycle/robotLifecycle.md)
