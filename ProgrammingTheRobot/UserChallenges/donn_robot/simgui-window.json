@@ -6,11 +6,11 @@
     "GLOBAL": {
       "font": "Proggy Dotted",
       "fps": "120",
-      "height": "1356",
+      "height": "962",
       "maximized": "1",
       "style": "0",
       "userScale": "2",
-      "width": "2400",
+      "width": "1920",
       "xpos": "1882",
       "ypos": "594"
     }
@@ -18,22 +18,22 @@
   "Window": {
     "###FMS": {
       "Collapsed": "0",
-      "Pos": "10,1080",
-      "Size": "302,304"
+      "Pos": "10,943",
+      "Size": "283,140"
     },
     "###Joysticks": {
       "Collapsed": "0",
-      "Pos": "616,769",
-      "Size": "1516,336"
+      "Pos": "521,639",
+      "Size": "796,206"
     },
     "###Keyboard 0 Settings": {
       "Collapsed": "0",
-      "Pos": "2079,107",
+      "Pos": "1901,107",
       "Size": "300,983"
     },
     "###NetworkTables": {
       "Collapsed": "0",
-      "Pos": "488,134",
+      "Pos": "289,116",
       "Size": "1500,501"
     },
     "###NetworkTables Info": {
@@ -49,12 +49,12 @@
     "###System Joysticks": {
       "Collapsed": "0",
       "Pos": "10,700",
-      "Size": "354,362"
+      "Size": "248,218"
     },
     "###Timing": {
       "Collapsed": "0",
       "Pos": "10,300",
-      "Size": "241,187"
+      "Size": "135,127"
     },
     "Debug##Default": {
       "Collapsed": "0",
@@ -64,7 +64,7 @@
     "Robot State": {
       "Collapsed": "0",
       "Pos": "6,47",
-      "Size": "175,188"
+      "Size": "99,116"
     }
   }
 }

@@ -64,47 +64,51 @@
 # Tutorial #5 Simulator
 #######################
 
-# import ntcore
-# import wpilib
-# import wpimath
+import ntcore
+import wpilib
+import wpimath
 
-# class MyRobot(wpilib.TimedRobot):
-#     def __init__(self) -> None:
-#         super().__init__()
-#         self.controller = wpilib.XboxController(0)
-#         self.motor = wpilib.PWMSparkMax(0)
-#         self.motorRight = wpilib.PWMSparkMax(1)
-#         table = ntcore.NetworkTableInstance.getDefault().getTable("Tutorial")
-#         self.speed_publisher = table.getDoubleTopic("Motor Speed").publish()
-#         self.speed_publisher_right = table.getDoubleTopic("2nd Motor Speed").publish()
-#         self.buttonPublisher = table.getBooleanTopic("A Button").publish()
+class MyRobot(wpilib.TimedRobot):
+    def __init__(self) -> None:
+        super().__init__()
+        self.controller = wpilib.XboxController(0)
+        self.motor = wpilib.PWMSparkMax(0)
+        self.motorRight = wpilib.PWMSparkMax(1)
+        table = ntcore.NetworkTableInstance.getDefault().getTable("Tutorial")
+        self.speed_publisher = table.getDoubleTopic("Motor Speed").publish()
+        self.speed_publisher_right = table.getDoubleTopic("2nd Motor Speed").publish()
+        self.buttonPublisher = table.getBooleanTopic("A Button").publish()
 
-#         self.speed = 0
-#         self.speedRight = 0
-#         self.buttonPressed = False
+        self.timer = wpilib.Timer()
+        self.speed = 0
+        self.speedRight = 0
+        self.buttonPressed = False
 
-#     def robotPeriodic(self) -> None:
-#         self.speed_publisher.set(self.speed)
-#         self.speed_publisher_right.set(self.speedRight)
-#         self.buttonPublisher.set(self.buttonPressed)
+    def teleopInit(self) -> None:
+        self.timer.restart()
 
-#     def teleopPeriodic(self) -> None:
-#         self.buttonPressed = self.controller.getAButton()
+    def robotPeriodic(self) -> None:
+        self.speed_publisher.set(self.speed)
+        self.speed_publisher_right.set(self.speedRight)
+        self.buttonPublisher.set(self.buttonPressed)
 
-#         if(self.buttonPressed):
-#             multiplier = 0.5
-#         else:
-#             multiplier = 1
-            
-#         self.speed = -self.controller.getLeftY()
-#         self.speed = wpimath.applyDeadband(self.speed, 0.05) * multiplier
-            
-#         self.speedRight = -self.controller.getRightY()
-#         self.speedRight = wpimath.applyDeadband(self.speedRight, 0.05) * multiplier
-    
-#         self.motor.set(self.speed)
-#         self.motorRight.set(self.speedRight)
+    def teleopPeriodic(self) -> None:
+        self.buttonPressed = self.controller.getAButton()
 
-#     def disabledInit(self) -> None:
-#         self.motor.stopMotor()
-#         self.motorRight.stopMotor()
+        if self.buttonPressed:
+            multiplier = 0.5
+        else:
+            multiplier = 1
+
+        self.speed = -self.controller.getLeftY()
+        self.speed = wpimath.applyDeadband(self.speed, 0.05) * multiplier
+
+        self.speedRight = -self.controller.getRightY()
+        self.speedRight = wpimath.applyDeadband(self.speedRight, 0.05) * multiplier
+
+        self.motor.set(self.speed)
+        self.motorRight.set(self.speedRight)
+
+    def disabledInit(self) -> None:
+        self.motor.stopMotor()
+        self.motorRight.stopMotor()
