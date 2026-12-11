@@ -80,7 +80,7 @@ class MyRobot(wpilib.TimedRobot):
     def teleopExit(self) -> None:
         print("teleopExit")
 ```
-2. Run `uv run robotpy sim`.
+2. Run `uv run robotpy sim` (standard: `py -3.14 -m robotpy sim`).
 3. In the simulator window, find the **Robot State** box and click **Autonomous**, then **Disabled**, then **Teleoperated**, then **Disabled**.
 4. Watch the terminal. Count how many loops happen in about 1 second of teleop.
 

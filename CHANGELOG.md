@@ -4,6 +4,16 @@ All notable changes to the MinuteBots tutorials are recorded here.
 
 **How to update:** every merged change gets its own version. Bump the patch number (`0.1.0` → `0.1.1`) unless a mentor says otherwise, add a section at the top of this list, and put the version in the PR title (for example `v0.1.1: Fix typo in deploy tutorial`).
 
+## 0.1.1 (2026-12-10)
+
+### Changed
+- **Programming the Robot now offers two setups: uv or standard.** Students pick one in Tutorial 1 and use it throughout.
+  - Tutorial 1 (Laptop Setup) has shared steps (Visual C++ Redistributable, Git, VS Code), then **Step 4A** (uv) or **Step 4B** (standard: Python 3.14 from python.org or Linux packages, RobotPy with `pip`).
+  - Tutorial 3 (First Robot Project) has **Path A** (uv) and **Path B** (standard: `py -3.14 -m robotpy init` and `sync`). Both paths meet again at "Write your robot".
+  - Tutorials 4–8 show each command both ways (`uv run robotpy ...` and `py -3.14 -m robotpy ...`). Tutorial 7 explains which interpreter to select for each setup, and Tutorial 8 has a separate `sync` step for each.
+  - The README cheat sheet has a column for each setup.
+- The standard Linux setup creates its virtual environment with `python3.14 -m venv`, so it gets Python 3.14 even when `python3` is a different version.
+
 ## 0.1.0 (2026-12-10)
 
 ### Changed
