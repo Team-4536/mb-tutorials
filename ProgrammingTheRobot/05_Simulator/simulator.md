@@ -46,6 +46,13 @@ class MyRobot(wpilib.TimedRobot):
 
 ## Step 2. Start the simulator
 In the terminal, inside the folder with `robot.py`:
+
+**uv:**
+```
+uv run robotpy sim
+```
+
+**Standard:**
 ```
 py -3.14 -m robotpy sim
 ```
@@ -83,10 +90,10 @@ Close the simulator window, or click in the terminal and press **CTRL-C**.
 |--------------|---------------|
 | `Warning: Joystick Axis 1 missing (max 0), check if all controllers are plugged in` | Nothing is in **Joystick[0]**. Drag a keyboard or controller there. |
 | `Loop time of 0.02s overrun` | Something in a periodic method is too slow. Did someone use `sleep()`? (See Tutorial 4.) |
-| `ModuleNotFoundError` for a RobotPy or vendor package | Your laptop is missing a package from `pyproject.toml`. Run `py -3.14 -m robotpy sync` while connected to the internet. |
+| `ModuleNotFoundError` for a RobotPy or vendor package | Your laptop is missing a package. While on the internet: **uv:** run `uv sync`. If that doesn't fix it, the package isn't in the `[project]` dependencies yet: add it with `uv add "<package>==<version>"` (see [Tutorial 3](../03_FirstRobotProject/firstRobotProject.md)). **Standard:** run `py -3.14 -m robotpy sync`. |
 | `could not find robot.py` or similar | Your terminal is in the wrong folder. `cd` into the folder with `robot.py`. |
 | The robot crashes and prints a big red **traceback** | Read it from the **bottom up**. The last line says what went wrong, and the lines above it say which file and line number. |
-| The simulator GUI crashes while starting on Linux | Check the desktop/GTK setup. `py -3.14 -m robotpy sim --nogui` can confirm that robot code starts, but it does not provide the simulator windows or controller mapping. |
+| The simulator GUI crashes while starting on Linux | Check the desktop/GTK setup. `uv run robotpy sim --nogui` (standard: `py -3.14 -m robotpy sim --nogui`) can confirm that robot code starts, but it does not provide the simulator windows or controller mapping. |
 
 ***
 ## Challenge
