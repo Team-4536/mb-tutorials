@@ -1,0 +1,25 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "RobotPy: Simulate",
+            "type": "debugpy",
+            "request": "launch",
+            "python": "${fileDirname}/.venv/bin/python",
+            "module": "robotpy",
+            "args": ["sim"],
+            "cwd": "${fileDirname}",
+            "justMyCode": true
+        },
+        {
+            "name": "RobotPy: Test",
+            "type": "debugpy",
+            "request": "launch",
+            "python": "${fileDirname}/.venv/bin/python",
+            "module": "robotpy",
+            "args": ["test", "--no-isolation"],
+            "cwd": "${fileDirname}",
+            "justMyCode": true
+        }
+    ]
+}

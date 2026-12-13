@@ -23,7 +23,7 @@
 
 ####################################################
 ####################################################
-# Tutorial #4
+# # Tutorial #4
 
 # import ntcore
 # import wpilib
@@ -69,27 +69,34 @@
 
 ####################################################
 ####################################################
-# Tutorial 5 - Simulator
-import ntcore
-import wpilib
-import wpimath
+# # Tutorial 5 - Simulator
+# import ntcore
+# import wpilib
+# import wpimath
 
-class MyRobot(wpilib.TimedRobot):
-    def __init__(self) -> None:
-        super().__init__()
-        self.controller = wpilib.XboxController(0)
-        self.motor = wpilib.PWMSparkMax(0)
-        table = ntcore.NetworkTableInstance.getDefault().getTable("Tutorial")
-        self.speed_publisher = table.getDoubleTopic("Motor Speed").publish()
+# class MyRobot(wpilib.TimedRobot):
+#     def __init__(self) -> None:
+#         super().__init__()
+#         self.timer = wpilib.Timer()
+#         self.controller = wpilib.XboxController(0)
+#         self.motor = wpilib.PWMSparkMax(0)
+#         table = ntcore.NetworkTableInstance.getDefault().getTable("Tutorial")
+#         self.speed_publisher = table.getDoubleTopic("Motor Speed").publish()        
+#         self.teleop_seconds = table.getDoubleTopic("Teleop Seconds").publish()
 
-    def robotPeriodic(self) -> None:
-        speed = self.motor.get()
-        self.speed_publisher.set(speed)
+#     def teleopInit(self) -> None:
+#         print("Teleop Started")
+#         self.timer.restart()
 
-    def teleopPeriodic(self) -> None:
-        speed = -self.controller.getLeftY()
-        speed = wpimath.applyDeadband(speed, 0.05)
-        self.motor.set(speed)
+#     def robotPeriodic(self) -> None:
+#         speed = self.motor.get()
+#         self.speed_publisher.set(speed)
 
-    def disabledInit(self) -> None:
-        self.motor.stopMotor()
+#     def teleopPeriodic(self) -> None:
+#         self.teleop_seconds.set(self.timer.get())
+#         speed = -self.controller.getLeftY()
+#         speed = wpimath.applyDeadband(speed, 0.05)
+#         self.motor.set(speed)
+
+#     def disabledInit(self) -> None:
+#         self.motor.stopMotor()
