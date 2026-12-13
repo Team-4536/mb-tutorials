@@ -4,6 +4,11 @@ All notable changes to the MinuteBots tutorials are recorded here.
 
 **How to update:** every merged change gets its own version. Bump the patch number (`0.1.0` → `0.1.1`) unless a mentor says otherwise, add a section at the top of this list, and put the version in the PR title (for example `v0.1.1: Fix typo in deploy tutorial`).
 
+## 0.1.2 (2026-12-13)
+
+### Added
+- **Simulator help: using your keyboard as an Xbox controller** (`05_Simulator/keyboardController.md`). Shows how to map all 6 axes, 10 buttons and the D-pad to keys, check the mapping, and reuse it in another project. Tutorial 5 links to it.
+
 ## 0.1.1 (2026-12-10)
 
 ### Changed

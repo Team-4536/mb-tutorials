@@ -71,6 +71,8 @@ The **Robot Simulation** window opens. Here are the parts you'll use most:
 ## Step 3. Connect a controller
 **Keyboard:** drag **Keyboard 0** from **System Joysticks** onto **Joystick[0]** in the **Joysticks** window. To see which keys move which axis, open **DS --> Keyboard 0 Settings**. (Usually **W/S** is axis 1, which is the left stick Y.)
 
+Keyboard 0 starts with only part of an Xbox controller. To set up **all** of it (both sticks, triggers, all buttons and the D-pad), follow [Using your keyboard as an Xbox controller](keyboardController.md). Do this before the Challenge below if you don't have a controller.
+
 **Xbox controller:** plug it in with USB. It appears in **System Joysticks**. Drag it onto **Joystick[0]**. Check **Map gamepad** so the buttons and axes match a real Xbox controller.
 
 ## Step 4. Drive!
@@ -97,8 +99,8 @@ Close the simulator window, or click in the terminal and press **CTRL-C**.
 
 ***
 ## Challenge
-1. Use the **right** stick's Y axis (`getRightY()`) to control a second motor on port 1. Stop both motors in `disabledInit`.
-1. When the **A** button is held (`self.controller.getAButton()`; Xbox A when **Map gamepad** is enabled), scale both motors' commands to **half** speed.
+1. Use the **right** stick's Y axis (`getRightY()`; **I/K** on the [keyboard setup](keyboardController.md)) to control a second motor on port 1. Stop both motors in `disabledInit`.
+1. When the **A** button is held (`self.controller.getAButton()`; Xbox A when **Map gamepad** is enabled, or **Z** on the keyboard), scale both motors' commands to **half** speed.
 1. Publish a Boolean topic named `A Button` in the `Tutorial` NetworkTables table and set it to the button's current state.
 1. Show a mentor or captain all three working in the simulator.
 
