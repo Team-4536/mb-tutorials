@@ -46,6 +46,13 @@ class MyRobot(wpilib.TimedRobot):
 
 ## Step 2. Start the simulator
 In the terminal, inside the folder with `robot.py`:
+
+**uv:**
+```
+uv run robotpy sim
+```
+
+**Standard:**
 ```
 py -3.14 -m robotpy sim
 ```
@@ -63,6 +70,8 @@ The **Robot Simulation** window opens. Here are the parts you'll use most:
 
 ## Step 3. Connect a controller
 **Keyboard:** drag **Keyboard 0** from **System Joysticks** onto **Joystick[0]** in the **Joysticks** window. To see which keys move which axis, open **DS --> Keyboard 0 Settings**. (Usually **W/S** is axis 1, which is the left stick Y.)
+
+Keyboard 0 starts with only part of an Xbox controller. To set up **all** of it (both sticks, triggers, all buttons and the D-pad), follow [Using your keyboard as an Xbox controller](keyboardController.md). Do this before the Challenge below if you don't have a controller.
 
 **Xbox controller:** plug it in with USB. It appears in **System Joysticks**. Drag it onto **Joystick[0]**. Check **Map gamepad** so the buttons and axes match a real Xbox controller.
 
@@ -83,15 +92,15 @@ Close the simulator window, or click in the terminal and press **CTRL-C**.
 |--------------|---------------|
 | `Warning: Joystick Axis 1 missing (max 0), check if all controllers are plugged in` | Nothing is in **Joystick[0]**. Drag a keyboard or controller there. |
 | `Loop time of 0.02s overrun` | Something in a periodic method is too slow. Did someone use `sleep()`? (See Tutorial 4.) |
-| `ModuleNotFoundError` for a RobotPy or vendor package | Your laptop is missing a package from `pyproject.toml`. Run `py -3.14 -m robotpy sync` while connected to the internet. |
+| `ModuleNotFoundError` for a RobotPy or vendor package | Your laptop is missing a package. While on the internet: **uv:** run `uv sync`. If that doesn't fix it, the package isn't in the `[project]` dependencies yet: add it with `uv add "<package>==<version>"` (see [Tutorial 3](../03_FirstRobotProject/firstRobotProject.md)). **Standard:** run `py -3.14 -m robotpy sync`. |
 | `could not find robot.py` or similar | Your terminal is in the wrong folder. `cd` into the folder with `robot.py`. |
 | The robot crashes and prints a big red **traceback** | Read it from the **bottom up**. The last line says what went wrong, and the lines above it say which file and line number. |
-| The simulator GUI crashes while starting on Linux | Check the desktop/GTK setup. `py -3.14 -m robotpy sim --nogui` can confirm that robot code starts, but it does not provide the simulator windows or controller mapping. |
+| The simulator GUI crashes while starting on Linux | Check the desktop/GTK setup. `uv run robotpy sim --nogui` (standard: `py -3.14 -m robotpy sim --nogui`) can confirm that robot code starts, but it does not provide the simulator windows or controller mapping. |
 
 ***
 ## Challenge
-1. Use the **right** stick's Y axis (`getRightY()`) to control a second motor on port 1. Stop both motors in `disabledInit`.
-1. When the **A** button is held (`self.controller.getAButton()`; Xbox A when **Map gamepad** is enabled), scale both motors' commands to **half** speed.
+1. Use the **right** stick's Y axis (`getRightY()`; **I/K** on the [keyboard setup](keyboardController.md)) to control a second motor on port 1. Stop both motors in `disabledInit`.
+1. When the **A** button is held (`self.controller.getAButton()`; Xbox A when **Map gamepad** is enabled, or **Z** on the keyboard), scale both motors' commands to **half** speed.
 1. Publish a Boolean topic named `A Button` in the `Tutorial` NetworkTables table and set it to the button's current state.
 1. Show a mentor or captain all three working in the simulator.
 

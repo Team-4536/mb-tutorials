@@ -80,7 +80,7 @@ class MyRobot(wpilib.TimedRobot):
     def teleopExit(self) -> None:
         print("teleopExit")
 ```
-2. Run `py -3.14 -m robotpy sim`.
+2. Run `uv run robotpy sim` (standard: `py -3.14 -m robotpy sim`).
 3. In the simulator window, find the **Robot State** box and click **Autonomous**, then **Disabled**, then **Teleoperated**, then **Disabled**.
 4. Watch the terminal. Count how many loops happen in about 1 second of teleop.
 
@@ -144,7 +144,7 @@ The archived `pyproject.toml` is pinned to RobotPy 2025 and uses the old `robotp
 ***
 ## Challenge
 1. In your 2026 project, add a counter to `teleopPeriodic` and print it only once every 50 loops (hint: `%`).
-1. In the archived [`subsystemManager.py`](../../RobotCode/robotPeriodicAndInit/src/subsystemManager.py), find the repeated `self.myExample` entry in `_dependant`. Explain why that subsystem's `periodic` runs twice per manager loop. Treat this as a source-reading exercise only; do not sync or run the archived project.
+1. In the archived [`subsystemManager.py`](../../RobotCode/robotPeriodicAndInit/src/subsystemManager.py), find the repeated `self.myExample` entry in `_dependant`. Explain why that subsystem's `periodic` runs twice per manager loop. Treat this as a source-reading exercise only; **do not sync or run the archived project.**
 1. In your own project, print the final counter once when teleop ends. Use `teleopExit`, which WPILib calls once per mode transition.
 
 **Next:** [5. Running the Simulator](../05_Simulator/simulator.md)
