@@ -17,7 +17,7 @@ You don't need RobotPy for any of these.
 | 2 | [If Statements](2.%20If%20Statements/ifStatements.md) | Run code only when something is true |
 | 3 | [For Loops](3.%20For%20Loops/forLoops.md) | Repeat code |
 | 4 | [Calling A Function](4.%20Calling%20A%20Function/CallAFunction.md) | Use functions that already exist |
-| 5 | [Defining A Function](5.%20Defineing%20A%20Function/defineAFunction.md) | Write your own functions |
+| 5 | [Defining A Function](5.%20Defining%20A%20Function/defineAFunction.md) | Write your own functions |
 | 6 | [Import Statements](6.%20Import%20Statements/importStatements.md) | Use libraries (this one isn't finished yet) |
 | 7 | [Debugger](7.%20Debugger/debugger.md) | Pause your code and find out why it doesn't work |
 
