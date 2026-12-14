@@ -1,16 +1,22 @@
 # 5. Running the 2026 Simulator
+
 You can't always have the robot, and even when you do, testing brand new code on it is risky. The **simulator** runs your robot code on your laptop and pretends to be the robot and the Driver Station.
 
 ## Goal
+
 By the end you will be able to start the simulator, change the robot's mode, drive with a keyboard or Xbox controller, and watch values on the dashboard.
 
 ## Prerequisites
+
 * [4. The Robot Lifecycle](../04_RobotLifecycle/robotLifecycle.md)
 * An Xbox controller is nice to have, but you can use the keyboard instead
 
 ***
+
 ## Step 1. Code that uses a controller
+
 In your `03_ProgrammingTheRobot/UserChallenges/yourName/` folder, replace `robot.py` with:
+
 ```python
 import ntcore
 import wpilib
@@ -36,6 +42,7 @@ class MyRobot(wpilib.TimedRobot):
     def disabledInit(self) -> None:
         self.motor.stopMotor()
 ```
+
 * `XboxController(0)` reads the controller plugged into **port 0** of the Driver Station.
 * `PWMSparkMax(0)` is a motor controller plugged into **PWM port 0** on the roboRIO. (A simulated PWM motor is the easiest way to see the value change.)
 * `motor.set()` takes a number from **-1.0** (full backward) to **1.0** (full forward). `motor.stopMotor()` sets it to 0.
@@ -45,21 +52,25 @@ class MyRobot(wpilib.TimedRobot):
 * The publisher writes the number to the `Tutorial/Motor Speed` NetworkTables topic. RobotPy 2026 uses `ntcore` for this direct NetworkTables example.
 
 ## Step 2. Start the simulator
+
 In the terminal, inside the folder with `robot.py`:
 
 **uv:**
-```
+
+```bash
 uv run robotpy sim
 ```
 
 **Standard:**
-```
+
+```powershell
 py -3.14 -m robotpy sim
 ```
+
 The **Robot Simulation** window opens. Here are the parts you'll use most:
 
 | Window | What it's for |
-|--------|---------------|
+| -------- | --------------- |
 | **Robot State** | Choose **Disconnected**, **Disabled**, **Autonomous**, **Teleoperated** or **Test**. This is like the Driver Station's enable button. |
 | **System Joysticks** | Every controller the laptop can see, plus fake "Keyboard 0-3" controllers |
 | **Joysticks** | Ports 0-5, like the Driver Station's USB tab. Your code reads from these. |
@@ -69,27 +80,32 @@ The **Robot Simulation** window opens. Here are the parts you'll use most:
 > Can't find a window? Look in the menus at the top of the simulator window (for example **NetworkTables**, or **Hardware** for PWM Outputs). Drag windows by their title bars to arrange them. The simulator saves its layout and joystick setup in `simgui.json`, `simgui-window.json` and `simgui-ds.json` next to your `robot.py`. These files are just your own window setup, so you don't need to commit changes to them.
 
 ## Step 3. Connect a controller
+
 **Keyboard:** drag **Keyboard 0** from **System Joysticks** onto **Joystick[0]** in the **Joysticks** window. To see which keys move which axis, open **DS --> Keyboard 0 Settings**. (Usually **W/S** is axis 1, which is the left stick Y.)
 
 Keyboard 0 starts with only part of an Xbox controller. To set up **all** of it (both sticks, triggers, all buttons and the D-pad), follow [Using your keyboard as an Xbox controller](keyboardController.md). Do this before the Challenge below if you don't have a controller.
 
 **Xbox controller:** plug it in with USB. It appears in **System Joysticks**. Drag it onto **Joystick[0]**. Check **Map gamepad** so the buttons and axes match a real Xbox controller.
 
-## Step 4. Drive!
+## Step 4. Drive
+
 1. In **Robot State**, click **Teleoperated**.
 1. Push the left stick up and down (or press W/S).
 1. Watch **PWM[0]** in **PWM Outputs** and `/Tutorial/Motor Speed` in **NetworkTables** change.
 1. Click **Disabled** and push the stick again. `disabledInit` calls `stopMotor()`, which sets the motor to 0, and WPILib also blocks motor output while the robot is disabled.
 
 ## Step 5. Stop the simulator
+
 Close the simulator window, or click in the terminal and press **CTRL-C**.
 
 **Every time you change your code, stop the simulator and start it again.** It does not reload your code automatically.
 
 ***
+
 ## Common problems
+
 | What you see | What it means |
-|--------------|---------------|
+| -------------- | --------------- |
 | `Warning: Joystick Axis 1 missing (max 0), check if all controllers are plugged in` | Nothing is in **Joystick[0]**. Drag a keyboard or controller there. |
 | `Loop time of 0.02s overrun` | Something in a periodic method is too slow. Did someone use `sleep()`? (See Tutorial 4.) |
 | `ModuleNotFoundError` for a RobotPy or vendor package | Your laptop is missing a package. While on the internet: **uv:** run `uv sync`. If that doesn't fix it, the package isn't in the `[project]` dependencies yet: add it with `uv add "<package>==<version>"` (see [Tutorial 3](../03_FirstRobotProject/firstRobotProject.md)). **Standard:** run `py -3.14 -m robotpy sync`. |
@@ -98,7 +114,9 @@ Close the simulator window, or click in the terminal and press **CTRL-C**.
 | The simulator GUI crashes while starting on Linux | Check the desktop/GTK setup. `uv run robotpy sim --nogui` (standard: `py -3.14 -m robotpy sim --nogui`) can confirm that robot code starts, but it does not provide the simulator windows or controller mapping. |
 
 ***
+
 ## Challenge
+
 1. Use the **right** stick's Y axis (`getRightY()`; **I/K** on the [keyboard setup](keyboardController.md)) to control a second motor on port 1. Stop both motors in `disabledInit`.
 1. When the **A** button is held (`self.controller.getAButton()`; Xbox A when **Map gamepad** is enabled, or **Z** on the keyboard), scale both motors' commands to **half** speed.
 1. Publish a Boolean topic named `A Button` in the `Tutorial` NetworkTables table and set it to the button's current state.

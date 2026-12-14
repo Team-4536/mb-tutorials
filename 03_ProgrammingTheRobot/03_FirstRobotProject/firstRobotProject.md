@@ -199,7 +199,7 @@ requires = []
 It has two parts, for two different computers:
 
 | Section | Used by | For which computer |
-|---------|---------|--------------------|
+| --------- | --------- | -------------------- |
 | `[project]` | **uv** | Your **laptop** (`uv run`, the simulator and tests) |
 | `[tool.robotpy]` | **RobotPy** (`sync`, `deploy`) | The **roboRIO** |
 
