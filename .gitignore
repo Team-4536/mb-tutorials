@@ -4,4 +4,9 @@ __pycache__/
 
 # uv virtual environments (rebuilt with `uv sync`)
 .venv/
-03_ProgrammingTheRobot/UserChallenges/*/simgui-ds.json
+
+# RobotPy simulator settings (created in whatever folder you run the simulator from)
+networktables.json*
+simgui.json
+simgui-ds.json
+simgui-window.json
