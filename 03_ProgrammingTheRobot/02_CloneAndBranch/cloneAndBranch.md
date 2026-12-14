@@ -22,21 +22,13 @@ By the end you will have a team repository open in VS Code on your own published
 
 ***
 ## Step 1. Clone the repository
-1. On GitHub, go to the repository you want (ask which one; this season's robot repo is in [github.com/Team-4536](https://github.com/Team-4536)).
-1. Click the green **<> Code** button and copy the **HTTPS** link.
-1. In VS Code, open a new window (**File --> New Window**) and click **Clone Git Repository...**
-1. Paste the link and press enter.
-1. Choose `C:\repos` as the place to save it. (Make the `repos` folder if it doesn't exist. No spaces, no punctuation.)
-1. When VS Code asks **"Would you like to open the cloned repository?"**, click **Open**.
+Follow [Get your own copy](../../README.md#get-your-own-copy) in the main README (it has pictures), with one difference: copy the **HTTPS** link of the robot repository you want. Ask which one; this season's robot repo is in [github.com/Team-4536](https://github.com/Team-4536).
 
 > **Important:** keep repos in `C:\repos`, **not** in OneDrive, Desktop or Documents. OneDrive syncing can lock files and break Git and the robot tools.
 
 ***
 ## Step 2. Make your own branch
-1. Click the **Source Control** icon on the left side bar (it looks like a tree with three dots).
-1. Click the **...** (three dots) at the top, then **Branch --> Create Branch...**
-1. Type a name like `yourName-practice` and press enter.
-1. Click **Publish Branch**.
+Follow [Make your own branch](../../README.md#make-your-own-branch) in the main README, using a name like `yourName-practice`.
 
 Look at the bottom left corner of VS Code. It shows which branch you are on. **Always check it before you start working.**
 

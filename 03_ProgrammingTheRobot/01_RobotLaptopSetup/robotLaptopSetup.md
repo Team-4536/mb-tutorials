@@ -5,9 +5,7 @@ In this tutorial you will add the robot tools to a laptop that already runs Pyth
 By the end you will have RobotPy working on your laptop, using the same setup (**uv** or **standard**) you chose in [Laptop Setup](../../01_LaptopSetup/laptopSetup.md).
 
 ## Prerequisites
-* [Laptop Setup](../../01_LaptopSetup/laptopSetup.md): Git, VS Code with the Python extension, and Python 3.14 (with uv or the standard way)
-* An internet connection (the MinuteBots wifi is fine, but **not** the robot's wifi, because the robot has no internet)
-* Ask a mentor first if the laptop needs an administrator password to install programs
+* [Laptop Setup](../../01_LaptopSetup/laptopSetup.md): Git, VS Code with the Python extension, and Python 3.14 (with uv or the standard way). The same internet and administrator password notes apply here.
 
 > **Team laptops:** many of these steps may already be done. Do the **"Check it"** step first where there is one. If it works, skip to the next section.
 
@@ -35,8 +33,6 @@ On macOS and Linux, the standard commands start with `python3 -m robotpy` instea
 
 Do Step 1 whichever setup you use. Then do **Step 2A** (uv) **or** **Step 2B** (standard), not both.
 
-> **Why does the Python version matter?** RobotPy contains compiled libraries, so each RobotPy release supports only certain Python versions. RobotPy `2026.2.2` puts Python **3.14** on the roboRIO, so we use 3.14 on our laptops too. The roboRIO's Python is installed separately when you deploy.
-
 ***
 ## Step 1. Install the Microsoft Visual C++ Redistributable (Windows only)
 RobotPy uses some code written in C++, and Windows needs this package to run it. If it is missing, you will get confusing `DLL load failed` errors later.
@@ -51,18 +47,9 @@ On macOS and Linux, skip this step.
 *Skip to [Step 2B](#step-2b-robotpy-the-standard-way) if you use the standard setup.*
 
 ### How uv works in a robot project
-uv gives **every robot project its own private copy** of Python packages, called a **virtual environment** (a `.venv` folder next to `robot.py`). The exact versions are written down in the project's files, so every laptop on the team runs the same versions:
+uv gives **every robot project its own private copy** of Python packages, called a **virtual environment** (a `.venv` folder next to `robot.py`). The exact versions are saved in the project's files, so every laptop on the team runs the same ones. You will make those files, and learn what each one is for, in [Tutorial 3](../03_FirstRobotProject/firstRobotProject.md#what-are-these-files).
 
-| File | What it is | Commit it to Git? |
-|------|------------|-------------------|
-| `pyproject.toml` | The project's "shopping list": Python version and packages | **Yes** |
-| `uv.lock` | The exact version of every package uv installed. uv writes it for you | **Yes** |
-| `.python-version` | Which Python version this project uses (`3.14`) | **Yes** |
-| `.venv/` | The installed packages. uv rebuilds it any time | **No** |
-
-You will make these files in [Tutorial 3](../03_FirstRobotProject/firstRobotProject.md).
-
-Every robot command starts with `uv run`, for example `uv run robotpy sim`. `uv run` checks that the project's `.venv` matches `uv.lock`, fixes it if not, and then runs the command. You never need to "activate" anything, and you don't use `pip`.
+Every robot command starts with `uv run`, for example `uv run robotpy sim`. `uv run` checks that the project's `.venv` is up to date, fixes it if not, and then runs the command. You never need to "activate" anything, and you don't use `pip` or `sudo`.
 
 ### Check that RobotPy runs
 With uv, you don't install RobotPy on the laptop in general. Each robot project installs its own copy, at the exact version written in its `pyproject.toml` (the team uses `2026.2.2`; ask a mentor if that has changed).
@@ -128,22 +115,13 @@ You should see a list of commands that includes `init`, `sim`, `sync`, `test` an
 
 > **Linux note:** If `venv` is unavailable, install the matching Python 3.14 venv package from your distribution. Do not bypass the operating system's package protection.
 
-> **Why `py -3.14 -m robotpy` instead of just `robotpy`?** It selects the Python version explicitly and runs the RobotPy module through that Python. On macOS, use `python3 -m robotpy` after confirming `python3 --version` reports Python 3.14. On Linux, activate the venv and use `python -m robotpy`.
-
 In VS Code, make sure the Python 3.14 interpreter you installed RobotPy into is selected: press **CTRL-SHIFT-P** (**CMD-SHIFT-P** on macOS), run **Python: Select Interpreter** and pick Python 3.14 (on Linux, the one in `~/robotpy-2026`).
 
 ***
 ## Step 3. Driver Station software
 You do not need a Driver Station to run the simulator.
 
-To drive the real robot in [Tutorial 8](../08_DeployToRobot/deployToRobot.md), you need the NI **FRC Driver Station**, which comes with the **2026 FRC Game Tools**. It runs only on Windows. Ask a mentor before installing it; team laptops usually already have it.
-
-***
-## Mac and Linux notes
-* Skip the Microsoft Visual C++ Redistributable step.
-* **uv setup:** the uv commands are the same on every operating system. Don't use `sudo` with uv. uv keeps everything in each project's `.venv`.
-* **Standard setup:** use `python3` for RobotPy commands and confirm it is Python 3.14 before installing packages. On Linux, install the matching Python 3.14 `pip` and `venv` packages if they are not included with Python. Do not mix packages from different Python versions.
-* The FRC Driver Station runs only on Windows. You can write, test and simulate code on macOS or Linux, but use a Windows laptop to drive the real robot.
+To drive the real robot in [Tutorial 8](../08_DeployToRobot/deployToRobot.md), you need the NI **FRC Driver Station**, which comes with the **2026 FRC Game Tools**. It runs only on Windows: you can write, test and simulate on macOS or Linux, but you need a Windows laptop to drive the real robot. Ask a mentor before installing it; team laptops usually already have it.
 
 ***
 ## Common problems

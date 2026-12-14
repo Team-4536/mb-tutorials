@@ -85,11 +85,7 @@ Now it only stops when the stick is pushed more than halfway.
 1. When it stops, look at `robot` in the Variables panel. You can see exactly what the robot was doing when the test checked it.
 
 ***
-## Historical team example
-The [`RobotCode/robotPeriodicAndInit/src`](../../RobotCode/robotPeriodicAndInit/src) project is pinned to RobotPy 2025 and is not part of this 2026 run path. You can read its `subsystemManager.py` to see how a manager iterates over subsystems, but do not launch or debug it with the 2026 environment.
-
-***
 ## Challenge
-In the archived [`subsystemManager.py`](../../RobotCode/robotPeriodicAndInit/src/subsystemManager.py), find which subsystem appears twice in the list. Use the debugger on your 2026 project to inspect a value changing once per periodic loop, then explain why iterating a duplicate subsystem reference would call its method twice.
+Add the once-every-50-loops counter from [Tutorial 4](../04_RobotLifecycle/robotLifecycle.md) to your controller robot. Use a conditional breakpoint to pause the robot when the loop count reaches 200, and show a mentor or captain the values in the **Variables** panel.
 
 **Next:** [8. Deploying Code to the Robot](../08_DeployToRobot/deployToRobot.md)

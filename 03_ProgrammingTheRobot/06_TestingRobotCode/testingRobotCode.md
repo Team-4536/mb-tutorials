@@ -74,10 +74,6 @@ What it does:
 Run `uv run robotpy test` (standard: `py -3.14 -m robotpy test`) and confirm the new test passes.
 
 ***
-## Historical team example
-[`RobotCode/robotPeriodicAndInit/src/conftest.py`](../../RobotCode/robotPeriodicAndInit/src/conftest.py) belongs to the archived RobotPy 2025 project. Do not run that project with the 2026 tutorial setup. A current 2026 team project may have its own `conftest.py`; follow that project's instructions.
-
-***
 ## Challenge
 Use the controller robot from [Tutorial 5](../05_Simulator/simulator.md) for this one.
 
@@ -92,6 +88,5 @@ Use the controller robot from [Tutorial 5](../05_Simulator/simulator.md) for thi
            assert robot.motor.get() == 0
    ```
    This passes because the Tutorial 5 robot calls `stopMotor()` in `disabledInit`. WPILib blocks hardware output while disabled, but a motor controller's getter can still report its last commanded setpoint unless your code clears it.
-1. Explain why the archived example's `sleep(1)` in a periodic method makes it unsuitable for fast automated tests. Do not run the archived 2025 project as part of this workflow.
 
 **Next:** [7. Debugging Robot Code](../07_DebuggingRobotCode/debuggingRobotCode.md)
