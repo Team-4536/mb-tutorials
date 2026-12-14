@@ -2,7 +2,7 @@
 
 GitHub is a website that allows us to share and organize programming code
 
-### team GitHub
+## team GitHub
 
 our team GitHub has all of our code and issues (issues are tasks that need to be done or have been completed)
 

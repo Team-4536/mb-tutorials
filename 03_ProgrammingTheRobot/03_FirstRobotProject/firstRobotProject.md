@@ -37,6 +37,7 @@ for (plus `uv.lock` and `.python-version` if you use uv).
    ```
 
    (Replace `donn` with your name.)
+
 > **The #1 mistake:** robot commands only work when your terminal is
 > **inside the folder that has `robot.py`**. If a command says it can't
 > find `robot.py`, check where you are with `pwd` and use `cd` to get to
