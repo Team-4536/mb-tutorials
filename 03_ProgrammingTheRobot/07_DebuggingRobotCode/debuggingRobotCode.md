@@ -1,16 +1,16 @@
 # 7. Debugging 2026 Robot Code
-The [debugger tutorial](../../debugger%20tutorial.md) showed you breakpoints and stepping through a normal Python file. Robot code is a little different: you don't run `robot.py` directly, you run `robotpy sim`. In this tutorial you will set up VS Code so the debugger can pause robot code while the simulator is running.
+The [debugger tutorial](../../02_HowToBeginProgramming/7.%20Debugger/debugger.md) showed you breakpoints and stepping through a normal Python file. Robot code is a little different: you don't run `robot.py` directly, you run `robotpy sim`. In this tutorial you will set up VS Code so the debugger can pause robot code while the simulator is running.
 
 ## Goal
 By the end you will be able to press **F5** to start the simulator in the debugger, stop on a breakpoint inside `teleopPeriodic`, look at variables, and debug a test.
 
 ## Prerequisites
-* [debugger tutorial](../../debugger%20tutorial.md) (how breakpoints, step over, step into and continue work)
+* [debugger tutorial](../../02_HowToBeginProgramming/7.%20Debugger/debugger.md) (how breakpoints, step over, step into and continue work)
 * [6. Testing Robot Code](../06_TestingRobotCode/testingRobotCode.md)
-* The **Python** extension from Microsoft installed in VS Code (from [Tutorial 1](../01_LaptopSetup/laptopSetup.md))
+* The **Python** extension from Microsoft installed in VS Code (from [Laptop Setup](../../01_LaptopSetup/laptopSetup.md))
 * VS Code is using the right Python interpreter (**Python: Select Interpreter**). The debugger runs RobotPy with that interpreter, so if it shows `No module named robotpy`, you picked the wrong one.
   * **uv setup:** select your project's `.venv` Python (see [Tutorial 3](../03_FirstRobotProject/firstRobotProject.md)). If it's missing, run `uv sync` in the project folder, then select the `.venv` interpreter again.
-  * **Standard setup:** select the Python 3.14 you installed RobotPy into in [Tutorial 1](../01_LaptopSetup/laptopSetup.md) (on Linux, the one in `~/robotpy-2026`).
+  * **Standard setup:** select the Python 3.14 you installed RobotPy into in [Tutorial 1](../01_RobotLaptopSetup/robotLaptopSetup.md) (on Linux, the one in `~/robotpy-2026`).
 
 ***
 ## Step 1. Make a `launch.json`
