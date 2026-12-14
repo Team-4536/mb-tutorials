@@ -22,6 +22,7 @@ All notable changes to the MinuteBots tutorials are recorded here.
 - The main README explains why this project exists, how to use it, and which folder to do next.
 - All pictures are in `images/` and are named for what they show.
 - Hello World shows the commands for uv and macOS/Linux, and how to get to the right folder.
+- Git now ignores the simulator settings files (`simgui*.json`, `networktables.json`) in every folder, so they don't get committed by accident.
 
 ### Added
 - A README for How to Begin Programming that lists its tutorials in order.
