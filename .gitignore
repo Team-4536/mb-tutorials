@@ -4,4 +4,4 @@ __pycache__/
 
 # uv virtual environments (rebuilt with `uv sync`)
 .venv/
-ProgrammingTheRobot/UserChallenges/*/simgui-ds.json
+03_ProgrammingTheRobot/UserChallenges/*/simgui-ds.json

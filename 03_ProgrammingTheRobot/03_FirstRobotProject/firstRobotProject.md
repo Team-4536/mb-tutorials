@@ -14,7 +14,7 @@ for (plus `uv.lock` and `.python-version` if you use uv).
 * [2. Clone and Branch](../02_CloneAndBranch/cloneAndBranch.md). You should
   be on your own branch of **mb-tutorials**.
 * Your laptop set up as described in
-  [Tutorial 1](../01_LaptopSetup/laptopSetup.md), with either the uv
+  [Tutorial 1](../01_RobotLaptopSetup/robotLaptopSetup.md), with either the uv
   setup or the standard setup. Ask a mentor for the team's exact RobotPy
   version (these tutorials use `2026.2.2`).
 * Know what a **class** is. If you don't, that's OK. Read the
@@ -25,7 +25,7 @@ for (plus `uv.lock` and `.python-version` if you use uv).
 ## Step 1. Make a folder for your project
 
 1. In VS Code, in the **Explorer** (top icon on the left), navigate to the
-   `ProgrammingTheRobot` folder and find the `UserChallenges` subfolder.
+   `03_ProgrammingTheRobot` folder and find the `UserChallenges` subfolder.
    If `UserChallenges` doesn't exist, create it there.
 2. Inside `UserChallenges`, create a new folder named after yourself (for example,
    `donn`).
@@ -33,7 +33,7 @@ for (plus `uv.lock` and `.python-version` if you use uv).
    folder with `cd`:
 
    ```powershell
-   cd ProgrammingTheRobot/UserChallenges/donn
+   cd 03_ProgrammingTheRobot/UserChallenges/donn
    ```
 
    (Replace `donn` with your name.)
@@ -47,8 +47,8 @@ for (plus `uv.lock` and `.python-version` if you use uv).
 ## Which setup are you using?
 
 Follow **Path A** if you set up your laptop with uv in
-[Tutorial 1](../01_LaptopSetup/laptopSetup.md) (Step 4A), or **Path B**
-if you used the standard setup (Step 4B). Both paths end with the same
+[Tutorial 1](../01_RobotLaptopSetup/robotLaptopSetup.md) (Step 2A), or **Path B**
+if you used the standard setup (Step 2B). Both paths end with the same
 `robot.py`, so from [Step 5](#step-5-write-your-robot) on everyone does
 the same thing.
 

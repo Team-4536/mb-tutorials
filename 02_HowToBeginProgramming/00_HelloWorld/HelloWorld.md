@@ -9,6 +9,15 @@ NOTE: the short cut next to it! **CTRL-SHIFT-`**
 This terminal is where you will enter all the commands to run Python programs (including the Robot Code itself!)
 
 
+## Which command runs Python on your laptop?
+This tutorial shows the Windows standard setup. Use the commands for the setup you chose in [Laptop Setup](../../01_LaptopSetup/laptopSetup.md):
+
+| Setup | Check the version | Run the program |
+|-------|-------------------|-----------------|
+| Standard, Windows | `py --version` | `py MyHelloWorld.py` |
+| Standard, macOS/Linux | `python3 --version` | `python3 MyHelloWorld.py` |
+| uv (any computer) | `uv run --python 3.14 python --version` | `uv run --python 3.14 MyHelloWorld.py` |
+
 ## Check that Python is installed correctly.
 1. Type "py --version" into the new terminal. 
 
@@ -26,6 +35,10 @@ py : The term 'py' is not recognized...
 Please talk to a experienced programming team member.
 
 ## Run your first Python program.
+1. Move into the folder that has the program in it. If your terminal is in the `mb-tutorials` folder, type:
+```
+cd 02_HowToBeginProgramming/00_HelloWorld
+```
 1. Type "py MyHelloWorld.py" into your terminal.  It should look something like this:
 ```
 $ py MyHelloWorld.py 

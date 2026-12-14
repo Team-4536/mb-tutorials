@@ -73,5 +73,5 @@ when stopped, it'll highlight the line its viewing, then to the right it'll prin
 
 ## Challenge problem: 
 <br>
- download debugtutorial.py and run through the debugger to find the issue and fix the code.
+ open [7practice.py](7practice.py) and run through the debugger to find the issue and fix the code.
  <br>

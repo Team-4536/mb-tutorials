@@ -11,7 +11,7 @@ By the end you will have deployed code to the robot, enabled it from the Driver 
 
 ## Prerequisites
 * [6. Testing Robot Code](../06_TestingRobotCode/testingRobotCode.md). Deploy runs the tests first!
-* A Windows laptop with the **FRC Driver Station** installed ([Tutorial 1, Step 6](../01_LaptopSetup/laptopSetup.md))
+* A Windows laptop with the **FRC Driver Station** installed ([Tutorial 1, Step 3](../01_RobotLaptopSetup/robotLaptopSetup.md#step-3-driver-station-software))
 * A robot (or just a roboRIO on the bench) that has a mentor's OK
 
 ***

@@ -4,6 +4,31 @@ All notable changes to the MinuteBots tutorials are recorded here.
 
 **How to update:** every merged change gets its own version. Bump the patch number (`0.1.0` → `0.1.1`) unless a mentor says otherwise, add a section at the top of this list, and put the version in the PR title (for example `v0.1.1: Fix typo in deploy tutorial`).
 
+## 0.1.3 (2026-12-13)
+
+### Changed
+- **The tutorials are now in numbered folders, in the order you do them:**
+
+  | Before | Now |
+  |--------|-----|
+  | (part of Programming the Robot) | `01_LaptopSetup/` |
+  | `How to begin programming/` | `02_HowToBeginProgramming/` |
+  | `ProgrammingTheRobot/` | `03_ProgrammingTheRobot/` |
+  | `How to begin programming/Updating laptops/` | `01_LaptopSetup/UpdatingLaptops/` |
+  | `How to begin programming/photonVision/` | `03_ProgrammingTheRobot/PhotonVision/` |
+  | `debugger tutorial.md`, `debug_tutorial_practice.py` | `02_HowToBeginProgramming/7. Debugger/` |
+
+- **Laptop setup is split in two.** `01_LaptopSetup` covers Git, VS Code, Python and uv. `03_ProgrammingTheRobot/01_RobotLaptopSetup` covers only the robot tools: the Visual C++ Redistributable, RobotPy and the Driver Station.
+- The main README explains why this project exists, how to use it, and which folder to do next.
+- All pictures are in `images/` and are named for what they show.
+- Hello World shows the commands for uv and macOS/Linux, and how to get to the right folder.
+
+### Added
+- A README for How to Begin Programming that lists its tutorials in order.
+
+### Fixed
+- The sample project link in the Programming the Robot README and the Driver Station step link in Tutorial 8.
+
 ## 0.1.2 (2026-12-13)
 
 ### Added
