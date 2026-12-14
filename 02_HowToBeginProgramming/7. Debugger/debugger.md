@@ -61,12 +61,12 @@ on the side of your screen, you will see suggested breakpoints and any breakpoin
 
  when debugging, a bar will appear on the top near the file tabs, there are six buttons:
 
- - the two lines pauses the program or if it shows a line and triangle it'll resume the program.
- - the dot with the arrow going over it in a half circle (step over) runs to the next line of code and stops.
- - the dot with the arrow pointing down to it (step into) will run to the next line of code that's ran. so if its calling a function from another file, the debugger brings you to that function.
- - the dot with the arrow pointing up away from it (step out) runs the rest of a function and returns to the code that called it.
- - the green arrow that goes in a circle restarts the program.
- - the red square stops the program
+- the two lines pauses the program or if it shows a line and triangle it'll resume the program.
+- the dot with the arrow going over it in a half circle (step over) runs to the next line of code and stops.
+- the dot with the arrow pointing down to it (step into) will run to the next line of code that's ran. so if its calling a function from another file, the debugger brings you to that function.
+- the dot with the arrow pointing up away from it (step out) runs the rest of a function and returns to the code that called it.
+- the green arrow that goes in a circle restarts the program.
+- the red square stops the program
 
 <br>
 <img width="456" height="84" alt="Screenshot 2026-11-12 154033" src="https://github.com/user-attachments/assets/872e01a6-779a-424e-96de-4be6d5173b90" />
