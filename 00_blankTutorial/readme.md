@@ -8,7 +8,7 @@ Your tutorial text goes here
 
 ### A even lower level headding here
 
-An even lower level headding. This is *bold* and this is _italics_
+An even lower level headding. This is *bold* and this is *italics*
 
 You can do numbered lists like this
 

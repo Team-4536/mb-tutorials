@@ -4,6 +4,12 @@ All notable changes to the MinuteBots tutorials are recorded here.
 
 **How to update:** every merged change gets its own version. Bump the patch number (`0.1.0` → `0.1.1`) unless a mentor says otherwise, add a section at the top of this list, and put the version in the PR title (for example `v0.1.1: Fix typo in deploy tutorial`).
 
+## 0.1.9 (2026-12-14)
+
+### Fixed
+
+- The remaining Markdown lint warnings, found by opening every page in the editor: list spacing and indentation, heading levels and captions.
+
 ## 0.1.8 (2026-12-14)
 
 ### Fixed

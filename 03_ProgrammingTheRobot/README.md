@@ -59,7 +59,7 @@ donn/
 This is a uv project; a standard one has no `uv.lock`, `.python-version` or `.venv/`. [Tutorial 3](03_FirstRobotProject/firstRobotProject.md#what-are-these-files) explains each file and which ones to commit. The [sample project](UserChallenges/donn) shows the uv files.
 
 > RobotPy 2026 uses `camelCase` names such as `teleopPeriodic`. The tutorials use those names from the start. The `RobotCode/robotPeriodicAndInit` project is a historical RobotPy 2025 example; do not use it as the version reference for these lessons.
-
+>
 > RobotPy 2027 (for the new Systemcore robot computer) is still prerelease. These tutorials will move to 2027 after the 2026 season ends; until then, stay on the 2026 version pinned by the team project.
 
 Stuck? Ask an experienced programming team member, a captain or a mentor. Everyone got stuck on this stuff the first time.

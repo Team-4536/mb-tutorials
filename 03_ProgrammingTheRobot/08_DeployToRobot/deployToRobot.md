@@ -3,6 +3,7 @@
 **Deploying** means copying your code onto the robot's computer (the **roboRIO**) and starting it. Then you use the **FRC Driver Station** to enable the robot and drive it.
 
 > ⚠️ **Safety first.** A real robot is heavy, fast and can hurt people. **Only do this tutorial with a mentor or captain present.** Before every enable:
+>
 > * The robot is **on blocks** (wheels off the ground), or there is a clear space and a spotter.
 > * Everyone near the robot knows it's about to move. Say **"ENABLING!"** loudly.
 > * Your hand is ready to disable: **Enter** disables the robot, **Space bar** is the emergency stop. (After an emergency stop, the robot has to be rebooted.)
