@@ -4,6 +4,11 @@ All notable changes to the MinuteBots tutorials are recorded here.
 
 **How to update:** every merged change gets its own version. Bump the patch number (`0.1.0` → `0.1.1`) unless a mentor says otherwise, add a section at the top of this list, and put the version in the PR title (for example `v0.1.1: Fix typo in deploy tutorial`).
 
+## 0.1.4 (2026-12-13)
+
+### Fixed
+- Spelling of the tutorial folder `5. Defineing A Function`, now `5. Defining A Function`.
+
 ## 0.1.3 (2026-12-13)
 
 ### Changed
