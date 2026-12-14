@@ -4,6 +4,11 @@ All notable changes to the MinuteBots tutorials are recorded here.
 
 **How to update:** every merged change gets its own version. Bump the patch number (`0.1.0` → `0.1.1`) unless a mentor says otherwise, add a section at the top of this list, and put the version in the PR title (for example `v0.1.1: Fix typo in deploy tutorial`).
 
+## 0.1.6 (2026-12-13)
+
+### Added
+- `Project Issues to Resolve.md`, the list of outstanding work on the tutorials.
+
 ## 0.1.5 (2026-12-13)
 
 ### Changed
