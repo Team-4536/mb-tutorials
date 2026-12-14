@@ -5,7 +5,7 @@ All of our robot code lives on GitHub in the **Team-4536** organization. In this
 By the end you will have a team repository open in VS Code on your own published branch, and you will know how to save ("commit") your work and send it ("push") to GitHub.
 
 ## Prerequisites
-* [1. Laptop Setup](../01_LaptopSetup/laptopSetup.md)
+* [1. Robot Laptop Setup](../01_RobotLaptopSetup/robotLaptopSetup.md)
 * A GitHub account that has been added to the Team-4536 organization (ask a mentor)
 * Read [using GitHub tutorial](../../using%20GitHub%20tutorial.md) for what GitHub, repositories and issues are
 
