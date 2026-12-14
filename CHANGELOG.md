@@ -4,37 +4,50 @@ All notable changes to the MinuteBots tutorials are recorded here.
 
 **How to update:** every merged change gets its own version. Bump the patch number (`0.1.0` → `0.1.1`) unless a mentor says otherwise, add a section at the top of this list, and put the version in the PR title (for example `v0.1.1: Fix typo in deploy tutorial`).
 
+## 0.1.8 (2026-12-14)
+
+### Fixed
+
+- Markdown lint warnings in all the tutorials: spacing, code block languages, headings, numbered lists and link text. The updating laptops page is now plain Markdown instead of HTML.
+- `.markdownlint.json`, so everyone's editor checks the same rules.
+
 ## 0.1.7 (2026-12-13)
 
 ### Added
+
 - Subsystem tutorial tasks (items 12 to 22) in `Project Issues to Resolve.md`. They cover practice subsystems based on last year's robot, and a first change to the team's robot code.
 
 ## 0.1.6 (2026-12-13)
 
 ### Added
+
 - `Project Issues to Resolve.md`, the list of outstanding work on the tutorials.
 
 ## 0.1.5 (2026-12-13)
 
 ### Changed
+
 - **uv comes first, standard second** in Hello World and Tutorial 3. The Debugger tutorial now says which Python to pick for each setup.
 - **Removed repeated material.** Clone and Branch and Using GitHub now link to the main README's steps. Robot Laptop Setup links to Tutorial 3 for the project files. The notes about the old 2025 example are no longer repeated in Tutorials 6 and 7, and Tutorial 7 has a new challenge.
 
 ### Removed
+
 - `02_HowToBeginProgramming/Example/`, an older copy of Make A Variable.
 
 ## 0.1.4 (2026-12-13)
 
 ### Fixed
+
 - Spelling of the tutorial folder `5. Defineing A Function`, now `5. Defining A Function`.
 
 ## 0.1.3 (2026-12-13)
 
 ### Changed
+
 - **The tutorials are now in numbered folders, in the order you do them:**
 
   | Before | Now |
-  |--------|-----|
+| -------- | ----- |
   | (part of Programming the Robot) | `01_LaptopSetup/` |
   | `How to begin programming/` | `02_HowToBeginProgramming/` |
   | `ProgrammingTheRobot/` | `03_ProgrammingTheRobot/` |
@@ -49,19 +62,23 @@ All notable changes to the MinuteBots tutorials are recorded here.
 - Git now ignores the simulator settings files (`simgui*.json`, `networktables.json`) in every folder, so they don't get committed by accident.
 
 ### Added
+
 - A README for How to Begin Programming that lists its tutorials in order.
 
 ### Fixed
+
 - The sample project link in the Programming the Robot README and the Driver Station step link in Tutorial 8.
 
 ## 0.1.2 (2026-12-13)
 
 ### Added
+
 - **Simulator help: using your keyboard as an Xbox controller** (`05_Simulator/keyboardController.md`). Shows how to map all 6 axes, 10 buttons and the D-pad to keys, check the mapping, and reuse it in another project. Tutorial 5 links to it.
 
 ## 0.1.1 (2026-12-10)
 
 ### Changed
+
 - **Programming the Robot now offers two setups: uv or standard.** Students pick one in Tutorial 1 and use it throughout.
   - Tutorial 1 (Laptop Setup) has shared steps (Visual C++ Redistributable, Git, VS Code), then **Step 4A** (uv) or **Step 4B** (standard: Python 3.14 from python.org or Linux packages, RobotPy with `pip`).
   - Tutorial 3 (First Robot Project) has **Path A** (uv) and **Path B** (standard: `py -3.14 -m robotpy init` and `sync`). Both paths meet again at "Write your robot".
@@ -72,6 +89,7 @@ All notable changes to the MinuteBots tutorials are recorded here.
 ## 0.1.0 (2026-12-10)
 
 ### Changed
+
 - **Programming the Robot now uses [uv](https://docs.astral.sh/uv/)** instead of `py -3.14` / `python3` / `pip`.
   - Tutorial 1 (Laptop Setup) installs uv, installs Python 3.14 with `uv python install 3.14`, and checks RobotPy with `uvx`.
   - Tutorial 3 (First Robot Project) creates a uv project (`uv init --bare`, `uv python pin 3.14`, `uv add "robotpy==2026.2.2"`, `uv run robotpy init`). It explains `pyproject.toml` (`[project]` for the laptop, `[tool.robotpy]` for the roboRIO), `uv.lock`, `.python-version` and `.venv`, and shows how to select the `.venv` interpreter in VS Code.
