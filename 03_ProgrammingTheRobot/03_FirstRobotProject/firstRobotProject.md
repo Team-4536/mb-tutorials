@@ -177,34 +177,7 @@ py -3.14 -m robotpy sync
 
 ### `pyproject.toml`: the shopping list
 
-**Standard setup:** the important part is the `[tool.robotpy]` section:
-
-```toml
-[tool.robotpy]
-
-# Version of RobotPy this project depends on; replace with the team's exact pin
-robotpy_version = "2026.2.2"
-
-# Which optional robotpy components should be installed?
-components = [
-    # "commands2",
-    # "sim",
-]
-
-# Other pip packages to install, such as vendor packages
-requires = []
-```
-
-* `robotpy_version` is the version of RobotPy the robot runs. **Everyone
-  on the team should use the same one.**
-* `components` are optional RobotPy add-ons, such as `"commands2"`.
-* `requires` is for other packages the robot needs, such as vendor
-  libraries for motor controllers. Ask a mentor which ones belong here.
-
-To add a package, add it to `components` or `requires`, then run
-`py -3.14 -m robotpy sync` again.
-
-**uv setup:** your file has a `[project]` section too. It should look
+**uv setup:** your file has two sections. It should look
 like this:
 
 ```toml
@@ -230,6 +203,12 @@ It has two parts, for two different computers:
 | `[project]` | **uv** | Your **laptop** (`uv run`, the simulator and tests) |
 | `[tool.robotpy]` | **RobotPy** (`sync`, `deploy`) | The **roboRIO** |
 
+* `robotpy_version` is the version of RobotPy the robot runs. **Everyone
+  on the team should use the same one.**
+* `components` are optional RobotPy add-ons, such as `"commands2"`.
+* `requires` is for other packages the robot needs, such as vendor
+  libraries for motor controllers. Ask a mentor which ones belong here.
+
 **Both sections must list the same packages and versions**, or the code
 that passes tests on your laptop might crash on the robot. To add a
 package, change **both** sections. For example, to add the commands2
@@ -245,6 +224,27 @@ same `"<package>==<version>"` to `requires`.
 
 To change the RobotPy version, change `robotpy_version` **and** run
 `uv add "robotpy==<new version>"`.
+
+**Standard setup:** your file only needs the `[tool.robotpy]` section:
+
+```toml
+[tool.robotpy]
+
+# Version of RobotPy this project depends on; replace with the team's exact pin
+robotpy_version = "2026.2.2"
+
+# Which optional robotpy components should be installed?
+components = [
+    # "commands2",
+    # "sim",
+]
+
+# Other pip packages to install, such as vendor packages
+requires = []
+```
+
+To add a package, add it to `components` or `requires`, then run
+`py -3.14 -m robotpy sync` again.
 
 ### `.gitignore`: files Git should NOT save
 

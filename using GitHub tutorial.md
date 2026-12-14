@@ -10,13 +10,7 @@ from here you will be able to participate with the team on robot code, keep read
 
 ### using code on GitHub 
 
-when programming for our team: 
-copy the link given when you tap '<> code ' in the designated repository ---> go to VS code, press 'clone git repository...', and then paste and press enter. 
-you will have to save it to your files. 
-
-locate this icon <img width="50" height="56.38" alt="Screenshot 2026-11-10 165544" src="https://github.com/user-attachments/assets/16107728-6c81-4510-a2ec-7ef6cf9b1ddf" /> and press the 3 little dots besides where it says 'changes' and create a branch.
- 
-from this branch you can edit and change the program as see fit without messing up the main program. 
+to get a copy of our code and make your own branch, so you can change things without messing up the main program, follow [Get your own copy](README.md#get-your-own-copy). for robot code, also see [Clone and Branch](03_ProgrammingTheRobot/02_CloneAndBranch/cloneAndBranch.md).
 
 ### issues 
 
