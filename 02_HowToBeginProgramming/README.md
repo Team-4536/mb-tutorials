@@ -6,7 +6,7 @@ These tutorials teach you the Python basics. You don't need any programming expe
 * Finish [Laptop Setup](../01_LaptopSetup/laptopSetup.md), so that Python works on your laptop.
 * Have your own copy and branch of this project. The [main README](../README.md#get-your-own-copy) shows you how.
 
-You don't need RobotPy for any of these.
+You don't need RobotPy for any of these. To run a file, use the command for your setup (uv or standard) from [Hello World](00_HelloWorld/HelloWorld.md#which-command-runs-python-on-your-laptop).
 
 ## Do these in order
 

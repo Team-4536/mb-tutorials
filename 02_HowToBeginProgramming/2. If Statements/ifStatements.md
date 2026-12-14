@@ -190,7 +190,6 @@ Use the random module to create a different number to guess each time.
 **Additional Resources**  
 [https\://www\.geeksforgeeks.org/python/python-match-case-statement/](https://www.geeksforgeeks.org/python/python-match-case-statement/)  
 [https\://www\.w3schools.com/python/python\_operators\_logical.asp](https://www.w3schools.com/python/python_operators_logical.asp)  
-[https\://www\.geeksforgeeks.org/python/python-match-case-statement/](https://www.geeksforgeeks.org/python/python-match-case-statement/)  
 [https\://www\.w3schools.com/python/python\_match.asp](https://www.w3schools.com/python/python_match.asp)  
 
 

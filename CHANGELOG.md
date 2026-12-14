@@ -4,6 +4,15 @@ All notable changes to the MinuteBots tutorials are recorded here.
 
 **How to update:** every merged change gets its own version. Bump the patch number (`0.1.0` → `0.1.1`) unless a mentor says otherwise, add a section at the top of this list, and put the version in the PR title (for example `v0.1.1: Fix typo in deploy tutorial`).
 
+## 0.1.5 (2026-12-13)
+
+### Changed
+- **uv comes first, standard second** in Hello World and Tutorial 3. The Debugger tutorial now says which Python to pick for each setup.
+- **Removed repeated material.** Clone and Branch and Using GitHub now link to the main README's steps. Robot Laptop Setup links to Tutorial 3 for the project files. The notes about the old 2025 example are no longer repeated in Tutorials 6 and 7, and Tutorial 7 has a new challenge.
+
+### Removed
+- `02_HowToBeginProgramming/Example/`, an older copy of Make A Variable.
+
 ## 0.1.4 (2026-12-13)
 
 ### Fixed

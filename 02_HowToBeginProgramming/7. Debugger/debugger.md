@@ -2,6 +2,12 @@
 The debugger when ran, goes through your code and shows how it is interpreted by the computer. 
 
 
+## before you start: pick your Python
+VS Code has to know which Python to use. Press **CTRL-SHIFT-P** (**CMD-SHIFT-P** on macOS) and run **Python: Select Interpreter**.
+
+* **uv setup:** pick Python 3.14. If it isn't listed, run `uv python find 3.14` in a terminal, then choose **Enter interpreter path...** and paste what it printed.
+* **Standard setup:** pick the Python 3.14 you installed.
+
 ## how to run the debugger:
 <img align="left" width="72" height="80" alt="Screenshot 2026-11-12 153914" src="https://github.com/user-attachments/assets/5649c7d2-3743-472d-85e1-516c095be3e4" />
 <br>

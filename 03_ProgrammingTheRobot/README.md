@@ -40,8 +40,6 @@ The standard column shows the Windows form `py -3.14`. On macOS, use `python3` i
 > **Don't mix the two in one project.** With uv, always go through `uv run` (not `pip install` or `py -3.14 -m robotpy`), so that every laptop uses the project's pinned versions.
 
 ## What every robot project folder contains
-This is a project set up with uv. A standard-setup project has the same files except `uv.lock`, `.python-version` and `.venv/`, and its `pyproject.toml` only needs the `[tool.robotpy]` section.
-
 Each robot project is its own uv project, in the folder that has `robot.py`. RobotPy needs `pyproject.toml` right next to `robot.py`, so there is **no** single uv project for the whole repository.
 
 ```text
@@ -55,7 +53,7 @@ donn/
 └── .venv/              installed packages: NOT committed
 ```
 
-Commit `pyproject.toml`, `uv.lock` and `.python-version` along with your code. Never commit `.venv/`. The [sample project](UserChallenges/donn) has all three uv files.
+This is a uv project; a standard one has no `uv.lock`, `.python-version` or `.venv/`. [Tutorial 3](03_FirstRobotProject/firstRobotProject.md#what-are-these-files) explains each file and which ones to commit. The [sample project](UserChallenges/donn) shows the uv files.
 
 > RobotPy 2026 uses `camelCase` names such as `teleopPeriodic`. The tutorials use those names from the start. The `RobotCode/robotPeriodicAndInit` project is a historical RobotPy 2025 example; do not use it as the version reference for these lessons.
 
