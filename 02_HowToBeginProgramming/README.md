@@ -3,6 +3,7 @@
 These tutorials teach you the Python basics. You don't need any programming experience.
 
 ## Before you start
+
 * Finish [Laptop Setup](../01_LaptopSetup/laptopSetup.md), so that Python works on your laptop.
 * Have your own copy and branch of this project. The [main README](../README.md#get-your-own-copy) shows you how.
 
@@ -11,7 +12,7 @@ You don't need RobotPy for any of these. To run a file, use the command for your
 ## Do these in order
 
 | # | Tutorial | What it covers |
-|---|----------|----------------|
+| --- | ---------- | ---------------- |
 | 0 | [Hello World](00_HelloWorld/HelloWorld.md) | Run and change your first Python program |
 | 1 | [Make A Variable](1.%20Make%20A%20Variable/makeAVariable.md) | Store numbers, text and true/false values |
 | 2 | [If Statements](2.%20If%20Statements/ifStatements.md) | Run code only when something is true |
