@@ -47,8 +47,8 @@ You need Git and VS Code for this part. **If your laptop doesn't have them yet, 
 
 ### Make your own branch
 
-1. Click the **Source Control** button in the VS Code sidebar (it looks like a tree).
-![The Source Control button in the VS Code sidebar](images/vscode-open-source-control.png)
+1. Click the **Source Control** button (![small picture of source control button](images/SourceControl_Icon.png)) in the VS Code sidebar (it looks like a tree).
+![Picture of the full VS code interfance with the Source Control button circled](images/vscode-open-source-control.png)
 
 1. Now you should be in Source Control. Press the three white dots in the corner, hover your mouse over **Branch**, then select **Create Branch...**
 ![The three dots menu, then Branch, then Create Branch](images/vscode-create-branch-menu.png)
