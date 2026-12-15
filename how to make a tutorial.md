@@ -6,7 +6,7 @@ things to include when creating a tutorial:
 - prerequisites: state what a student must already have completed/ or capable of doing before continuing this tutorial.
 - Explanations, examples, walkthrough
 - practice problems
-- if there are commands: show the **uv** command first, then the **standard** one
+- if there are commands: show the **uv** command (the tutorials use uv only)
 - link to another tutorial instead of repeating its steps
 
 use this link for formatting: <https://markdownlivepreview.com/>

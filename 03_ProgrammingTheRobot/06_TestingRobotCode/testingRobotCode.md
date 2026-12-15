@@ -16,16 +16,8 @@ By the end you will be able to run the built-in robot tests, read the results, a
 
 In your `03_ProgrammingTheRobot/UserChallenges/yourName/` folder:
 
-**uv:**
-
 ```bash
 uv run robotpy add-tests
-```
-
-**Standard:**
-
-```powershell
-py -3.14 -m robotpy add-tests
 ```
 
 For RobotPy 2026, this creates `tests/pyfrc_test.py`. It imports the basic tests supplied by **pyfrc** (RobotPy's testing package):
@@ -38,16 +30,8 @@ These tests exercise common robot modes and check that the robot code starts and
 
 ## Step 2. Run the tests
 
-**uv:**
-
 ```bash
 uv run robotpy test
-```
-
-**Standard:**
-
-```powershell
-py -3.14 -m robotpy test
 ```
 
 When everything works, the end of the output has a pytest summary with no failures. For example:
@@ -65,7 +49,7 @@ Each `.` is a test that passed. A failed test shows an **F**, along with a repor
 ## Step 3. Break it on purpose
 
 1. In `teleopPeriodic`, add a line that will crash, like `print(10 / 0)`.
-1. Run `uv run robotpy test` (standard: `py -3.14 -m robotpy test`) again. Which tests fail? Find `ZeroDivisionError` and the line number in the output.
+1. Run `uv run robotpy test` again. Which tests fail? Find `ZeroDivisionError` and the line number in the output.
 1. Remove the bad line and make sure all runnable tests pass again.
 
 ***
@@ -92,7 +76,7 @@ What it does:
 * `control.step_timing(...)` runs the robot for 2 seconds of **pretend** time in teleop, enabled. (It takes way less than 2 real seconds.)
 * `assert` means "this had better be true, or the test fails".
 
-Run `uv run robotpy test` (standard: `py -3.14 -m robotpy test`) and confirm the new test passes.
+Run `uv run robotpy test` and confirm the new test passes.
 
 ***
 
@@ -100,7 +84,7 @@ Run `uv run robotpy test` (standard: `py -3.14 -m robotpy test`) and confirm the
 
 Use the controller robot from [Tutorial 5](../05_Simulator/simulator.md) for this one.
 
-1. Make sure `uv run robotpy test` (standard: `py -3.14 -m robotpy test`) passes for it.
+1. Make sure `uv run robotpy test` passes for it.
 1. Write a test that checks the motor command is **zero** after the robot is disabled. Use `motor.get()` to read the motor command. The test runs teleop first, sets the motor to a nonzero value, then disables the robot:
 
    ```python
