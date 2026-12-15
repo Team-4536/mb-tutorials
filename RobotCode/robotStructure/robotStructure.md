@@ -8,7 +8,8 @@ Everything for **init** runs once right when the robot is enabled. After that ev
 
 To learn more about robot init and periodic watch this video:
 
-<iframe width="560" height="315" src="https://www.youtube.com/watch?v=n8HqPJGFrtA" frameborder="0" allowfullscreen></iframe>
+
+[![Init and Periodic Video](https://www.youtube.com/watch?v=n8HqPJGFrtA)](https://www.youtube.com/watch?v=n8HqPJGFrtA)
 
 
 
