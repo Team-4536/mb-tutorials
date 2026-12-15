@@ -209,7 +209,6 @@ Replace everything in `robot.py` with:
 import ntcore
 import wpilib
 
-
 class MyRobot(wpilib.TimedRobot):
     def __init__(self) -> None:
         super().__init__()
