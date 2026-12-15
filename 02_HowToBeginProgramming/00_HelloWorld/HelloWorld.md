@@ -12,17 +12,16 @@ This terminal is where you will enter all the commands to run Python programs (i
 
 ## Which command runs Python on your laptop?
 
-Use the setup you chose in [Laptop Setup](../../01_LaptopSetup/laptopSetup.md). The other Python basics tutorials use these same commands.
+Use **uv**, which you installed in [Laptop Setup](../../01_LaptopSetup/laptopSetup.md). The other Python basics tutorials use these same commands.
 
-| Setup | Check the version | Run a program |
-| ------- | ------------------- | --------------- |
-| **uv** | `uv run --python 3.14 python --version` | `uv run --python 3.14 MyHelloWorld.py` |
-| Standard, Windows | `py -3.14 --version` | `py -3.14 MyHelloWorld.py` |
-| Standard, macOS/Linux | `python3 --version` | `python3 MyHelloWorld.py` |
+| What it does | Command |
+| ------------ | ------- |
+| Checks the Python version | `uv run --python 3.14 python --version` |
+| Runs a program | `uv run --python 3.14 MyHelloWorld.py` |
 
 ## Check that Python is installed correctly
 
-Type the "Check the version" command for your setup into the new terminal. You should see something like this:
+Type the "Checks the Python version" command into the new terminal. You should see something like this:
 
 ```text
 Python 3.14.7
@@ -40,18 +39,10 @@ If you see an error such as `not recognized` or `command not found`, check [Comm
    cd 02_HowToBeginProgramming/00_HelloWorld
    ```
 
-2. Type the "Run a program" command for your setup.
-
-   **uv:**
+2. Type the "Runs a program" command.
 
    ```bash
    uv run --python 3.14 MyHelloWorld.py
-   ```
-
-   **Standard** (on macOS/Linux use `python3` instead of `py -3.14`):
-
-   ```powershell
-   py -3.14 MyHelloWorld.py
    ```
 
    You should see:

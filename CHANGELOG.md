@@ -4,6 +4,13 @@ All notable changes to the MinuteBots tutorials are recorded here.
 
 **How to update:** every merged change gets its own version. Bump the patch number (`0.1.0` → `0.1.1`) unless a mentor says otherwise, add a section at the top of this list, and put the version in the PR title (for example `v0.1.1: Fix typo in deploy tutorial`).
 
+## 0.1.10 (2026-12-15)
+
+### Removed
+
+- The standard Python commands (`py -3.14`, `python3`, `pip install`) from every tutorial. Only the uv commands are left.
+- The "uv or standard" choice in Laptop Setup, Robot Laptop Setup and Your First Robot Project. Each now has a single path, so Steps 2A/3A/4A are now Steps 2/3/4.
+
 ## 0.1.9 (2026-12-14)
 
 ### Fixed

@@ -6,8 +6,7 @@ The debugger when ran, goes through your code and shows how it is interpreted by
 
 VS Code has to know which Python to use. Press **CTRL-SHIFT-P** (**CMD-SHIFT-P** on macOS) and run **Python: Select Interpreter**.
 
-- **uv setup:** pick Python 3.14. If it isn't listed, run `uv python find 3.14` in a terminal, then choose **Enter interpreter path...** and paste what it printed.
-- **Standard setup:** pick the Python 3.14 you installed.
+Pick Python 3.14. If it isn't listed, run `uv python find 3.14` in a terminal, then choose **Enter interpreter path...** and paste what it printed.
 
 ## how to run the debugger
 

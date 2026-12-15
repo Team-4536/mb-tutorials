@@ -4,7 +4,7 @@ In this tutorial you will install the tools you need to write and run Python pro
 
 ## Goal
 
-By the end you will have Git, VS Code and Python 3.14 working on your laptop, set up one of two ways: **with uv** or **the standard way**.
+By the end you will have Git, VS Code and Python 3.14 working on your laptop, with Python installed by **uv**.
 
 ## Prerequisites
 
@@ -13,20 +13,6 @@ By the end you will have Git, VS Code and Python 3.14 working on your laptop, se
 * Ask a mentor first if the laptop needs an administrator password to install programs
 
 > **Team laptops:** many of these steps may already be done. Do the **"Check it"** step in each section first. If it works, skip to the next section.
-
-***
-
-## Choose your setup: uv or standard
-
-There are two ways to install Python. Both run the same code. **Pick one and use it for every tutorial**, including the robot ones. Ask a mentor if you aren't sure which one your laptop uses.
-
-| | **uv setup** | **Standard setup** |
-| --- | --- | --- |
-| Installs Python with | `uv python install 3.14` | The installer from python.org (or Linux packages) |
-| Runs a Python file with | `uv run --python 3.14 myFile.py` | `py myFile.py` (Windows) or `python3 myFile.py` (macOS/Linux) |
-| Good for | Keeping every laptop on exactly the same versions | Laptops that already have Python installed |
-
-Do Steps 1 and 2 whichever setup you pick. Then do **Step 3A** (uv) **or** **Step 3B** (standard), not both.
 
 ***
 
@@ -76,13 +62,11 @@ Look for **Visual Studio Code** in the Start menu, Applications folder or app la
 
 ***
 
-## Step 3A. Python with uv
-
-*Skip to [Step 3B](#step-3b-python-the-standard-way) if you picked the standard setup.*
+## Step 3. Python with uv
 
 **[uv](https://docs.astral.sh/uv/)** is a tool that installs Python and keeps track of the packages each project uses.
 
-### 3A.1 Install uv
+### 3.1 Install uv
 
 #### Check it
 
@@ -92,7 +76,7 @@ Open a terminal and type:
 uv --version
 ```
 
-If you see something like `uv 0.x.y`, skip to 3A.2.
+If you see something like `uv 0.x.y`, skip to 3.2.
 
 #### Install it
 
@@ -112,7 +96,7 @@ Close the terminal, open a **new** one and run `uv --version` again. If the comm
 
 > **Already have uv?** Run `uv self update` once at the start of the season to get the latest version.
 
-### 3A.2 Install Python 3.14 with uv
+### 3.2 Install Python 3.14 with uv
 
 #### Check it
 
@@ -130,40 +114,6 @@ uv python install 3.14
 
 uv downloads its own copy of Python 3.14. It doesn't change any other Python already on the laptop, and you don't need the python.org installer.
 
-**Now skip to the [Challenge](#challenge).**
-
-***
-
-## Step 3B. Python the standard way
-
-*Skip this step if you did [Step 3A](#step-3a-python-with-uv).*
-
-### Check it
-
-Open a terminal. Use the command for your computer:
-
-**Windows:**
-
-```powershell
-py -3.14 --version
-```
-
-**macOS or Linux:**
-
-```bash
-python3 --version
-```
-
-For these tutorials, use Python **3.14.x**. If the command is missing or prints a different version, install the latest Python 3.14 release.
-
-### Install it
-
-* **Windows:** download the installer from [python.org](https://www.python.org/downloads/) and run it. **On the first screen, check "Add python.exe to PATH".**
-* **macOS:** download the installer from [python.org](https://www.python.org/downloads/) and run it.
-* **Linux:** use your distribution's package manager. On Ubuntu: `sudo apt install python3.14 python3.14-venv`. If `python3` is still a different version afterward, type `python3.14` instead of `python3`.
-
-Close and reopen the terminal, then repeat the version check above.
-
 ***
 
 ## Why Python 3.14?
@@ -176,8 +126,7 @@ The robot tools (RobotPy) only work with certain Python versions, and the robot 
 
 | What you see | What to try |
 | -------------- | ------------- |
-| `uv: command not found` / `'uv' is not recognized` (uv setup) | Close **all** terminals and VS Code, then open them again. If it still fails, run the 3A.1 install again. |
-| `py` or `python3` not found, or it isn't 3.14 (standard setup) | Install Python 3.14 (Step 3B). On Windows, make sure "Add python.exe to PATH" was checked. |
+| `uv: command not found` / `'uv' is not recognized` | Close **all** terminals and VS Code, then open them again. If it still fails, run the 3.1 install again. |
 | `git` or `code` not found right after you installed it | Close **all** terminals, then open a new one. |
 
 ***
@@ -186,21 +135,11 @@ The robot tools (RobotPy) only work with certain Python versions, and the robot 
 
 Show a mentor or captain a terminal that has the output of these commands.
 
-**uv setup:**
-
 ```bash
 git --version
 code --version
 uv --version
 uv python find 3.14
-```
-
-**Standard setup** (on macOS/Linux use `python3` instead of `py -3.14`):
-
-```bash
-git --version
-code --version
-py -3.14 --version
 ```
 
 **Next:** if you don't have your own copy of this project yet, [get one](../README.md#get-your-own-copy). Then start [How to Begin Programming](../02_HowToBeginProgramming/README.md).

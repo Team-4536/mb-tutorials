@@ -15,7 +15,7 @@ Outstanding work on the tutorials as of 2026-12-13 (v0.1.7), ready to copy into 
 | 7 | Fix the sample project `robot.py` | Every line is commented out, so there is no robot to run | [UserChallenges/donn/robot.py](03_ProgrammingTheRobot/UserChallenges/donn/robot.py) |
 | 8 | Match practice branch names | The five `practice.py` files in folders 1 to 5 say `yourName-practice-2026`; the README says `yourName-practice` | [02_HowToBeginProgramming](02_HowToBeginProgramming/README.md) |
 | 9 | Update or remove the 2025 `RobotCode` example | It uses RobotPy 2025, and Tutorial 4 still has students read it | [RobotCode](RobotCode), [Tutorial 4](03_ProgrammingTheRobot/04_RobotLifecycle/robotLifecycle.md) |
-| 10 | Test the tutorials on a Windows laptop and a robot | Check both setups (uv and standard), VS Code debugging and deploying. So far only the main uv commands have been run, on Linux | All tutorials |
+| 10 | Test the tutorials on a Windows laptop and a robot | Check the uv setup, VS Code debugging and deploying. So far only the main uv commands have been run, on Linux | All tutorials |
 | 11 | Move the tutorials to RobotPy 2027 | Do this after the 2026 season | [Programming the Robot](03_ProgrammingTheRobot/README.md) |
 
 ## Subsystem tutorials (new)
@@ -64,7 +64,7 @@ Copy this checklist into each of those issues.
 
 - Make a RobotPy 2026 project that uses the pattern from item 12. It should have the shared structure but no robot parts yet.
 - Decide where the project goes, and how students copy it into their `UserChallenges` folder.
-- **Done when:** a student can copy it, start the simulator and pass the built-in tests, with both the uv and standard setups.
+- **Done when:** a student can copy it, start the simulator and pass the built-in tests, with the uv setup.
 
 #### 14. Write the first subsystem tutorial: intake
 
