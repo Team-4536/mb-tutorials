@@ -62,7 +62,7 @@ Do this every time you finish a chunk of work, and **always** before you leave f
 
 ***
 
-## Note for Future Branches: Always get the newest code (pull) first
+## Note for Future Branches: Always get the newest code first
 
 Since we just cloned the repository, our branch is entirely up to date (or techinically "ahead" of main, because we made a small change).
 
