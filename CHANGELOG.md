@@ -11,8 +11,8 @@ All notable changes to the MinuteBots tutorials are recorded here.
 - `Clone and Branch` now uses **mb-tutorials** from start to finish, so it matches the challenge and the next tutorial. Before, Step 1 said to clone a robot repo while the challenge used mb-tutorials.
 - Students now work only in `03_ProgrammingTheRobot/UserChallenges/yourName/`. A new step shows how to make that folder and a first file, and the challenge uses the single `yourName-practice` branch instead of a second `yourName-robot` branch.
 - Removed the confusing "or Publish Branch" in the commit step (the branch is already published in Step 2). Added a check on GitHub that the push worked, a GitHub sign-in note, and a "pull, work, save" loop.
-- The tutorial now links to the Git Helper for branches, pull, conflicts, undo and pull requests, and has an optional pull request bonus.
-- `Helpers/gitHelper.md` no longer assumes the starting branch is always `main`.
+- The tutorial branches from `main` and now ends with a full pull request step (Step 6): update from `main`, open the PR, get a review, merge, and clean up. The challenge includes the pull request.
+- The tutorial links to the Git Helper for branches, pull, conflicts, undo and pull requests.
 
 ## 0.1.11 (2026-12-16)
 

@@ -114,7 +114,7 @@ git rebase --abort
 
 A branch is your own copy of the code. Make one for every new job.
 
-1. Switch to the branch you want to start from, and update it. We use `main` here as the example. **Your team may start from a different branch**, so ask a mentor which one:
+1. Switch to the branch you want to start from, and update it:
 
     ```bash
     git switch main
@@ -178,7 +178,7 @@ A pull request asks the team to review your branch and merge it into theirs.
 1. Commit and push all your work. Check that `git status` says `nothing to commit`.
 1. Update your branch with the newest code (section 5, "Bring the newest main into your branch"), and push again.
 1. On GitHub, open the repo. A yellow bar says **yourName-practice had recent pushes**. Click **Compare & pull request**. (If you don't see the bar, click **Pull requests**, then **New pull request**.)
-1. Check the two branches at the top: **base** is where your work is going (ask a mentor which branch; often `main`), and **compare** is your branch.
+1. Check the two branches at the top: **base** is where your work is going (usually `main`), and **compare** is your branch.
 1. Write a short **title** that says what changed, and a **description** of what you did and how you tested it. Mention the issue it finishes, for example `Closes #12`.
 1. Click **Create pull request**.
 1. Ask a mentor or captain to review it. Answer each comment, or fix it and push again. The PR updates by itself.

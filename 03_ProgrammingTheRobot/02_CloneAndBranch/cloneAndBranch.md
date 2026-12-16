@@ -4,7 +4,7 @@ All of our code lives on GitHub in the **Team-4536** organization. In this tutor
 
 ## Goal
 
-By the end you will have **mb-tutorials** open in VS Code on your own published branch, with your own named folder in `UserChallenges`. You will have committed a file there and pushed it to GitHub.
+By the end you will have **mb-tutorials** open in VS Code on your own published branch, with your own named folder in `UserChallenges`. You will have committed a file there, pushed it to GitHub, and opened a pull request so a mentor can review it and merge it into `main`.
 
 ## Prerequisites
 
@@ -24,6 +24,8 @@ By the end you will have **mb-tutorials** open in VS Code on your own published 
 * **Commit**: a saved snapshot of your changes, with a message that describes them.
 * **Push / Publish**: send your commits up to GitHub, so they are safe and other people can see them.
 * **Pull**: get other people's new commits from GitHub.
+* **`main`**: the team's official branch. Everyone's finished work ends up here.
+* **Pull request (PR)**: a request on GitHub to merge your branch into `main`, so a mentor can review it first.
 
 ***
 
@@ -51,7 +53,7 @@ Follow [Get your own copy](../../README.md#get-your-own-copy) in the main README
 
 ## Step 2. Make your own branch
 
-Look at the bottom left corner of VS Code. It shows the branch you are on. Your new branch is a copy of **that** branch, so ask a mentor which one to start from if you aren't sure.
+Look at the bottom left corner of VS Code. It should say `main`. Your new branch is a copy of the branch you are on, so make sure it is `main` first. (If it says something else, click it and choose `main`.)
 
 Follow [Make your own branch](../../README.md#make-your-own-branch) in the main README, and name it `yourName-practice`. That section ends with **Publish Branch**, so when you finish, your branch is already on GitHub.
 
@@ -99,15 +101,44 @@ This is the loop you will repeat for every tutorial:
 
 ***
 
+## Step 6. Open a pull request
+
+A pull request asks a mentor to review your branch and merge it into `main`. This is how all work gets into the team's code.
+
+1. Make sure everything is committed and synced (Step 4). In Source Control, **Changes** should be empty.
+1. Bring in anything new from `main`. In the terminal (**Terminal --> New Terminal**), run:
+
+    ```bash
+    git fetch
+    git merge origin/main
+    ```
+
+    If Git reports a conflict, see [Fix a merge conflict](../../Helpers/gitHelper.md#extra-fix-a-merge-conflict). Then click **Sync Changes**.
+1. On GitHub, open the repo. A yellow bar says **yourName-practice had recent pushes**. Click **Compare & pull request**. (If you don't see it, click **Pull requests**, then **New pull request**.)
+1. Check the two branches at the top: **base** should be `main`, and **compare** should be `yourName-practice`.
+1. Write a short **title** (for example `Add donn's hello file`) and a one or two sentence **description** of what you did.
+1. Click **Create pull request**.
+1. Ask a mentor or captain to review it. If they leave comments, fix the files, commit, and sync. The pull request updates by itself.
+1. When it is approved, click **Merge pull request**, then **Delete branch**.
+
+**Afterward, clean up your laptop** so your next job starts from fresh code:
+
+```bash
+git switch main
+git pull
+git branch -d yourName-practice
+```
+
+For your next tutorial, make a new branch from the updated `main` (Step 2). For every command here, see [Create a pull request](../../Helpers/gitHelper.md#6-create-a-pull-request) in the Git Helper.
+
+***
+
 ## Challenge
 
-1. Clone **mb-tutorials** (if you haven't already) and make your `yourName-practice` branch.
+1. Clone **mb-tutorials** (if you haven't already) and make your `yourName-practice` branch from `main`.
 1. Make your named folder in `UserChallenges`, with `hello.txt` inside it.
 1. Commit it with a good message and push it.
-1. Show a mentor or captain your commit on GitHub (in the repo, click the branch dropdown, choose your branch, then click **Commits**).
-
-### Bonus: open a pull request
-
-Your work reaches the rest of the team through a **pull request**: a request that a mentor review your branch before it is merged. Follow [Create a pull request](../../Helpers/gitHelper.md#6-create-a-pull-request) in the Git Helper, and show the mentor. Don't delete your branch afterward. You will keep using it for the next tutorials.
+1. Open a pull request into `main`.
+1. Show a mentor or captain your pull request. Once it is merged, clean up your branch.
 
 **Next:** [3. Your First Robot Project](../03_FirstRobotProject/firstRobotProject.md)
