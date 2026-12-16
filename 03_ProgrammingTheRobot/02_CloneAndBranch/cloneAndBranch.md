@@ -45,20 +45,30 @@ Look at the bottom left corner of VS Code. It shows which branch you are on. **A
 
 ## Step 3. Save your work (commit and push)
 
-Do this every time you finish a chunk of work, and **always** before you leave for the day.
+Next we will make a small change to the code and then save that to your branch.  We call saving "commit" (select and describe your change) and "push" (sending the changes to GitHub).
 
+1. Create a new directory under the folder UserChallenges, name it firstName_lastName.
+1. Create a new file called yourName.txt in the firstName_lastName directory. Type something in it, then save it.
+    > If you don't know how to create directories and files, please ask a senior member.
 1. Click the **Source Control** icon. Your changed files are listed under **Changes**.
-1. Type a short message in the box that says what you did. For example: `Added teleop timer`.
+1. Hover over myFile.txt in the left nav pane, click the "+" sign to "Stage Changes" (This selects which files are included in the commit.)
+1. Type a short message in the box that says what you did. For example: `Added test file`.
 1. Click **Commit**. If VS Code asks "stage all your changes?", click **Yes**.
 1. Click **Sync Changes** (or **Publish Branch** if you haven't published yet).
 
 > If you don't push your commits, your work is only on that one laptop. When you switch laptops (or someone else uses yours), it is gone!
 
+Do this every time you finish a chunk of work, and **always** before you leave for the day.
+
 ***
 
-## Step 4. Get the newest code (pull)
+## Note for Future Branches: Always get the newest code (pull) first
 
-When you sit down to work, click **Sync Changes** in Source Control (or the circular arrows next to the branch name at the bottom left). This gets new commits from GitHub for your branch.
+Since we just cloned the repository, our branch is entirely up to date (or techinically "ahead" of main, because we made a small change).
+
+However, next time you create a new **Branch** you will want update main with all the latest changes other people have made before creating the branch.
+
+To update your branch (also called "Pull" or "Sync") click **Source Control** then click "..." then click "Pull".
 
 ***
 
