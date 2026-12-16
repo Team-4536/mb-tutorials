@@ -71,5 +71,6 @@ Open a tutorial (a file ending in `.md`), then press the preview button in the t
 ## More help
 
 * [Using GitHub](using%20GitHub%20tutorial.md): what GitHub is, and how the team uses issues
+* [Git Helper](Helpers/gitHelper.md): fetch, pull, rebase, branch, merge and pull requests, as a quick reference
 * [How to make a tutorial](how%20to%20make%20a%20tutorial.md): add your own tutorial, starting from the [blank tutorial](00_blankTutorial/readme.md)
 * [Changelog](CHANGELOG.md): what has changed in these tutorials
