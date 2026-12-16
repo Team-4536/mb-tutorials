@@ -4,6 +4,12 @@ All notable changes to the MinuteBots tutorials are recorded here.
 
 **How to update:** every merged change gets its own version. Bump the patch number (`0.1.0` → `0.1.1`) unless a mentor says otherwise, add a section at the top of this list, and put the version in the PR title (for example `v0.1.1: Fix typo in deploy tutorial`).
 
+## 0.1.11 (2026-12-16)
+
+### Added
+
+- `Helpers/gitHelper.md`, a Git quick reference: fetch, pull, rebase, create a branch, merge and create a pull request. It also has short extras on conflicts, stash, undoing and looking around, plus practice problems. It is linked from the README for now and is meant to be linked from other tutorials.
+
 ## 0.1.10 (2026-12-15)
 
 ### Removed
