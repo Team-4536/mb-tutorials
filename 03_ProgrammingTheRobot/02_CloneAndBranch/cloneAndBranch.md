@@ -1,10 +1,10 @@
-# 2. Clone a Robot Repository and Make a Branch
+# 2. Clone and Branch: Your Practice Space
 
-All of our robot code lives on GitHub in the **Team-4536** organization. In this tutorial you will copy ("clone") a robot code repository onto your laptop, then make your own branch to work in.
+All of our code lives on GitHub in the **Team-4536** organization. In this tutorial you will copy ("clone") the **mb-tutorials** repository onto your laptop, make your own branch, and learn the save-and-share loop you will use every time you work.
 
 ## Goal
 
-By the end you will have a team repository open in VS Code on your own published branch, and you will know how to save ("commit") your work and send it ("push") to GitHub.
+By the end you will have **mb-tutorials** open in VS Code on your own published branch, with your own named folder in `UserChallenges`. You will have committed a file there and pushed it to GitHub.
 
 ## Prerequisites
 
@@ -12,13 +12,13 @@ By the end you will have a team repository open in VS Code on your own published
 * A GitHub account that has been added to the Team-4536 organization (ask a mentor)
 * Read [using GitHub tutorial](../../using%20GitHub%20tutorial.md) for what GitHub, repositories and issues are
 
-> If you already cloned **mb-tutorials** with the [main README](../../README.md), you already know most of this. The steps are the same for any robot repository.
+> **Need the commands instead of the buttons?** Everything here is also in the [Git Helper](../../Helpers/gitHelper.md). Keep it handy. This tutorial links to the part you need at each step.
 
 ***
 
 ## Vocabulary
 
-* **Repository ("repo")**: a project folder that Git keeps a history of. For example, `mb-tutorials` or this year's robot code repo.
+* **Repository ("repo")**: a project folder that Git keeps a history of. For example, `mb-tutorials`.
 * **Clone**: download a copy of a repo onto your laptop.
 * **Branch**: your own copy of the code inside the repo. Changes on your branch don't affect anybody else until they are merged.
 * **Commit**: a saved snapshot of your changes, with a message that describes them.
@@ -27,46 +27,87 @@ By the end you will have a team repository open in VS Code on your own published
 
 ***
 
+## Where you work: your `UserChallenges` folder
+
+Every tutorial from here on has you write code. **All of your work goes in one place:**
+
+```text
+03_ProgrammingTheRobot/UserChallenges/yourName/
+```
+
+Nothing else in the repo is yours to change. Keeping to your own folder means you can't break anyone else's work, and a mentor knows where to look.
+
+***
+
 ## Step 1. Clone the repository
 
-Follow [Get your own copy](../../README.md#get-your-own-copy) in the main README (it has pictures), with one difference: copy the **HTTPS** link of the robot repository you want. Ask which one; this season's robot repo is in [github.com/Team-4536](https://github.com/Team-4536).
+Follow [Get your own copy](../../README.md#get-your-own-copy) in the main README. It has pictures. Clone **mb-tutorials**.
 
 > **Important:** keep repos in `C:\repos`, **not** in OneDrive, Desktop or Documents. OneDrive syncing can lock files and break Git and the robot tools.
+
+> **First time?** VS Code may open a browser window and ask you to sign in to GitHub. Sign in with the account a mentor added to Team-4536, then come back to VS Code.
 
 ***
 
 ## Step 2. Make your own branch
 
-Follow [Make your own branch](../../README.md#make-your-own-branch) in the main README, using a name like `yourName-practice`.
+Look at the bottom left corner of VS Code. It shows the branch you are on. Your new branch is a copy of **that** branch, so ask a mentor which one to start from if you aren't sure.
 
-Look at the bottom left corner of VS Code. It shows which branch you are on. **Always check it before you start working.**
+Follow [Make your own branch](../../README.md#make-your-own-branch) in the main README, and name it `yourName-practice`. That section ends with **Publish Branch**, so when you finish, your branch is already on GitHub.
+
+Look at the bottom left again. It should now show `yourName-practice`. **Always check it before you start working.**
+
+> Want to do this from the terminal? See [Create a branch](../../Helpers/gitHelper.md#4-create-a-branch) in the Git Helper.
 
 ***
 
-## Step 3. Save your work (commit and push)
+## Step 3. Make your folder and a file
+
+1. Click the **Explorer** icon (top icon on the left).
+1. Open `03_ProgrammingTheRobot`, then right-click the `UserChallenges` folder and choose **New Folder...**. If `UserChallenges` isn't there, make it inside `03_ProgrammingTheRobot` first.
+1. Name the new folder after yourself, with no spaces (for example `donn`).
+1. Right-click your new folder and choose **New File...**. Name it `hello.txt`.
+1. Type one sentence in it about what you want to program on the robot, and save with **Ctrl+S**.
+
+***
+
+## Step 4. Save your work (commit and push)
 
 Do this every time you finish a chunk of work, and **always** before you leave for the day.
 
-1. Click the **Source Control** icon. Your changed files are listed under **Changes**.
-1. Type a short message in the box that says what you did. For example: `Added teleop timer`.
+1. Click the **Source Control** icon. Your new file is listed under **Changes**.
+1. Type a short message in the box that says what you did. For example: `Added my hello file`.
 1. Click **Commit**. If VS Code asks "stage all your changes?", click **Yes**.
-1. Click **Sync Changes** (or **Publish Branch** if you haven't published yet).
+1. Click **Sync Changes**.
+
+Check that it worked: on GitHub, open the repo, click the branch dropdown, choose `yourName-practice`, and find your folder. Then click **Commits** to see your message at the top.
 
 > If you don't push your commits, your work is only on that one laptop. When you switch laptops (or someone else uses yours), it is gone!
 
 ***
 
-## Step 4. Get the newest code (pull)
+## Step 5. Every time you sit down: pull, work, save
 
-When you sit down to work, click **Sync Changes** in Source Control (or the circular arrows next to the branch name at the bottom left). This gets new commits from GitHub for your branch.
+This is the loop you will repeat for every tutorial:
+
+1. **Pull.** Click **Sync Changes** in Source Control (or the circular arrows next to the branch name at the bottom left). This gets new commits from GitHub for your branch.
+1. **Check the branch** at the bottom left says `yourName-practice`.
+1. **Work** in your `UserChallenges/yourName` folder.
+1. **Commit and sync**, as in Step 4.
+
+> **If something goes wrong:** VS Code or Git may say you have changes in the way, or a conflict. Don't panic and don't delete anything. See [Pull](../../Helpers/gitHelper.md#2-pull-get-the-newest-code), [Fix a merge conflict](../../Helpers/gitHelper.md#extra-fix-a-merge-conflict) and [Undo things](../../Helpers/gitHelper.md#extra-undo-things) in the Git Helper, or ask a mentor.
 
 ***
 
 ## Challenge
 
-1. Clone **mb-tutorials** (if you haven't already) and make a branch named `yourName-robot`.
-1. Make a new file in your branch called `yourName.txt` and write one sentence about what you want to program on the robot.
+1. Clone **mb-tutorials** (if you haven't already) and make your `yourName-practice` branch.
+1. Make your named folder in `UserChallenges`, with `hello.txt` inside it.
 1. Commit it with a good message and push it.
 1. Show a mentor or captain your commit on GitHub (in the repo, click the branch dropdown, choose your branch, then click **Commits**).
+
+### Bonus: open a pull request
+
+Your work reaches the rest of the team through a **pull request**: a request that a mentor review your branch before it is merged. Follow [Create a pull request](../../Helpers/gitHelper.md#6-create-a-pull-request) in the Git Helper, and show the mentor. Don't delete your branch afterward. You will keep using it for the next tutorials.
 
 **Next:** [3. Your First Robot Project](../03_FirstRobotProject/firstRobotProject.md)
