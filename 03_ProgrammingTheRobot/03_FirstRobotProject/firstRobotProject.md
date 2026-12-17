@@ -12,7 +12,7 @@ for (plus `uv.lock` and `.python-version`).
 ## Prerequisites
 
 * [2. Clone and Branch](../02_CloneAndBranch/cloneAndBranch.md). You should
-  be on your own branch of **mb-tutorials**.
+  have **mb-tutorials** cloned and know how to commit, push and open a pull request.
 * Your laptop set up as described in
   [Tutorial 1](../01_RobotLaptopSetup/robotLaptopSetup.md), with uv. Ask a mentor for the team's exact RobotPy
   version (these tutorials use `2026.2.2`).
@@ -21,7 +21,20 @@ for (plus `uv.lock` and `.python-version`).
 
 ***
 
-## Step 1. Make a folder for your project
+## Step 1. Make a new branch
+
+Each tutorial gets a fresh branch, so you go through the whole process again. This time the branch is for your robot project.
+
+1. Make sure you finished the cleanup at the end of [2. Clone and Branch](../02_CloneAndBranch/cloneAndBranch.md#step-6-open-a-pull-request) (switch to `main`, pull, and delete `yourName-practice`). That leaves you on `main` with the newest code.
+1. Look at the bottom left of VS Code. It should say `main`. If it doesn't, click it and choose `main`, then click **Sync Changes**.
+1. Make a new branch named `yourName-robot` and publish it. Use the same steps as before: [Make your own branch](../../README.md#make-your-own-branch).
+1. Check that the bottom left now says `yourName-robot`.
+
+> Need the commands? See [Create a branch](../../Helpers/gitHelper.md#4-create-a-branch) in the Git Helper.
+
+***
+
+## Step 2. Make a folder for your project
 
 1. In VS Code, in the **Explorer** (top icon on the left), navigate to the
    `03_ProgrammingTheRobot` folder and find the `UserChallenges` subfolder.
@@ -44,7 +57,7 @@ for (plus `uv.lock` and `.python-version`).
 
 ***
 
-## Step 2. Create the uv project
+## Step 3. Create the uv project
 
 Run these three commands, one at a time, in your folder. Replace
 `donn-robot` with your own name (use only lowercase letters, numbers and
@@ -64,7 +77,7 @@ uv add "robotpy==2026.2.2"
   installs RobotPy into it and writes `uv.lock`. The first time takes a
   few minutes.
 
-## Step 3. Create the robot files
+## Step 4. Create the robot files
 
 ```powershell
 uv run robotpy init
@@ -79,7 +92,7 @@ INFO : init : Created ...\.gitignore
 
 (`robotpy init` doesn't change `pyproject.toml` because uv already made it.)
 
-## Step 4. Tell RobotPy what the robot needs
+## Step 5. Tell RobotPy what the robot needs
 
 RobotPy reads its own `[tool.robotpy]` section of `pyproject.toml` to
 decide what to install **on the roboRIO**. uv doesn't make this section,
@@ -103,7 +116,7 @@ This downloads the files the **roboRIO** will need, so you can deploy
 later without internet. `--no-install` tells RobotPy not to install
 anything on your laptop, because uv already did that.
 
-> If you forget Step 4, `sync` and `deploy` stop with
+> If you forget Step 5, `sync` and `deploy` stop with
 > `pyproject.toml must have [tool.robotpy] section`.
 
 ## What are these files?
@@ -194,7 +207,7 @@ Right now it just says `# TODO: insert robot code here`. Let's fix that.
 
 ***
 
-## Step 5. Write your robot
+## Step 6. Write your robot
 
 > **What is a class?** A class is a blueprint for an object.
 > `class MyRobot(wpilib.TimedRobot):` means "MyRobot is a kind of
@@ -237,7 +250,7 @@ What it does:
 
 (You'll learn exactly when every method runs in the next tutorial.)
 
-## Step 6. Run it
+## Step 7. Run it
 
 ```powershell
 uv run robotpy sim
@@ -258,6 +271,7 @@ click in the terminal and press **CTRL-C**) to stop the robot.
    and `.gitignore` on your branch. Also commit `uv.lock` and
    `.python-version`, and check that `.venv` is **not** in the list of
    changes.
+1. Open a pull request into `main`, as in [Clone and Branch, Step 6](../02_CloneAndBranch/cloneAndBranch.md#step-6-open-a-pull-request). A mentor or captain merges it and tells you. Then clean up your branch.
 
 > **Working on someone else's robot project** (for example after cloning
 > the team's robot code)? You don't run `init`. Just `cd` into the folder
