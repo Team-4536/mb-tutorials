@@ -4,6 +4,12 @@ All notable changes to the MinuteBots tutorials are recorded here.
 
 **How to update:** every merged change gets its own version. Bump the patch number (`0.1.0` → `0.1.1`) unless a mentor says otherwise, add a section at the top of this list, and put the version in the PR title (for example `v0.1.1: Fix typo in deploy tutorial`).
 
+## 0.1.14 (2026-12-17)
+
+### Changed
+
+- `main` is now protected. All changes go through a pull request, and at least one mentor or captain must approve it (`.github/CODEOWNERS`).
+
 ## 0.1.13 (2026-12-17)
 
 ### Changed
