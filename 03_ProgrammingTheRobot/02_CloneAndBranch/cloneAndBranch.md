@@ -4,7 +4,7 @@ All of our code lives on GitHub in the **Team-4536** organization. In this tutor
 
 ## Goal
 
-By the end you will have **mb-tutorials** open in VS Code on your own published branch, with your own named folder in `UserChallenges`. You will have committed a file there, pushed it to GitHub, and opened a pull request so a mentor can review it and merge it into `main`.
+By the end you will have **mb-tutorials** open in VS Code on your own published branch, with your own named folder in `UserChallenges`. You will have committed a file there, pushed it to GitHub, and opened a pull request so a mentor can review it and merge it into `main` for you.
 
 ## Prerequisites
 
@@ -103,7 +103,7 @@ This is the loop you will repeat for every tutorial:
 
 ## Step 6. Open a pull request
 
-A pull request asks a mentor to review your branch and merge it into `main`. This is how all work gets into the team's code.
+A pull request asks a mentor to review your branch and merge it into `main`. The mentor does the merging, not you. This is how all work gets into the team's code.
 
 1. Make sure everything is committed and synced (Step 4). In Source Control, **Changes** should be empty.
 1. Bring in anything new from `main`. In the terminal (**Terminal --> New Terminal**), run:
@@ -119,9 +119,9 @@ A pull request asks a mentor to review your branch and merge it into `main`. Thi
 1. Write a short **title** (for example `Add donn's hello file`) and a one or two sentence **description** of what you did.
 1. Click **Create pull request**.
 1. Ask a mentor or captain to review it. If they leave comments, fix the files, commit, and sync. The pull request updates by itself.
-1. When it is approved, click **Merge pull request**, then **Delete branch**.
+1. When it is approved, a mentor or captain merges it into `main` and tells you. **You don't merge your own pull request.** They also delete your branch on GitHub.
 
-**Afterward, clean up your laptop** so your next job starts from fresh code:
+**After they tell you it is merged, clean up your laptop** so your next job starts from fresh code:
 
 ```bash
 git switch main
@@ -139,6 +139,6 @@ For your next tutorial, make a new branch from the updated `main` (Step 2). For 
 1. Make your named folder in `UserChallenges`, with `hello.txt` inside it.
 1. Commit it with a good message and push it.
 1. Open a pull request into `main`.
-1. Show a mentor or captain your pull request. Once it is merged, clean up your branch.
+1. Show a mentor or captain your pull request. Once a mentor or captain tells you it is merged, clean up your branch.
 
 **Next:** [3. Your First Robot Project](../03_FirstRobotProject/firstRobotProject.md)

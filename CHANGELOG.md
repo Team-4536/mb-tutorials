@@ -12,6 +12,8 @@ All notable changes to the MinuteBots tutorials are recorded here.
 - Students now work only in `03_ProgrammingTheRobot/UserChallenges/yourName/`. A new step shows how to make that folder and a first file, and the challenge uses the single `yourName-practice` branch instead of a second `yourName-robot` branch.
 - Removed the confusing "or Publish Branch" in the commit step (the branch is already published in Step 2). Added a check on GitHub that the push worked, a GitHub sign-in note, and a "pull, work, save" loop.
 - The tutorial branches from `main` and now ends with a full pull request step (Step 6): update from `main`, open the PR, get a review, merge, and clean up. The challenge includes the pull request.
+- Users no longer merge their own pull requests. A mentor or captain merges the approved pull request into `main` and tells them, then they clean up their laptop. Same wording in the Git Helper.
+- `Your First Robot Project` starts with a new Step 1: make a fresh `yourName-robot` branch from updated `main`. Its challenge ends with a pull request. Later steps were renumbered.
 - The tutorial links to the Git Helper for branches, pull, conflicts, undo and pull requests.
 
 ## 0.1.11 (2026-12-16)

@@ -182,9 +182,9 @@ A pull request asks the team to review your branch and merge it into theirs.
 1. Write a short **title** that says what changed, and a **description** of what you did and how you tested it. Mention the issue it finishes, for example `Closes #12`.
 1. Click **Create pull request**.
 1. Ask a mentor or captain to review it. Answer each comment, or fix it and push again. The PR updates by itself.
-1. Once it is approved, click **Merge pull request**, then **Delete branch**.
+1. Once it is approved, a mentor or captain merges it (**Merge pull request**, then **Delete branch**) and tells you. You don't merge your own pull request.
 
-**Afterward, clean up your laptop:**
+**After they tell you it is merged, clean up your laptop:**
 
 ```bash
 git switch main
@@ -278,7 +278,7 @@ Use your own practice branch, so nothing here can hurt anyone.
 1. Make a file called `yourName-git.txt` with one sentence in it. Commit and push it.
 1. Ask a mentor to add a commit to `main` (or make one on GitHub in a different file). Then run `git fetch` and `git rebase origin/main`. Check `git log --oneline` to see your commit sitting on top.
 1. Make a **conflict** on purpose: change the same line of a file on two branches, then merge one into the other. Fix it using [Fix a merge conflict](#extra-fix-a-merge-conflict).
-1. Open a pull request for your branch. Show it to a mentor. Once it's merged, delete the branch on GitHub and on your laptop.
+1. Open a pull request for your branch. Show it to a mentor. Once they have merged it, delete the branch on your laptop.
 
 ## Quick reference
 
