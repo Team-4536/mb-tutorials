@@ -2,6 +2,15 @@
 
 In this tutorial you will learn how to create and run your first Python program.
 
+## Make your branch and your folder
+
+All of your Python practice goes in your own folder, on your own branch.
+
+1. Check that you finished [Clone and Branch](../00_CloneAndBranch/cloneAndBranch.md), and that its cleanup left you on `main` with the newest code.
+1. Make a new branch named `yourName-python` and publish it, as in [Clone and Branch, Step 2](../00_CloneAndBranch/cloneAndBranch.md#step-2-make-your-own-branch).
+1. In the **Explorer**, open `UserSubmissions`, then your own folder (you made it in Clone and Branch). Right-click it and choose **New Folder...**, and name the new folder `pythonBasics`.
+1. In `02_HowToBeginProgramming/00_HelloWorld`, right-click `MyHelloWorld.py` and choose **Copy**. Then right-click your `pythonBasics` folder and choose **Paste**. You will edit your copy, so the original stays the same for the next person.
+
 ## Open a Terminal
 
 1. Open a new Terminal Window using Terminal --> New Terminal
@@ -33,10 +42,10 @@ If you see an error such as `not recognized` or `command not found`, check [Comm
 
 ## Run your first Python program
 
-1. Move into the folder that has the program in it. If your terminal is in the `mb-tutorials` folder, type:
+1. Move into your `pythonBasics` folder. If your terminal is in the `mb-tutorials` folder, type (replace `yourName` with your folder's name):
 
    ```bash
-   cd 02_HowToBeginProgramming/00_HelloWorld
+   cd UserSubmissions/yourName/pythonBasics
    ```
 
 2. Type the "Runs a program" command.
@@ -53,10 +62,10 @@ If you see an error such as `not recognized` or `command not found`, check [Comm
 
 ## Activity A. Modify HelloWorld
 
-1. Open MyHelloWorld.py, review the file and see if you have some ideas about how it might work.
+1. Open your copy of MyHelloWorld.py, review the file and see if you have some ideas about how it might work.
 
 1. Replace "New Programmer" with your name.
 1. Add some addtional text that is your own. Try adding an additional line.
 1. A comment is a line in code that python ignores. Comments are therefore only for human convenience. You can make a comment by putting this symbol # in front of the line you want to comment.
 
-Demonstrate the results to a mentor, captain or the team.
+Commit and sync your changes ([Clone and Branch, Step 4](../00_CloneAndBranch/cloneAndBranch.md#step-4-save-your-work-commit-and-push)). Then demonstrate the results to a mentor, captain or the team.

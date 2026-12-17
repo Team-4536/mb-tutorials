@@ -17,6 +17,8 @@ All notable changes to the MinuteBots tutorials are recorded here.
 - The README is now a landing page that explains everything the repository covers: what you will learn, the tutorials in order, the other folders, and how branches and pull requests work.
 - The clone, branch and "read a tutorial in VS Code" steps moved from the README into `Clone and Branch`, with their pictures. Repeated notes (use `C:\repos`, publish and sync before you stop, install Git and VS Code first) now appear once. Links that pointed at the old README sections now point to `Clone and Branch`.
 - Renamed the `UserChallenges` folder to `UserSubmissions` and moved it from `03_ProgrammingTheRobot` to the top of the repository. All tutorials and paths use the new name.
+- `Clone and Branch` moved into `02_HowToBeginProgramming` as `00_CloneAndBranch`, before Hello World, as the "how we get started" tutorial. It was Tutorial 2 of Programming the Robot. The Programming the Robot folders and titles were renumbered (First Robot Project is now Tutorial 2 through Deploying to the Robot as Tutorial 7).
+- Student work is split inside `UserSubmissions/yourName/`: `pythonBasics/` for How to Begin Programming and `robot/` for the robot project. Hello World and the practice tutorials now say to copy the practice file into `pythonBasics` and edit the copy, and the `practice.py` headers say the same. The sample project moved to `UserSubmissions/donn/robot`. Robot tutorials use `UserSubmissions/yourName/robot/`.
 - `Clone and Branch` now needs only Laptop Setup (not Robot Laptop Setup), because it comes before the Python basics.
 - The tutorial links to the Git Helper for branches, pull, conflicts, undo and pull requests.
 
