@@ -19,6 +19,12 @@ All notable changes to the MinuteBots tutorials are recorded here.
 - Renamed the `UserChallenges` folder to `UserSubmissions` and moved it from `03_ProgrammingTheRobot` to the top of the repository. All tutorials and paths use the new name.
 - `Clone and Branch` moved into `02_HowToBeginProgramming` as `00_CloneAndBranch`, before Hello World, as the "how we get started" tutorial. It was Tutorial 2 of Programming the Robot. The Programming the Robot folders and titles were renumbered (First Robot Project is now Tutorial 2 through Deploying to the Robot as Tutorial 7).
 - Student work is split inside `UserSubmissions/yourName/`: `pythonBasics/` for How to Begin Programming and `robot/` for the robot project. Hello World and the practice tutorials now say to copy the practice file into `pythonBasics` and edit the copy, and the `practice.py` headers say the same. The sample project moved to `UserSubmissions/donn/robot`. Robot tutorials use `UserSubmissions/yourName/robot/`.
+- Fixes from a start-to-finish walkthrough of Laptop Setup, How to Begin Programming and Programming the Robot 1 to 6 (run in a scratch clone; the GUI, Windows-only and deploy steps could not be run):
+  - Tutorials 2 to 6 share one `yourName-robot` branch, with one pull request at the end of Tutorial 6. Before, Tutorial 2 told students to open a pull request and delete the branch, and Tutorials 3 to 6 never said which branch to use.
+  - Testing Step 4 used a timer robot that students had already replaced in Tutorials 3 and 4, so the test failed with `AttributeError`. It now tests the controller robot with a pretend stick.
+  - Robot Laptop Setup's **Next** link pointed at Clone and Branch. It now points to Your First Robot Project.
+  - Students don't have to wait for a mentor to merge. They can start the next branch from `main` and delete the old branch after the merge.
+  - The basics README now lists the exact commands to run a practice file. The `Output:` examples in If Statements are plain text blocks.
 - `Clone and Branch` now needs only Laptop Setup (not Robot Laptop Setup), because it comes before the Python basics.
 - The tutorial links to the Git Helper for branches, pull, conflicts, undo and pull requests.
 

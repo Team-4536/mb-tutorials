@@ -9,6 +9,7 @@ By the end you will be able to start the simulator, change the robot's mode, dri
 ## Prerequisites
 
 * [3. The Robot Lifecycle](../03_RobotLifecycle/robotLifecycle.md)
+* You are still on your `yourName-robot` branch (check the bottom left of VS Code) and in your `UserSubmissions/yourName/robot/` folder. You keep this one branch from Tutorial 2 through Tutorial 6.
 * An Xbox controller is nice to have, but you can use the keyboard instead
 
 ***
@@ -113,5 +114,6 @@ Close the simulator window, or click in the terminal and press **CTRL-C**.
 1. When the **A** button is held (`self.controller.getAButton()`; Xbox A when **Map gamepad** is enabled, or **Z** on the keyboard), scale both motors' commands to **half** speed.
 1. Publish a Boolean topic named `A Button` in the `Tutorial` NetworkTables table and set it to the button's current state.
 1. Show a mentor or captain all three working in the simulator.
+1. Commit and sync your work ([Clone and Branch, Step 4](../../02_HowToBeginProgramming/00_CloneAndBranch/cloneAndBranch.md#step-4-save-your-work-commit-and-push)).
 
 **Next:** [5. Testing Robot Code](../05_TestingRobotCode/testingRobotCode.md)

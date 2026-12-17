@@ -159,6 +159,8 @@ A pull request asks a mentor to review your branch and merge it into `main`. The
 1. Ask a mentor or captain to review it. If they leave comments, fix the files, commit, and sync. The pull request updates by itself.
 1. When it is approved, a mentor or captain merges it into `main` and tells you. **You don't merge your own pull request.** They also delete your branch on GitHub.
 
+> **Waiting for the merge?** You don't have to stop. Switch to `main`, pull, and start your next branch from it (Step 2). Your old branch stays on GitHub and your laptop until the merge, so don't delete it yet.
+
 **After they tell you it is merged, clean up your laptop** so your next job starts from fresh code:
 
 ```bash

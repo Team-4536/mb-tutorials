@@ -10,6 +10,13 @@ These tutorials get you started with this project and teach you the Python basic
 
 The first tutorial, [Clone and Branch](00_CloneAndBranch/cloneAndBranch.md), shows you how to get your own copy of this project and make your own folder in `UserSubmissions`. From then on, **all of your practice goes in `UserSubmissions/yourName/pythonBasics/`**. Each tutorial tells you which file to copy there. Leave the original files in the tutorial folders alone.
 
+To run a file in your folder, open a terminal (**Terminal --> New Terminal**) and type (replace `yourName` with your folder's name, and `1practice.py` with the file you want to run):
+
+```bash
+cd UserSubmissions/yourName/pythonBasics
+uv run --python 3.14 1practice.py
+```
+
 You don't need RobotPy for any of these. To run a file, use the uv command from [Hello World](00_HelloWorld/HelloWorld.md#which-command-runs-python-on-your-laptop).
 
 ## Do these in order

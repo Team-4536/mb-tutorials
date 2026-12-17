@@ -71,7 +71,7 @@ else:
    print("Get outta my store brokie")
 ```
 
-```python
+```text
 Output: You can afford ts
 ```
 
@@ -85,7 +85,7 @@ else:
    print("Get outta my store brokie")
 ```
 
-```python
+```text
 Output: Get outta my store brokie
 ```
 

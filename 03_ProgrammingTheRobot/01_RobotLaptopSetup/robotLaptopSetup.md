@@ -86,4 +86,4 @@ Show a mentor or captain a terminal that has the output of this command:
 uvx --python 3.14 --from "robotpy==2026.2.2" robotpy --help
 ```
 
-**Next:** [2. Clone and Branch](../../02_HowToBeginProgramming/00_CloneAndBranch/cloneAndBranch.md)
+**Next:** [2. Your First Robot Project](../02_FirstRobotProject/firstRobotProject.md)
