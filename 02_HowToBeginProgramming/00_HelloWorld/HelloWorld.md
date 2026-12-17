@@ -6,7 +6,7 @@ In this tutorial you will learn how to create and run your first Python program.
 
 All of your Python practice goes in your own folder, on your own branch.
 
-1. Check that you finished [Clone and Branch](../00_CloneAndBranch/cloneAndBranch.md), and that its cleanup left you on `main` with the newest code.
+1. Check that you finished [Clone and Branch](../00_CloneAndBranch/cloneAndBranch.md). Switch to `main` and pull, so you have the newest code. (If your pull request has been merged, also delete your old branch.)
 1. Make a new branch named `yourName-python` and publish it, as in [Clone and Branch, Step 2](../00_CloneAndBranch/cloneAndBranch.md#step-2-make-your-own-branch).
 1. In the **Explorer**, open `UserSubmissions`, then your own folder (you made it in Clone and Branch). Right-click it and choose **New Folder...**, and name the new folder `pythonBasics`.
 1. In `02_HowToBeginProgramming/00_HelloWorld`, right-click `MyHelloWorld.py` and choose **Copy**. Then right-click your `pythonBasics` folder and choose **Paste**. You will edit your copy, so the original stays the same for the next person.

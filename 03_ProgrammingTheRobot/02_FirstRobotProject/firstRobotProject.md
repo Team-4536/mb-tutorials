@@ -23,9 +23,9 @@ for (plus `uv.lock` and `.python-version`).
 
 ## Step 1. Make a new branch
 
-Each tutorial gets a fresh branch, so you go through the whole process again. This time the branch is for your robot project.
+Tutorials 2 to 6 all build on the same robot project, so they share **one** branch. You make it now, and you open the pull request at the end of Tutorial 6.
 
-1. Finish the cleanup from your last pull request, as in [Clone and Branch](../../02_HowToBeginProgramming/00_CloneAndBranch/cloneAndBranch.md#step-6-open-a-pull-request) (switch to `main`, pull, and delete your old branch). That leaves you on `main` with the newest code.
+1. Switch to `main` and pull, so you have the newest code. If your last pull request has been merged, also delete that old branch, as in [Clone and Branch](../../02_HowToBeginProgramming/00_CloneAndBranch/cloneAndBranch.md#step-6-open-a-pull-request). If it hasn't been merged yet, leave the old branch alone.
 1. Look at the bottom left of VS Code. It should say `main`. If it doesn't, click it and choose `main`, then click **Sync Changes**.
 1. Make a new branch named `yourName-robot` and publish it. Use the same steps as before: [Make your own branch](../../02_HowToBeginProgramming/00_CloneAndBranch/cloneAndBranch.md#step-2-make-your-own-branch).
 1. Check that the bottom left now says `yourName-robot`.
@@ -272,7 +272,7 @@ click in the terminal and press **CTRL-C**) to stop the robot.
    and `.gitignore` on your branch. Also commit `uv.lock` and
    `.python-version`, and check that `.venv` is **not** in the list of
    changes.
-1. Open a pull request into `main`, as in [Clone and Branch, Step 6](../../02_HowToBeginProgramming/00_CloneAndBranch/cloneAndBranch.md#step-6-open-a-pull-request). A mentor or captain merges it and tells you. Then clean up your branch.
+1. **Keep your `yourName-robot` branch.** You will keep working on it through Tutorial 6, and open one pull request at the end of Tutorial 6.
 
 > **Working on someone else's robot project** (for example after cloning
 > the team's robot code)? You don't run `init`. Just `cd` into the folder
