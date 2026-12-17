@@ -1,35 +1,51 @@
-**`WELCOME TO MINUTEBOTS TUTORIALS!`**
+# Welcome to MinuteBots Tutorials
 
-If this is your first time, start here:
+## Why this project exists
 
-1. Click the green button that says code and then copy the link that says HTTPS
-![alt text](images/image.png)
-1. Go to VS Code. Open a new window (File --> New Window) in VS Code and then press the blue button that says "clone repository"
-![alt text](images/image-1.png)
-1. Paste the link that you copied into the top bar that will pop up and then press enter
-![alt text](images/image-2.png)
-1. A window to select a file will pop up. Double click on the tab that says Windows C: (if you don't see "C:" open "This PC" first.)
-![alt text](images/image-3.png)
-1. In Windows C:, find the folder named "repos"
-![alt text](images/image-9.png)
-1. If there ISN'T one, create it by making a new folder by pressing the new folder button and name it "repos" (no spaces, no punctuation).
-![alt text](images/image-4.png)
-1. Click once on the repos folder so it is highlighted and then press the "select as repository destination" button
-![alt text](images/image-10.png)
-1. click the sidebar button in VS Code that looks like a tree
-![alt text](images/image-6.png)
-1. now you should be in source control. Press the three white dots in the corner, hover your mouse over the option that says branch, then select "Create Branch..."
-![alt text](images/image-7.png)
-1. Finally, in the bar at the top that appears, type in "yourName-practice" and then press enter
-![alt text](images/image-8.png)
-1. Now check-in and publish your branch.  Click the "Source Control" icon (kinda like a connect icon), type a message and click "Publish Branch"branch.
-![alt text](images/ScreenshotPublishBranch.png)
+This is where **Team 4536, the MinuteBots**, keeps its programming instructions and tutorials. Come here to learn something new or to get a refresher. You can start with a laptop that has nothing installed and no programming experience, and work your way up to running your own code on the robot.
 
-NOTE: If you don't publish your branch (and eventually commit all your changes), when you switch computers (or someone else uses your computer) you will lose all your work!
+It is also a safe place to practice. You work on your own copy (a **branch**) and in your own folder, so you can't break anybody else's code.
 
-Now that you are inside your own branch in tutorials, you can selected the first "HelloWorld" tutorial. Then, you can press the the preview view in the top right corner of vs code to see the instructions better!
-![alt text](image.png)
+## What you will learn
 
-<div align="center" style="font-weight: bold;">
-Now you are all done cloning our repository and setting up a branch for your to practice in! Continue on now by opening up the "make a variable" tutorial in VS Code within your branch and following the intructions!
-</
+By the end you will be able to:
+
+* Set up a laptop with Git, VS Code, Python and the robot tools
+* Use Git and GitHub: clone a repository, make a branch, commit, push, and open a pull request
+* Write Python: variables, `if` statements, loops, functions, imports and the debugger
+* Write robot code with RobotPy: create a robot project, understand the robot lifecycle, run it in the simulator, test it, debug it, and deploy it to the robot
+
+## What is in this repository
+
+### The tutorials, in order
+
+Follow these in order. Each tutorial has something to read, then a challenge or practice problems. Show your finished work to a mentor or captain. If you get stuck, ask. Everyone gets stuck on this stuff the first time.
+
+| Step | Where | What you will do |
+| ------ | ------- | ------------------ |
+| 1 | [Laptop Setup](01_LaptopSetup/laptopSetup.md) | Install Git, VS Code and Python with uv. [Updating Laptops](01_LaptopSetup/UpdatingLaptops/updatingLaptops.md) covers keeping them current |
+| 2 | [How to Begin Programming](02_HowToBeginProgramming/README.md) | Start with [Clone and Branch](02_HowToBeginProgramming/00_CloneAndBranch/cloneAndBranch.md): get your own copy of this repository, make your own branch and folder, save your work, and open a pull request. Then learn the Python basics. There is also an advanced, optional [rebase tutorial](02_HowToBeginProgramming/00_CloneAndBranch/rebaseYourBranch.md) for updating your branch after a teammate's work is merged |
+| 3 | [Programming the Robot](03_ProgrammingTheRobot/README.md) | Add RobotPy to your laptop, then write, simulate, test, debug and deploy robot code |
+
+### Everything else
+
+* [UserCode](UserCode): **your** folder. Make a folder here named after yourself, with `pythonBasics` inside it for the Python tutorials and `robot` for the robot project. It is the only part of the repository you change.
+* [Using GitHub](using%20GitHub%20tutorial.md): what GitHub is, and how the team uses issues
+* [Git Helper](Helpers/gitHelper.md): fetch, pull, rebase, branch, merge and pull requests, as a quick reference
+* [RobotCode](RobotCode): an example robot project that the tutorials read
+* [How to make a tutorial](how%20to%20make%20a%20tutorial.md): add your own tutorial, starting from the [blank tutorial](00_blankTutorial/readme.md)
+* [Project Issues to Resolve](Project%20Issues%20to%20Resolve.md): known problems and planned tutorials
+* [Changelog](CHANGELOG.md): what has changed in these tutorials
+
+## How the team works with this repository
+
+1. Everyone has their own **branch** (for example `yourName-practice`) that starts as a copy of `main`, the team's official branch.
+1. You work only in your own folder in `UserCode`, and **commit** and **push** often.
+1. When you finish a tutorial, you open a **pull request**. A mentor or captain reviews it, merges it into `main`, and tells you.
+1. For the next tutorial you start again with a fresh branch from the updated `main`.
+
+[Clone and Branch](02_HowToBeginProgramming/00_CloneAndBranch/cloneAndBranch.md) teaches every one of these steps, with pictures.
+
+## Ready to start?
+
+Verify your laptops configuration with [Laptop Setup](01_LaptopSetup/laptopSetup.md) First. Follow the instructions through learning python basics through program our FRC Robot.

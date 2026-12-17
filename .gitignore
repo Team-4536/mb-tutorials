@@ -1,0 +1,12 @@
+# Python cache files (generated when code runs)
+__pycache__/
+*.pyc
+
+# uv virtual environments (rebuilt with `uv sync`)
+.venv/
+
+# RobotPy simulator settings (created in whatever folder you run the simulator from)
+networktables.json*
+simgui.json
+simgui-ds.json
+simgui-window.json

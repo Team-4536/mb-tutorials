@@ -1,0 +1,13 @@
+[project]
+name = "donn-robot"
+version = "0.1.0"
+requires-python = ">=3.14"
+dependencies = [
+    "robotpy==2026.2.2",
+]
+
+[tool.robotpy]
+# Must match the robotpy version in [project] dependencies above
+robotpy_version = "2026.2.2"
+components = []
+requires = []
