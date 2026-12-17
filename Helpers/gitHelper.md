@@ -78,6 +78,8 @@ git config --global pull.rebase true
 
 ### Rebase your branch onto the newest main
 
+Want to practice this with a partner? See [Clone and Branch 2: Update Your Branch with Rebase](../02_HowToBeginProgramming/00_CloneAndBranch/rebaseYourBranch.md).
+
 To bring the team's latest `main` into your branch:
 
 ```bash

@@ -25,6 +25,7 @@ All notable changes to the MinuteBots tutorials are recorded here.
   - Robot Laptop Setup's **Next** link pointed at Clone and Branch. It now points to Your First Robot Project.
   - Students don't have to wait for a mentor to merge. They can start the next branch from `main` and delete the old branch after the merge.
   - The basics README now lists the exact commands to run a practice file. The `Output:` examples in If Statements are plain text blocks.
+- New advanced tutorial `Clone and Branch 2: Update Your Branch with Rebase` (`00_CloneAndBranch/rebaseYourBranch.md`). Two students branch from the same `main`, one is merged first, and the other fetches, rebases, pushes with `--force-with-lease`, and keeps committing with a straight history. It is linked from Clone and Branch, the basics README, the landing page and the Git Helper. I ran every command in a scratch repo.
 - `Clone and Branch` now needs only Laptop Setup (not Robot Laptop Setup), because it comes before the Python basics.
 - The tutorial links to the Git Helper for branches, pull, conflicts, undo and pull requests.
 

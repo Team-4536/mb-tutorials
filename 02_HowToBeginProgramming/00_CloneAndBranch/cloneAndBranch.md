@@ -152,6 +152,8 @@ A pull request asks a mentor to review your branch and merge it into `main`. The
     ```
 
     If Git reports a conflict, see [Fix a merge conflict](../../Helpers/gitHelper.md#extra-fix-a-merge-conflict). Then click **Sync Changes**.
+
+    > **Want a cleaner history?** `git merge` adds an extra "Merge branch 'main'..." commit to your branch. To keep your branch in one straight line, rebase instead. See the advanced tutorial [Clone and Branch 2: Update Your Branch with Rebase](rebaseYourBranch.md).
 1. On GitHub, open the repo. A yellow bar says **yourName-practice had recent pushes**. Click **Compare & pull request**. (If you don't see it, click **Pull requests**, then **New pull request**.)
 1. Check the two branches at the top: **base** should be `main`, and **compare** should be `yourName-practice`.
 1. Write a short **title** (for example `Add donn's hello file`) and a one or two sentence **description** of what you did.
@@ -180,5 +182,7 @@ For your next tutorial (the Python basics), make a new branch from the updated `
 1. Commit it with a good message and push it.
 1. Open a pull request into `main`.
 1. Show a mentor or captain your pull request. Once a mentor or captain tells you it is merged, clean up your branch.
+
+**Optional, advanced:** [Clone and Branch 2: Update Your Branch with Rebase](rebaseYourBranch.md). Do it with a partner, now or any time later.
 
 **Next:** [Hello World](../00_HelloWorld/HelloWorld.md)

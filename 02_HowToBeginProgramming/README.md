@@ -24,6 +24,7 @@ You don't need RobotPy for any of these. To run a file, use the uv command from 
 | # | Tutorial | What it covers |
 | --- | ---------- | ---------------- |
 | Start | [Clone and Branch](00_CloneAndBranch/cloneAndBranch.md) | Get your own copy and branch, make your folder, save your work and open a pull request |
+| Advanced (optional) | [Clone and Branch 2: Rebase](00_CloneAndBranch/rebaseYourBranch.md) | With a partner, update your branch after someone else's work is merged, and keep the history clean |
 | 0 | [Hello World](00_HelloWorld/HelloWorld.md) | Run and change your first Python program |
 | 1 | [Make A Variable](1.%20Make%20A%20Variable/makeAVariable.md) | Store numbers, text and true/false values |
 | 2 | [If Statements](2.%20If%20Statements/ifStatements.md) | Run code only when something is true |
