@@ -15,7 +15,7 @@ By the end you will be able to start the simulator, change the robot's mode, dri
 
 ## Step 1. Code that uses a controller
 
-In your `03_ProgrammingTheRobot/UserChallenges/yourName/` folder, replace `robot.py` with:
+In your `UserSubmissions/yourName/` folder, replace `robot.py` with:
 
 ```python
 import ntcore

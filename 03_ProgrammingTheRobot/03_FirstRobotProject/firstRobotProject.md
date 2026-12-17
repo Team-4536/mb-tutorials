@@ -27,7 +27,7 @@ Each tutorial gets a fresh branch, so you go through the whole process again. Th
 
 1. Make sure you finished the cleanup at the end of [2. Clone and Branch](../02_CloneAndBranch/cloneAndBranch.md#step-6-open-a-pull-request) (switch to `main`, pull, and delete `yourName-practice`). That leaves you on `main` with the newest code.
 1. Look at the bottom left of VS Code. It should say `main`. If it doesn't, click it and choose `main`, then click **Sync Changes**.
-1. Make a new branch named `yourName-robot` and publish it. Use the same steps as before: [Make your own branch](../../README.md#make-your-own-branch).
+1. Make a new branch named `yourName-robot` and publish it. Use the same steps as before: [Make your own branch](../02_CloneAndBranch/cloneAndBranch.md#step-2-make-your-own-branch).
 1. Check that the bottom left now says `yourName-robot`.
 
 > Need the commands? See [Create a branch](../../Helpers/gitHelper.md#4-create-a-branch) in the Git Helper.
@@ -36,16 +36,16 @@ Each tutorial gets a fresh branch, so you go through the whole process again. Th
 
 ## Step 2. Make a folder for your project
 
-1. In VS Code, in the **Explorer** (top icon on the left), navigate to the
-   `03_ProgrammingTheRobot` folder and find the `UserChallenges` subfolder.
-   If `UserChallenges` doesn't exist, create it there.
-2. Inside `UserChallenges`, create a new folder named after yourself (for example,
-   `donn`).
+1. In VS Code, in the **Explorer** (top icon on the left), open the
+   `UserSubmissions` folder at the top of the repo.
+2. Find the folder named after yourself (for example, `donn`). You made it in
+   [Clone and Branch](../02_CloneAndBranch/cloneAndBranch.md). If it isn't
+   there, create it now.
 3. Open a terminal (**Terminal --> New Terminal**) and move into that
    folder with `cd`:
 
    ```powershell
-   cd 03_ProgrammingTheRobot/UserChallenges/donn
+   cd UserSubmissions/donn
    ```
 
    (Replace `donn` with your name.)
