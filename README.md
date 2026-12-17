@@ -24,7 +24,7 @@ Follow these in order. Each tutorial has something to read, then a challenge or 
 | Step | Where | What you will do |
 | ------ | ------- | ------------------ |
 | 1 | [Laptop Setup](01_LaptopSetup/laptopSetup.md) | Install Git, VS Code and Python with uv. [Updating Laptops](01_LaptopSetup/UpdatingLaptops/updatingLaptops.md) covers keeping them current |
-| 2 | [How to Begin Programming](02_HowToBeginProgramming/README.md) | Start with [Clone and Branch](02_HowToBeginProgramming/00_CloneAndBranch/cloneAndBranch.md): get your own copy of this repository, make your own branch and folder, save your work, and open a pull request. Then learn the Python basics |
+| 2 | [How to Begin Programming](02_HowToBeginProgramming/README.md) | Start with [Clone and Branch](02_HowToBeginProgramming/00_CloneAndBranch/cloneAndBranch.md): get your own copy of this repository, make your own branch and folder, save your work, and open a pull request. Then learn the Python basics. There is also an advanced, optional [rebase tutorial](02_HowToBeginProgramming/00_CloneAndBranch/rebaseYourBranch.md) for updating your branch after a teammate's work is merged |
 | 3 | [Programming the Robot](03_ProgrammingTheRobot/README.md) | Add RobotPy to your laptop, then write, simulate, test, debug and deploy robot code |
 
 ### Everything else
