@@ -10,7 +10,7 @@ from here you will be able to participate with the team on robot code, keep read
 
 ### using code on GitHub
 
-to get a copy of our code and make your own branch, so you can change things without messing up the main program, follow [Clone and Branch](03_ProgrammingTheRobot/02_CloneAndBranch/cloneAndBranch.md).
+to get a copy of our code and make your own branch, so you can change things without messing up the main program, follow [Clone and Branch](02_HowToBeginProgramming/00_CloneAndBranch/cloneAndBranch.md).
 
 ### issues
 

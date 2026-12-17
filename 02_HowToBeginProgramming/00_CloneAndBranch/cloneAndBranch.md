@@ -1,4 +1,4 @@
-# 2. Clone and Branch: Your Practice Space
+# Getting Started: Clone and Branch
 
 All of our code lives on GitHub in the **Team-4536** organization. In this tutorial you will copy ("clone") the **mb-tutorials** repository onto your laptop, make your own branch, and learn the save-and-share loop you will use every time you work.
 
@@ -35,9 +35,11 @@ Every tutorial from here on has you write code. **All of your work goes in one p
 
 ```text
 UserSubmissions/yourName/
+    pythonBasics/    your Python practice files (How to Begin Programming)
+    robot/           your robot project (Programming the Robot)
 ```
 
-Nothing else in the repo is yours to change. Keeping to your own folder means you can't break anyone else's work, and a mentor knows where to look.
+You will make `pythonBasics` and `robot` when you get to those tutorials. Nothing else in the repo is yours to change. Keeping to your own folder means you can't break anyone else's work, and a mentor knows where to look.
 
 ***
 
@@ -165,7 +167,7 @@ git pull
 git branch -d yourName-practice
 ```
 
-For your next tutorial, make a new branch from the updated `main` (Step 2). For every command here, see [Create a pull request](../../Helpers/gitHelper.md#6-create-a-pull-request) in the Git Helper.
+For your next tutorial (the Python basics), make a new branch from the updated `main` (Step 2). For every command here, see [Create a pull request](../../Helpers/gitHelper.md#6-create-a-pull-request) in the Git Helper.
 
 ***
 
@@ -177,4 +179,4 @@ For your next tutorial, make a new branch from the updated `main` (Step 2). For 
 1. Open a pull request into `main`.
 1. Show a mentor or captain your pull request. Once a mentor or captain tells you it is merged, clean up your branch.
 
-**Next:** [3. Your First Robot Project](../03_FirstRobotProject/firstRobotProject.md)
+**Next:** [Hello World](../00_HelloWorld/HelloWorld.md)

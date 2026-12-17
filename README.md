@@ -24,13 +24,12 @@ Follow these in order. Each tutorial has something to read, then a challenge or 
 | Step | Where | What you will do |
 | ------ | ------- | ------------------ |
 | 1 | [Laptop Setup](01_LaptopSetup/laptopSetup.md) | Install Git, VS Code and Python with uv. [Updating Laptops](01_LaptopSetup/UpdatingLaptops/updatingLaptops.md) covers keeping them current |
-| 2 | [Clone and Branch](03_ProgrammingTheRobot/02_CloneAndBranch/cloneAndBranch.md) | Get your own copy of this repository, make your own branch, save your work, and open a pull request. **Do this before the Python basics**, because the rest of the tutorials happen inside your copy |
-| 3 | [How to Begin Programming](02_HowToBeginProgramming/README.md) | Learn the Python basics |
-| 4 | [Programming the Robot](03_ProgrammingTheRobot/README.md) | Add RobotPy to your laptop, then write, simulate, test, debug and deploy robot code |
+| 2 | [How to Begin Programming](02_HowToBeginProgramming/README.md) | Start with [Clone and Branch](02_HowToBeginProgramming/00_CloneAndBranch/cloneAndBranch.md): get your own copy of this repository, make your own branch and folder, save your work, and open a pull request. Then learn the Python basics |
+| 3 | [Programming the Robot](03_ProgrammingTheRobot/README.md) | Add RobotPy to your laptop, then write, simulate, test, debug and deploy robot code |
 
 ### Everything else
 
-* [UserSubmissions](UserSubmissions): **your** folder. Make a folder here named after yourself, and keep all of your work for the tutorials in it. It is the only part of the repository you change.
+* [UserSubmissions](UserSubmissions): **your** folder. Make a folder here named after yourself, with `pythonBasics` inside it for the Python tutorials and `robot` for the robot project. It is the only part of the repository you change.
 * [Using GitHub](using%20GitHub%20tutorial.md): what GitHub is, and how the team uses issues
 * [Git Helper](Helpers/gitHelper.md): fetch, pull, rebase, branch, merge and pull requests, as a quick reference
 * [RobotCode](RobotCode): an example robot project that the tutorials read
@@ -45,8 +44,8 @@ Follow these in order. Each tutorial has something to read, then a challenge or 
 1. When you finish a tutorial, you open a **pull request**. A mentor or captain reviews it, merges it into `main`, and tells you.
 1. For the next tutorial you start again with a fresh branch from the updated `main`.
 
-[Clone and Branch](03_ProgrammingTheRobot/02_CloneAndBranch/cloneAndBranch.md) teaches every one of these steps, with pictures.
+[Clone and Branch](02_HowToBeginProgramming/00_CloneAndBranch/cloneAndBranch.md) teaches every one of these steps, with pictures.
 
 ## Ready to start?
 
-If your laptop doesn't have Git, VS Code and Python yet, start with [Laptop Setup](01_LaptopSetup/laptopSetup.md). Then do [Clone and Branch](03_ProgrammingTheRobot/02_CloneAndBranch/cloneAndBranch.md), and after that start with [Hello World](02_HowToBeginProgramming/00_HelloWorld/HelloWorld.md).
+If your laptop doesn't have Git, VS Code and Python yet, start with [Laptop Setup](01_LaptopSetup/laptopSetup.md). Then do [Clone and Branch](02_HowToBeginProgramming/00_CloneAndBranch/cloneAndBranch.md), the first tutorial in How to Begin Programming, and after that start with [Hello World](02_HowToBeginProgramming/00_HelloWorld/HelloWorld.md).

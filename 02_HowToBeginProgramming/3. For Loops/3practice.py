@@ -1,2 +1,2 @@
-# Before editing this file, make sure that you are in a branch labled as yourName-practice-2026
-# If you are not sure you are in that branch ask for help!
+# Copy this file into UserSubmissions/yourName/pythonBasics/ and edit your copy, not this one.
+# Check the branch name at the bottom left of VS Code first. If you are not sure, ask for help!

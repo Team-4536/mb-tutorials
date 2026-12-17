@@ -142,4 +142,4 @@ uv --version
 uv python find 3.14
 ```
 
-**Next:** [Clone and Branch](../03_ProgrammingTheRobot/02_CloneAndBranch/cloneAndBranch.md), to get your own copy of this project and your own branch. Then start [How to Begin Programming](../02_HowToBeginProgramming/README.md).
+**Next:** [Clone and Branch](../02_HowToBeginProgramming/00_CloneAndBranch/cloneAndBranch.md), to get your own copy of this project and your own branch. Then start [How to Begin Programming](../02_HowToBeginProgramming/README.md).

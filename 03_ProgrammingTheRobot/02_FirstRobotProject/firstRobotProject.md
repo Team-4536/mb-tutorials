@@ -1,4 +1,4 @@
-# 3. Your First 2026 Robot Project
+# 2. Your First 2026 Robot Project
 
 In this tutorial you will create a RobotPy 2026 project from nothing and
 learn what each file in it does.
@@ -11,7 +11,7 @@ for (plus `uv.lock` and `.python-version`).
 
 ## Prerequisites
 
-* [2. Clone and Branch](../02_CloneAndBranch/cloneAndBranch.md). You should
+* [Clone and Branch](../../02_HowToBeginProgramming/00_CloneAndBranch/cloneAndBranch.md). You should
   have **mb-tutorials** cloned and know how to commit, push and open a pull request.
 * Your laptop set up as described in
   [Tutorial 1](../01_RobotLaptopSetup/robotLaptopSetup.md), with uv. Ask a mentor for the team's exact RobotPy
@@ -25,9 +25,9 @@ for (plus `uv.lock` and `.python-version`).
 
 Each tutorial gets a fresh branch, so you go through the whole process again. This time the branch is for your robot project.
 
-1. Make sure you finished the cleanup at the end of [2. Clone and Branch](../02_CloneAndBranch/cloneAndBranch.md#step-6-open-a-pull-request) (switch to `main`, pull, and delete `yourName-practice`). That leaves you on `main` with the newest code.
+1. Finish the cleanup from your last pull request, as in [Clone and Branch](../../02_HowToBeginProgramming/00_CloneAndBranch/cloneAndBranch.md#step-6-open-a-pull-request) (switch to `main`, pull, and delete your old branch). That leaves you on `main` with the newest code.
 1. Look at the bottom left of VS Code. It should say `main`. If it doesn't, click it and choose `main`, then click **Sync Changes**.
-1. Make a new branch named `yourName-robot` and publish it. Use the same steps as before: [Make your own branch](../02_CloneAndBranch/cloneAndBranch.md#step-2-make-your-own-branch).
+1. Make a new branch named `yourName-robot` and publish it. Use the same steps as before: [Make your own branch](../../02_HowToBeginProgramming/00_CloneAndBranch/cloneAndBranch.md#step-2-make-your-own-branch).
 1. Check that the bottom left now says `yourName-robot`.
 
 > Need the commands? See [Create a branch](../../Helpers/gitHelper.md#4-create-a-branch) in the Git Helper.
@@ -39,13 +39,14 @@ Each tutorial gets a fresh branch, so you go through the whole process again. Th
 1. In VS Code, in the **Explorer** (top icon on the left), open the
    `UserSubmissions` folder at the top of the repo.
 2. Find the folder named after yourself (for example, `donn`). You made it in
-   [Clone and Branch](../02_CloneAndBranch/cloneAndBranch.md). If it isn't
-   there, create it now.
+   [Clone and Branch](../../02_HowToBeginProgramming/00_CloneAndBranch/cloneAndBranch.md). If it isn't
+   there, create it now. Inside it, create a new folder named `robot`. Your
+   Python practice files are in `pythonBasics`, next to it.
 3. Open a terminal (**Terminal --> New Terminal**) and move into that
    folder with `cd`:
 
    ```powershell
-   cd UserSubmissions/donn
+   cd UserSubmissions/donn/robot
    ```
 
    (Replace `donn` with your name.)
@@ -191,7 +192,7 @@ those.
 ### Point VS Code at the project's `.venv`
 
 So that VS Code understands `import wpilib` (and the debugger in
-[Tutorial 7](../07_DebuggingRobotCode/debuggingRobotCode.md) works):
+[Tutorial 6](../06_DebuggingRobotCode/debuggingRobotCode.md) works):
 
 1. Open `robot.py`.
 1. Press **CTRL-SHIFT-P** (**CMD-SHIFT-P** on macOS) and run
@@ -257,7 +258,7 @@ uv run robotpy sim
 ```
 
 A simulator window opens. You will learn to use it in
-[Tutorial 5](../05_Simulator/simulator.md). For now, close the window (or
+[Tutorial 4](../04_Simulator/simulator.md). For now, close the window (or
 click in the terminal and press **CTRL-C**) to stop the robot.
 
 ***
@@ -271,7 +272,7 @@ click in the terminal and press **CTRL-C**) to stop the robot.
    and `.gitignore` on your branch. Also commit `uv.lock` and
    `.python-version`, and check that `.venv` is **not** in the list of
    changes.
-1. Open a pull request into `main`, as in [Clone and Branch, Step 6](../02_CloneAndBranch/cloneAndBranch.md#step-6-open-a-pull-request). A mentor or captain merges it and tells you. Then clean up your branch.
+1. Open a pull request into `main`, as in [Clone and Branch, Step 6](../../02_HowToBeginProgramming/00_CloneAndBranch/cloneAndBranch.md#step-6-open-a-pull-request). A mentor or captain merges it and tells you. Then clean up your branch.
 
 > **Working on someone else's robot project** (for example after cloning
 > the team's robot code)? You don't run `init`. Just `cd` into the folder
@@ -279,4 +280,4 @@ click in the terminal and press **CTRL-C**) to stop the robot.
 > uv reads `pyproject.toml`, `uv.lock` and
 > `.python-version` and builds a `.venv` that matches everyone else's.
 
-**Next:** [4. The Robot Lifecycle](../04_RobotLifecycle/robotLifecycle.md)
+**Next:** [3. The Robot Lifecycle](../03_RobotLifecycle/robotLifecycle.md)

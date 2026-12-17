@@ -1,6 +1,6 @@
-# 6. Testing 2026 Robot Code
+# 5. Testing 2026 Robot Code
 
-A **test** is code that checks your other code automatically. RobotPy can start your robot, run it through autonomous and teleop super fast (no waiting for real time) and tell you if it crashed. **`robotpy deploy` runs the tests before it puts code on the robot, and it won't deploy if a test fails.** That's why you need to know this before Tutorial 8.
+A **test** is code that checks your other code automatically. RobotPy can start your robot, run it through autonomous and teleop super fast (no waiting for real time) and tell you if it crashed. **`robotpy deploy` runs the tests before it puts code on the robot, and it won't deploy if a test fails.** That's why you need to know this before Tutorial 7.
 
 ## Goal
 
@@ -8,13 +8,13 @@ By the end you will be able to run the built-in robot tests, read the results, a
 
 ## Prerequisites
 
-* [5. Running the Simulator](../05_Simulator/simulator.md)
+* [4. Running the Simulator](../04_Simulator/simulator.md)
 
 ***
 
 ## Step 1. Add the built-in tests
 
-In your `UserSubmissions/yourName/` folder:
+In your `UserSubmissions/yourName/robot/` folder:
 
 ```bash
 uv run robotpy add-tests
@@ -60,7 +60,7 @@ Built-in tests only check that the robot doesn't **crash**. Your own tests can c
 
 Create a new file: `tests/teleop_test.py`. (Test files must end in `_test.py` or start with `test_`, and test functions must start with `test_`.)
 
-This test goes with the timer robot from [Tutorial 3](../03_FirstRobotProject/firstRobotProject.md):
+This test goes with the timer robot from [Tutorial 2](../02_FirstRobotProject/firstRobotProject.md):
 
 ```python
 def test_teleop_timer_counts_up(control, robot):
@@ -82,7 +82,7 @@ Run `uv run robotpy test` and confirm the new test passes.
 
 ## Challenge
 
-Use the controller robot from [Tutorial 5](../05_Simulator/simulator.md) for this one.
+Use the controller robot from [Tutorial 4](../04_Simulator/simulator.md) for this one.
 
 1. Make sure `uv run robotpy test` passes for it.
 1. Write a test that checks the motor command is **zero** after the robot is disabled. Use `motor.get()` to read the motor command. The test runs teleop first, sets the motor to a nonzero value, then disables the robot:
@@ -96,6 +96,6 @@ Use the controller robot from [Tutorial 5](../05_Simulator/simulator.md) for thi
            assert robot.motor.get() == 0
    ```
 
-   This passes because the Tutorial 5 robot calls `stopMotor()` in `disabledInit`. WPILib blocks hardware output while disabled, but a motor controller's getter can still report its last commanded setpoint unless your code clears it.
+   This passes because the Tutorial 4 robot calls `stopMotor()` in `disabledInit`. WPILib blocks hardware output while disabled, but a motor controller's getter can still report its last commanded setpoint unless your code clears it.
 
-**Next:** [7. Debugging Robot Code](../07_DebuggingRobotCode/debuggingRobotCode.md)
+**Next:** [6. Debugging Robot Code](../06_DebuggingRobotCode/debuggingRobotCode.md)
