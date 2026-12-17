@@ -4,6 +4,31 @@ All notable changes to the MinuteBots tutorials are recorded here.
 
 **How to update:** every merged change gets its own version. Bump the patch number (`0.1.0` → `0.1.1`) unless a mentor says otherwise, add a section at the top of this list, and put the version in the PR title (for example `v0.1.1: Fix typo in deploy tutorial`).
 
+## 0.1.12 (2026-12-16)
+
+### Changed
+
+- `Clone and Branch` now uses **mb-tutorials** from start to finish, so it matches the challenge and the next tutorial. Before, Step 1 said to clone a robot repo while the challenge used mb-tutorials.
+- Students now work only in `UserSubmissions/yourName/`. A new step shows how to make that folder and a first file, and the challenge uses the single `yourName-practice` branch instead of a second `yourName-robot` branch.
+- Removed the confusing "or Publish Branch" in the commit step (the branch is already published in Step 2). Added a check on GitHub that the push worked, a GitHub sign-in note, and a "pull, work, save" loop.
+- The tutorial branches from `main` and now ends with a full pull request step (Step 6): update from `main`, open the PR, get a review, merge, and clean up. The challenge includes the pull request.
+- Users no longer merge their own pull requests. A mentor or captain merges the approved pull request into `main` and tells them, then they clean up their laptop. Same wording in the Git Helper.
+- `Your First Robot Project` starts with a new Step 1: make a fresh `yourName-robot` branch from updated `main`. Its challenge ends with a pull request. Later steps were renumbered.
+- The README is now a landing page that explains everything the repository covers: what you will learn, the tutorials in order, the other folders, and how branches and pull requests work.
+- The clone, branch and "read a tutorial in VS Code" steps moved from the README into `Clone and Branch`, with their pictures. Repeated notes (use `C:\repos`, publish and sync before you stop, install Git and VS Code first) now appear once. Links that pointed at the old README sections now point to `Clone and Branch`.
+- Renamed the `UserChallenges` folder to `UserSubmissions` and moved it from `03_ProgrammingTheRobot` to the top of the repository. All tutorials and paths use the new name.
+- `Clone and Branch` moved into `02_HowToBeginProgramming` as `00_CloneAndBranch`, before Hello World, as the "how we get started" tutorial. It was Tutorial 2 of Programming the Robot. The Programming the Robot folders and titles were renumbered (First Robot Project is now Tutorial 2 through Deploying to the Robot as Tutorial 7).
+- Student work is split inside `UserSubmissions/yourName/`: `pythonBasics/` for How to Begin Programming and `robot/` for the robot project. Hello World and the practice tutorials now say to copy the practice file into `pythonBasics` and edit the copy, and the `practice.py` headers say the same. The sample project moved to `UserSubmissions/donn/robot`. Robot tutorials use `UserSubmissions/yourName/robot/`.
+- Fixes from a start-to-finish walkthrough of Laptop Setup, How to Begin Programming and Programming the Robot 1 to 6 (run in a scratch clone; the GUI, Windows-only and deploy steps could not be run):
+  - Tutorials 2 to 6 share one `yourName-robot` branch, with one pull request at the end of Tutorial 6. Before, Tutorial 2 told students to open a pull request and delete the branch, and Tutorials 3 to 6 never said which branch to use.
+  - Testing Step 4 used a timer robot that students had already replaced in Tutorials 3 and 4, so the test failed with `AttributeError`. It now tests the controller robot with a pretend stick.
+  - Robot Laptop Setup's **Next** link pointed at Clone and Branch. It now points to Your First Robot Project.
+  - Students don't have to wait for a mentor to merge. They can start the next branch from `main` and delete the old branch after the merge.
+  - The basics README now lists the exact commands to run a practice file. The `Output:` examples in If Statements are plain text blocks.
+- New advanced tutorial `Clone and Branch 2: Update Your Branch with Rebase` (`00_CloneAndBranch/rebaseYourBranch.md`). Two students branch from the same `main`, one is merged first, and the other fetches, rebases, pushes with `--force-with-lease`, and keeps committing with a straight history. It is linked from Clone and Branch, the basics README, the landing page and the Git Helper. I ran every command in a scratch repo.
+- `Clone and Branch` now needs only Laptop Setup (not Robot Laptop Setup), because it comes before the Python basics.
+- The tutorial links to the Git Helper for branches, pull, conflicts, undo and pull requests.
+
 ## 0.1.11 (2026-12-16)
 
 ### Added

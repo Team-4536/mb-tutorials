@@ -9,7 +9,7 @@ By the end you will be able to get other people's changes, keep your branch up t
 ## Prerequisites
 
 * Git and VS Code installed ([Laptop Setup](../01_LaptopSetup/laptopSetup.md))
-* A repo cloned on your laptop and your own branch published ([Get your own copy](../README.md#get-your-own-copy) and [Make your own branch](../README.md#make-your-own-branch))
+* A repo cloned on your laptop and your own branch published ([Clone the repository](../02_HowToBeginProgramming/00_CloneAndBranch/cloneAndBranch.md#step-1-clone-the-repository) and [Make your own branch](../02_HowToBeginProgramming/00_CloneAndBranch/cloneAndBranch.md#step-2-make-your-own-branch))
 * Read [using GitHub tutorial](../using%20GitHub%20tutorial.md) for what GitHub and repositories are
 
 > **Where to type the commands:** open the VS Code terminal with **Terminal --> New Terminal**. It opens inside your repo folder. Most of these also have a button in the **Source Control** sidebar, shown in each section.
@@ -78,6 +78,8 @@ git config --global pull.rebase true
 
 ### Rebase your branch onto the newest main
 
+Want to practice this with a partner? See [Clone and Branch 2: Update Your Branch with Rebase](../02_HowToBeginProgramming/00_CloneAndBranch/rebaseYourBranch.md).
+
 To bring the team's latest `main` into your branch:
 
 ```bash
@@ -142,7 +144,7 @@ Useful branch commands:
 | `git branch -d oldBranch` | Delete a branch on your laptop (only if it is already merged). |
 | `git push origin --delete oldBranch` | Delete a branch on GitHub. |
 
-**In VS Code:** Source Control, three dots, **Branch**, **Create Branch...** (with pictures in the [main README](../README.md#make-your-own-branch)). The branch you are on is always shown at the bottom left.
+**In VS Code:** Source Control, three dots, **Branch**, **Create Branch...** (with pictures in [Clone and Branch](../02_HowToBeginProgramming/00_CloneAndBranch/cloneAndBranch.md#step-2-make-your-own-branch)). The branch you are on is always shown at the bottom left.
 
 > Name branches so a teammate can tell what they are for, for example `yourName-add-intake-timer`.
 
@@ -182,9 +184,9 @@ A pull request asks the team to review your branch and merge it into theirs.
 1. Write a short **title** that says what changed, and a **description** of what you did and how you tested it. Mention the issue it finishes, for example `Closes #12`.
 1. Click **Create pull request**.
 1. Ask a mentor or captain to review it. Answer each comment, or fix it and push again. The PR updates by itself.
-1. Once it is approved, click **Merge pull request**, then **Delete branch**.
+1. Once it is approved, a mentor or captain merges it (**Merge pull request**, then **Delete branch**) and tells you. You don't merge your own pull request.
 
-**Afterward, clean up your laptop:**
+**After they tell you it is merged, clean up your laptop:**
 
 ```bash
 git switch main
@@ -212,7 +214,7 @@ git pull --rebase          # get anything new first
 git push
 ```
 
-**In VS Code:** type a message and click **Commit**, then **Sync Changes**. See [Clone a Robot Repository and Make a Branch](../03_ProgrammingTheRobot/02_CloneAndBranch/cloneAndBranch.md).
+**In VS Code:** type a message and click **Commit**, then **Sync Changes**. See [Clone a Robot Repository and Make a Branch](../02_HowToBeginProgramming/00_CloneAndBranch/cloneAndBranch.md).
 
 ### Extra: fix a merge conflict
 
@@ -278,7 +280,7 @@ Use your own practice branch, so nothing here can hurt anyone.
 1. Make a file called `yourName-git.txt` with one sentence in it. Commit and push it.
 1. Ask a mentor to add a commit to `main` (or make one on GitHub in a different file). Then run `git fetch` and `git rebase origin/main`. Check `git log --oneline` to see your commit sitting on top.
 1. Make a **conflict** on purpose: change the same line of a file on two branches, then merge one into the other. Fix it using [Fix a merge conflict](#extra-fix-a-merge-conflict).
-1. Open a pull request for your branch. Show it to a mentor. Once it's merged, delete the branch on GitHub and on your laptop.
+1. Open a pull request for your branch. Show it to a mentor. Once they have merged it, delete the branch on your laptop.
 
 ## Quick reference
 

@@ -1,4 +1,4 @@
-# 4. The Robot Lifecycle: Init, Periodic and Exit
+# 3. The Robot Lifecycle: Init, Periodic and Exit
 
 Robot code doesn't run from top to bottom like Hello World. WPILib calls **your** methods at the right moments: when the robot starts, when a match mode starts, and over and over while it's running. In this tutorial you will learn the RobotPy 2026 lifecycle names and when each method runs.
 
@@ -8,7 +8,8 @@ By the end you will be able to say exactly when each `Init`, `Periodic` and `Exi
 
 ## Prerequisites
 
-* [3. Your First Robot Project](../03_FirstRobotProject/firstRobotProject.md)
+* [2. Your First Robot Project](../02_FirstRobotProject/firstRobotProject.md)
+* You are still on your `yourName-robot` branch (check the bottom left of VS Code) and in your `UserSubmissions/yourName/robot/` folder. You keep this one branch from Tutorial 2 through Tutorial 6.
 
 ***
 
@@ -63,7 +64,7 @@ When a mode changes, WPILib calls the old mode's exit method, then the new mode'
 
 ## Activity A. See it for yourself
 
-1. In your `03_ProgrammingTheRobot/UserChallenges/yourName/` folder, replace `robot.py` with this:
+1. In your `UserSubmissions/yourName/robot/` folder, replace `robot.py` with this:
 
    ```python
    import wpilib
@@ -166,5 +167,6 @@ The archived `pyproject.toml` is pinned to RobotPy 2025 and uses the old `robotp
 1. In your 2026 project, add a counter to `teleopPeriodic` and print it only once every 50 loops (hint: `%`).
 1. In the archived [`subsystemManager.py`](../../RobotCode/robotPeriodicAndInit/src/subsystemManager.py), find the repeated `self.myExample` entry in `_dependant`. Explain why that subsystem's `periodic` runs twice per manager loop. Treat this as a source-reading exercise only; **do not sync or run the archived project.**
 1. In your own project, print the final counter once when teleop ends. Use `teleopExit`, which WPILib calls once per mode transition.
+1. Commit and sync your work ([Clone and Branch, Step 4](../../02_HowToBeginProgramming/00_CloneAndBranch/cloneAndBranch.md#step-4-save-your-work-commit-and-push)).
 
-**Next:** [5. Running the Simulator](../05_Simulator/simulator.md)
+**Next:** [4. Running the Simulator](../04_Simulator/simulator.md)

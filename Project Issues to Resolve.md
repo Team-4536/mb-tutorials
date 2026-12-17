@@ -12,9 +12,9 @@ Outstanding work on the tutorials as of 2026-12-13 (v0.1.7), ready to copy into 
 | 4 | Finish Import Statements | "How do I use them?" and the practice problems are empty | [importStatements.md](02_HowToBeginProgramming/6.%20Import%20Statements/importStatements.md) |
 | 5 | Finish PhotonVision (may already be covered by #23 or #33) | It stops mid-sentence at "Once you" | [photonVision.md](03_ProgrammingTheRobot/PhotonVision/photonVision.md) |
 | 6 | Finish Updating Laptops | The macOS section just says "TODO: fix" | [updatingLaptops.md](01_LaptopSetup/UpdatingLaptops/updatingLaptops.md) |
-| 7 | Fix the sample project `robot.py` | Every line is commented out, so there is no robot to run | [UserChallenges/donn/robot.py](03_ProgrammingTheRobot/UserChallenges/donn/robot.py) |
-| 8 | Match practice branch names | The five `practice.py` files in folders 1 to 5 say `yourName-practice-2026`; the README says `yourName-practice` | [02_HowToBeginProgramming](02_HowToBeginProgramming/README.md) |
-| 9 | Update or remove the 2025 `RobotCode` example | It uses RobotPy 2025, and Tutorial 4 still has students read it | [RobotCode](RobotCode), [Tutorial 4](03_ProgrammingTheRobot/04_RobotLifecycle/robotLifecycle.md) |
+| 7 | Fix the sample project `robot.py` | Every line is commented out, so there is no robot to run | [UserSubmissions/donn/robot/robot.py](UserSubmissions/donn/robot/robot.py) |
+| 8 | Match practice branch names | **Fixed in v0.1.12:** the `practice.py` files now say to copy them into `UserSubmissions/yourName/pythonBasics/` instead of naming a branch | [02_HowToBeginProgramming](02_HowToBeginProgramming/README.md) |
+| 9 | Update or remove the 2025 `RobotCode` example | It uses RobotPy 2025, and Tutorial 3 still has students read it | [RobotCode](RobotCode), [Tutorial 3](03_ProgrammingTheRobot/03_RobotLifecycle/robotLifecycle.md) |
 | 10 | Test the tutorials on a Windows laptop and a robot | Check the uv setup, VS Code debugging and deploying. So far only the main uv commands have been run, on Linux | All tutorials |
 | 11 | Move the tutorials to RobotPy 2027 | Do this after the 2026 season | [Programming the Robot](03_ProgrammingTheRobot/README.md) |
 
@@ -45,7 +45,7 @@ Copy this checklist into each of those issues.
 - [ ] The example is small, and runs in the simulator without a robot
 - [ ] The motors stop when the robot is disabled
 - [ ] It sends at least one useful value to NetworkTables, so students can see what it is doing
-- [ ] It has at least one automatic test (see [Tutorial 6](03_ProgrammingTheRobot/06_TestingRobotCode/testingRobotCode.md))
+- [ ] It has at least one automatic test (see [Tutorial 5](03_ProgrammingTheRobot/05_TestingRobotCode/testingRobotCode.md))
 - [ ] The page has a goal, prerequisites, an explanation and a challenge where the student adds something to the example
 - [ ] It is listed in the [Programming the Robot README](03_ProgrammingTheRobot/README.md)
 - [ ] Someone who didn't write it has followed it from start to finish
@@ -63,7 +63,7 @@ Copy this checklist into each of those issues.
 #### 13. Create a subsystem starter project
 
 - Make a RobotPy 2026 project that uses the pattern from item 12. It should have the shared structure but no robot parts yet.
-- Decide where the project goes, and how students copy it into their `UserChallenges` folder.
+- Decide where the project goes, and how students copy it into their `UserSubmissions` folder.
 - **Done when:** a student can copy it, start the simulator and pass the built-in tests, with the uv setup.
 
 #### 14. Write the first subsystem tutorial: intake
@@ -121,7 +121,7 @@ Copy this checklist into each of those issues.
 - Give a short tour of the team's robot code, matching each real subsystem to its practice version.
 - Walk through one very small change: make a branch, change it, simulate it, test it, open a pull request, then try it on the robot with a mentor.
 - Collect a few beginner-sized tasks in the robot code's issues for students to pick from.
-- Update the end of [Tutorial 8](03_ProgrammingTheRobot/08_DeployToRobot/deployToRobot.md), which currently says "You're done", to point to the subsystem tutorials.
+- Update the end of [Tutorial 7](03_ProgrammingTheRobot/07_DeployToRobot/deployToRobot.md), which currently says "You're done", to point to the subsystem tutorials.
 - **Done when:** a student who has finished the earlier tutorials has made a small change to the team's robot code and had it reviewed.
 
 ## Issues already open
@@ -131,5 +131,5 @@ Copy this checklist into each of those issues.
 | #23 finish photonvision tutorial, #33 photonvision | Both cover PhotonVision. Use one of them for item 5 |
 | #29 Teach Use of the Python Debugger in VSCode | A [tutorial](02_HowToBeginProgramming/7.%20Debugger/debugger.md) exists. Check it against the issue, then close |
 | #25 how to create tutorials | A [tutorial](how%20to%20make%20a%20tutorial.md) exists. Check it against the issue (and item 1), then close |
-| #28 Write Tutorials for Making FRC Tests | [Tutorial 6](03_ProgrammingTheRobot/06_TestingRobotCode/testingRobotCode.md) covers the teaching part. The issue also asks for tests on FRC-2026 |
+| #28 Write Tutorials for Making FRC Tests | [Tutorial 5](03_ProgrammingTheRobot/05_TestingRobotCode/testingRobotCode.md) covers the teaching part. The issue also asks for tests on FRC-2026 |
 | #26 how to log in and out of github | Not covered by any tutorial |

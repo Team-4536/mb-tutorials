@@ -1,4 +1,4 @@
-# 3. Your First 2026 Robot Project
+# 2. Your First 2026 Robot Project
 
 In this tutorial you will create a RobotPy 2026 project from nothing and
 learn what each file in it does.
@@ -11,8 +11,8 @@ for (plus `uv.lock` and `.python-version`).
 
 ## Prerequisites
 
-* [2. Clone and Branch](../02_CloneAndBranch/cloneAndBranch.md). You should
-  be on your own branch of **mb-tutorials**.
+* [Clone and Branch](../../02_HowToBeginProgramming/00_CloneAndBranch/cloneAndBranch.md). You should
+  have **mb-tutorials** cloned and know how to commit, push and open a pull request.
 * Your laptop set up as described in
   [Tutorial 1](../01_RobotLaptopSetup/robotLaptopSetup.md), with uv. Ask a mentor for the team's exact RobotPy
   version (these tutorials use `2026.2.2`).
@@ -21,18 +21,32 @@ for (plus `uv.lock` and `.python-version`).
 
 ***
 
-## Step 1. Make a folder for your project
+## Step 1. Make a new branch
 
-1. In VS Code, in the **Explorer** (top icon on the left), navigate to the
-   `03_ProgrammingTheRobot` folder and find the `UserChallenges` subfolder.
-   If `UserChallenges` doesn't exist, create it there.
-2. Inside `UserChallenges`, create a new folder named after yourself (for example,
-   `donn`).
+Tutorials 2 to 6 all build on the same robot project, so they share **one** branch. You make it now, and you open the pull request at the end of Tutorial 6.
+
+1. Switch to `main` and pull, so you have the newest code. If your last pull request has been merged, also delete that old branch, as in [Clone and Branch](../../02_HowToBeginProgramming/00_CloneAndBranch/cloneAndBranch.md#step-6-open-a-pull-request). If it hasn't been merged yet, leave the old branch alone.
+1. Look at the bottom left of VS Code. It should say `main`. If it doesn't, click it and choose `main`, then click **Sync Changes**.
+1. Make a new branch named `yourName-robot` and publish it. Use the same steps as before: [Make your own branch](../../02_HowToBeginProgramming/00_CloneAndBranch/cloneAndBranch.md#step-2-make-your-own-branch).
+1. Check that the bottom left now says `yourName-robot`.
+
+> Need the commands? See [Create a branch](../../Helpers/gitHelper.md#4-create-a-branch) in the Git Helper.
+
+***
+
+## Step 2. Make a folder for your project
+
+1. In VS Code, in the **Explorer** (top icon on the left), open the
+   `UserSubmissions` folder at the top of the repo.
+2. Find the folder named after yourself (for example, `donn`). You made it in
+   [Clone and Branch](../../02_HowToBeginProgramming/00_CloneAndBranch/cloneAndBranch.md). If it isn't
+   there, create it now. Inside it, create a new folder named `robot`. Your
+   Python practice files are in `pythonBasics`, next to it.
 3. Open a terminal (**Terminal --> New Terminal**) and move into that
    folder with `cd`:
 
    ```powershell
-   cd 03_ProgrammingTheRobot/UserChallenges/donn
+   cd UserSubmissions/donn/robot
    ```
 
    (Replace `donn` with your name.)
@@ -44,7 +58,7 @@ for (plus `uv.lock` and `.python-version`).
 
 ***
 
-## Step 2. Create the uv project
+## Step 3. Create the uv project
 
 Run these three commands, one at a time, in your folder. Replace
 `donn-robot` with your own name (use only lowercase letters, numbers and
@@ -64,7 +78,7 @@ uv add "robotpy==2026.2.2"
   installs RobotPy into it and writes `uv.lock`. The first time takes a
   few minutes.
 
-## Step 3. Create the robot files
+## Step 4. Create the robot files
 
 ```powershell
 uv run robotpy init
@@ -79,7 +93,7 @@ INFO : init : Created ...\.gitignore
 
 (`robotpy init` doesn't change `pyproject.toml` because uv already made it.)
 
-## Step 4. Tell RobotPy what the robot needs
+## Step 5. Tell RobotPy what the robot needs
 
 RobotPy reads its own `[tool.robotpy]` section of `pyproject.toml` to
 decide what to install **on the roboRIO**. uv doesn't make this section,
@@ -103,7 +117,7 @@ This downloads the files the **roboRIO** will need, so you can deploy
 later without internet. `--no-install` tells RobotPy not to install
 anything on your laptop, because uv already did that.
 
-> If you forget Step 4, `sync` and `deploy` stop with
+> If you forget Step 5, `sync` and `deploy` stop with
 > `pyproject.toml must have [tool.robotpy] section`.
 
 ## What are these files?
@@ -178,7 +192,7 @@ those.
 ### Point VS Code at the project's `.venv`
 
 So that VS Code understands `import wpilib` (and the debugger in
-[Tutorial 7](../07_DebuggingRobotCode/debuggingRobotCode.md) works):
+[Tutorial 6](../06_DebuggingRobotCode/debuggingRobotCode.md) works):
 
 1. Open `robot.py`.
 1. Press **CTRL-SHIFT-P** (**CMD-SHIFT-P** on macOS) and run
@@ -194,7 +208,7 @@ Right now it just says `# TODO: insert robot code here`. Let's fix that.
 
 ***
 
-## Step 5. Write your robot
+## Step 6. Write your robot
 
 > **What is a class?** A class is a blueprint for an object.
 > `class MyRobot(wpilib.TimedRobot):` means "MyRobot is a kind of
@@ -237,14 +251,14 @@ What it does:
 
 (You'll learn exactly when every method runs in the next tutorial.)
 
-## Step 6. Run it
+## Step 7. Run it
 
 ```powershell
 uv run robotpy sim
 ```
 
 A simulator window opens. You will learn to use it in
-[Tutorial 5](../05_Simulator/simulator.md). For now, close the window (or
+[Tutorial 4](../04_Simulator/simulator.md). For now, close the window (or
 click in the terminal and press **CTRL-C**) to stop the robot.
 
 ***
@@ -258,6 +272,7 @@ click in the terminal and press **CTRL-C**) to stop the robot.
    and `.gitignore` on your branch. Also commit `uv.lock` and
    `.python-version`, and check that `.venv` is **not** in the list of
    changes.
+1. **Keep your `yourName-robot` branch.** You will keep working on it through Tutorial 6, and open one pull request at the end of Tutorial 6.
 
 > **Working on someone else's robot project** (for example after cloning
 > the team's robot code)? You don't run `init`. Just `cd` into the folder
@@ -265,4 +280,4 @@ click in the terminal and press **CTRL-C**) to stop the robot.
 > uv reads `pyproject.toml`, `uv.lock` and
 > `.python-version` and builds a `.venv` that matches everyone else's.
 
-**Next:** [4. The Robot Lifecycle](../04_RobotLifecycle/robotLifecycle.md)
+**Next:** [3. The Robot Lifecycle](../03_RobotLifecycle/robotLifecycle.md)

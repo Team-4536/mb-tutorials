@@ -39,7 +39,7 @@ On macOS and Linux, skip this step.
 
 ### How uv works in a robot project
 
-uv gives **every robot project its own private copy** of Python packages, called a **virtual environment** (a `.venv` folder next to `robot.py`). The exact versions are saved in the project's files, so every laptop on the team runs the same ones. You will make those files, and learn what each one is for, in [Tutorial 3](../03_FirstRobotProject/firstRobotProject.md#what-are-these-files).
+uv gives **every robot project its own private copy** of Python packages, called a **virtual environment** (a `.venv` folder next to `robot.py`). The exact versions are saved in the project's files, so every laptop on the team runs the same ones. You will make those files, and learn what each one is for, in [Tutorial 2](../02_FirstRobotProject/firstRobotProject.md#what-are-these-files).
 
 Every robot command starts with `uv run`, for example `uv run robotpy sim`. `uv run` checks that the project's `.venv` is up to date, fixes it if not, and then runs the command. You never need to "activate" anything, and you don't use `pip` or `sudo`.
 
@@ -57,13 +57,13 @@ The first time, this downloads a lot of packages, so it can take a few minutes. 
 
 > `uvx` runs a tool once without adding it to any project. We only use it for this check. In a robot project, always use `uv run robotpy ...`.
 
-Later, when a robot project has a `.venv` folder, you will point VS Code at it (see [Tutorial 3](../03_FirstRobotProject/firstRobotProject.md)) so that VS Code knows about the RobotPy packages.
+Later, when a robot project has a `.venv` folder, you will point VS Code at it (see [Tutorial 2](../02_FirstRobotProject/firstRobotProject.md)) so that VS Code knows about the RobotPy packages.
 
 ## Step 3. Driver Station software
 
 You do not need a Driver Station to run the simulator.
 
-To drive the real robot in [Tutorial 8](../08_DeployToRobot/deployToRobot.md), you need the NI **FRC Driver Station**, which comes with the **2026 FRC Game Tools**. It runs only on Windows: you can write, test and simulate on macOS or Linux, but you need a Windows laptop to drive the real robot. Ask a mentor before installing it; team laptops usually already have it.
+To drive the real robot in [Tutorial 7](../07_DeployToRobot/deployToRobot.md), you need the NI **FRC Driver Station**, which comes with the **2026 FRC Game Tools**. It runs only on Windows: you can write, test and simulate on macOS or Linux, but you need a Windows laptop to drive the real robot. Ask a mentor before installing it; team laptops usually already have it.
 
 ***
 
@@ -86,4 +86,4 @@ Show a mentor or captain a terminal that has the output of this command:
 uvx --python 3.14 --from "robotpy==2026.2.2" robotpy --help
 ```
 
-**Next:** [2. Clone and Branch](../02_CloneAndBranch/cloneAndBranch.md)
+**Next:** [2. Your First Robot Project](../02_FirstRobotProject/firstRobotProject.md)

@@ -78,3 +78,7 @@ Try running this code, it will print the words “hello world” to the console,
 1. Make the console say your name.  
 2. Write text to the console, then have it say that back.  
 3. Have the console ask for your name, then let you type your name , then say “hello \_\_”(your name)
+
+## Save your work
+
+Copy [4practice.py](4practice.py) into your `UserSubmissions/yourName/pythonBasics` folder, and do the practice in your copy, not in this folder. When you finish, commit and sync ([Clone and Branch, Step 4](../00_CloneAndBranch/cloneAndBranch.md#step-4-save-your-work-commit-and-push)).
