@@ -77,8 +77,8 @@ Use your own name in place of `yourName` (for example `alex-rebase`). The VS Cod
 
 ```bash
 git switch -c yourName-rebase
-mkdir -p UserSubmissions/yourName
-echo "yourName was here" > UserSubmissions/yourName/rebase.txt
+mkdir -p UserCode/yourName
+echo "yourName was here" > UserCode/yourName/rebase.txt
 git add .
 git commit -m "Add yourName's rebase file"
 git push -u origin yourName-rebase
@@ -176,7 +176,7 @@ It should say your branch is up to date with `origin/yourName-rebase`.
 Make a second change and push it normally:
 
 ```bash
-echo "a second line" >> UserSubmissions/yourName/rebase.txt
+echo "a second line" >> UserCode/yourName/rebase.txt
 git add .
 git commit -m "Add a second line"
 git push

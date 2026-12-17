@@ -4,7 +4,7 @@ All of our code lives on GitHub in the **Team-4536** organization. In this tutor
 
 ## Goal
 
-By the end you will have **mb-tutorials** open in VS Code on your own published branch, with your own named folder in `UserSubmissions`. You will have committed a file there, pushed it to GitHub, and opened a pull request so a mentor can review it and merge it into `main` for you.
+By the end you will have **mb-tutorials** open in VS Code on your own published branch, with your own named folder in `UserCode`. You will have committed a file there, pushed it to GitHub, and opened a pull request so a mentor can review it and merge it into `main` for you.
 
 ## Prerequisites
 
@@ -29,12 +29,12 @@ By the end you will have **mb-tutorials** open in VS Code on your own published 
 
 ***
 
-## Where you work: your `UserSubmissions` folder
+## Where you work: your `UserCode` folder
 
 Every tutorial from here on has you write code. **All of your work goes in one place:**
 
 ```text
-UserSubmissions/yourName/
+UserCode/yourName/
     pythonBasics/    your Python practice files (How to Begin Programming)
     robot/           your robot project (Programming the Robot)
 ```
@@ -104,7 +104,7 @@ Open a tutorial (a file ending in `.md`), then press the preview button in the t
 ## Step 3. Make your folder and a file
 
 1. Click the **Explorer** icon (top icon on the left).
-1. Right-click the `UserSubmissions` folder at the top of the repo and choose **New Folder...**. If `UserSubmissions` isn't there, make it at the top of the repo first.
+1. Right-click the `UserCode` folder at the top of the repo and choose **New Folder...**. If `UserCode` isn't there, make it at the top of the repo first.
 1. Name the new folder after yourself, with no spaces (for example `donn`).
 1. Right-click your new folder and choose **New File...**. Name it `hello.txt`.
 1. Type one sentence in it about what you want to program on the robot, and save with **Ctrl+S**.
@@ -132,7 +132,7 @@ This is the loop you will repeat for every tutorial:
 
 1. **Pull.** Click **Sync Changes** in Source Control (or the circular arrows next to the branch name at the bottom left). This gets new commits from GitHub for your branch.
 1. **Check the branch** at the bottom left says `yourName-practice`.
-1. **Work** in your `UserSubmissions/yourName` folder.
+1. **Work** in your `UserCode/yourName` folder.
 1. **Commit and sync**, as in Step 4.
 
 > **If something goes wrong:** VS Code or Git may say you have changes in the way, or a conflict. Don't panic and don't delete anything. See [Pull](../../Helpers/gitHelper.md#2-pull-get-the-newest-code), [Fix a merge conflict](../../Helpers/gitHelper.md#extra-fix-a-merge-conflict) and [Undo things](../../Helpers/gitHelper.md#extra-undo-things) in the Git Helper, or ask a mentor.
@@ -178,7 +178,7 @@ For your next tutorial (the Python basics), make a new branch from the updated `
 ## Challenge
 
 1. Clone **mb-tutorials** (if you haven't already) and make your `yourName-practice` branch from `main`.
-1. Make your named folder in `UserSubmissions`, with `hello.txt` inside it.
+1. Make your named folder in `UserCode`, with `hello.txt` inside it.
 1. Commit it with a good message and push it.
 1. Open a pull request into `main`.
 1. Show a mentor or captain your pull request. Once a mentor or captain tells you it is merged, clean up your branch.

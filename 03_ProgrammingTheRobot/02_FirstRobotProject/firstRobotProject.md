@@ -37,7 +37,7 @@ Tutorials 2 to 6 all build on the same robot project, so they share **one** bran
 ## Step 2. Make a folder for your project
 
 1. In VS Code, in the **Explorer** (top icon on the left), open the
-   `UserSubmissions` folder at the top of the repo.
+   `UserCode` folder at the top of the repo.
 2. Find the folder named after yourself (for example, `donn`). You made it in
    [Clone and Branch](../../02_HowToBeginProgramming/00_CloneAndBranch/cloneAndBranch.md). If it isn't
    there, create it now. Inside it, create a new folder named `robot`. Your
@@ -46,7 +46,7 @@ Tutorials 2 to 6 all build on the same robot project, so they share **one** bran
    folder with `cd`:
 
    ```powershell
-   cd UserSubmissions/donn/robot
+   cd UserCode/donn/robot
    ```
 
    (Replace `donn` with your name.)

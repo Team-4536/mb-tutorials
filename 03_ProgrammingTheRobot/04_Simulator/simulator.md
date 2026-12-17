@@ -9,14 +9,14 @@ By the end you will be able to start the simulator, change the robot's mode, dri
 ## Prerequisites
 
 * [3. The Robot Lifecycle](../03_RobotLifecycle/robotLifecycle.md)
-* You are still on your `yourName-robot` branch (check the bottom left of VS Code) and in your `UserSubmissions/yourName/robot/` folder. You keep this one branch from Tutorial 2 through Tutorial 6.
+* You are still on your `yourName-robot` branch (check the bottom left of VS Code) and in your `UserCode/yourName/robot/` folder. You keep this one branch from Tutorial 2 through Tutorial 6.
 * An Xbox controller is nice to have, but you can use the keyboard instead
 
 ***
 
 ## Step 1. Code that uses a controller
 
-In your `UserSubmissions/yourName/robot/` folder, replace `robot.py` with:
+In your `UserCode/yourName/robot/` folder, replace `robot.py` with:
 
 ```python
 import ntcore
