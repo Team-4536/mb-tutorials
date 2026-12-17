@@ -14,7 +14,7 @@ By the end you will be able to run the built-in robot tests, read the results, a
 
 ## Step 1. Add the built-in tests
 
-In your `03_ProgrammingTheRobot/UserChallenges/yourName/` folder:
+In your `UserSubmissions/yourName/` folder:
 
 ```bash
 uv run robotpy add-tests

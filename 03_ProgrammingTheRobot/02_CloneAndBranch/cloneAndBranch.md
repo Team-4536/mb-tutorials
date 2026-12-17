@@ -4,11 +4,11 @@ All of our code lives on GitHub in the **Team-4536** organization. In this tutor
 
 ## Goal
 
-By the end you will have **mb-tutorials** open in VS Code on your own published branch, with your own named folder in `UserChallenges`. You will have committed a file there, pushed it to GitHub, and opened a pull request so a mentor can review it and merge it into `main` for you.
+By the end you will have **mb-tutorials** open in VS Code on your own published branch, with your own named folder in `UserSubmissions`. You will have committed a file there, pushed it to GitHub, and opened a pull request so a mentor can review it and merge it into `main` for you.
 
 ## Prerequisites
 
-* [1. Robot Laptop Setup](../01_RobotLaptopSetup/robotLaptopSetup.md)
+* [Laptop Setup](../../01_LaptopSetup/laptopSetup.md), so that Git and VS Code are installed (you can read it right here on GitHub)
 * A GitHub account that has been added to the Team-4536 organization (ask a mentor)
 * Read [using GitHub tutorial](../../using%20GitHub%20tutorial.md) for what GitHub, repositories and issues are
 
@@ -29,12 +29,12 @@ By the end you will have **mb-tutorials** open in VS Code on your own published 
 
 ***
 
-## Where you work: your `UserChallenges` folder
+## Where you work: your `UserSubmissions` folder
 
 Every tutorial from here on has you write code. **All of your work goes in one place:**
 
 ```text
-03_ProgrammingTheRobot/UserChallenges/yourName/
+UserSubmissions/yourName/
 ```
 
 Nothing else in the repo is yours to change. Keeping to your own folder means you can't break anyone else's work, and a mentor knows where to look.
@@ -43,11 +43,32 @@ Nothing else in the repo is yours to change. Keeping to your own folder means yo
 
 ## Step 1. Clone the repository
 
-Follow [Get your own copy](../../README.md#get-your-own-copy) in the main README. It has pictures. Clone **mb-tutorials**.
+1. On GitHub, open the **mb-tutorials** repository and click the green button that says **Code**. Copy the **HTTPS** link.
+![The green Code button on GitHub, with the HTTPS link to copy](../../images/github-copy-https-clone-link.png)
 
-> **Important:** keep repos in `C:\repos`, **not** in OneDrive, Desktop or Documents. OneDrive syncing can lock files and break Git and the robot tools.
+1. Go to VS Code. Open a new window (**File --> New Window**) and click **Clone Git Repository...**
+![Clone Git Repository on the VS Code welcome page](../../images/vscode-clone-git-repository.png)
 
-> **First time?** VS Code may open a browser window and ask you to sign in to GitHub. Sign in with the account a mentor added to Team-4536, then come back to VS Code.
+1. Paste the link that you copied into the bar that pops up at the top, then press enter.
+![The link pasted into the bar at the top of VS Code](../../images/vscode-paste-clone-url.png)
+
+    > **First time?** VS Code may open a browser window and ask you to sign in to GitHub. Sign in with the account a mentor added to Team-4536, then come back to VS Code.
+
+    > **Important:** keep repos in `C:\repos`, **not** in OneDrive, Desktop or Documents. OneDrive syncing can lock files and break Git and the robot tools. The next steps put the repo there.
+
+1. A window to select a folder will pop up. Double click on **Windows (C:)**. (If you don't see "C:", open "This PC" first.)
+![Windows (C:) in the folder window](../../images/file-picker-open-c-drive.png)
+
+1. In Windows (C:), find the folder named `repos`.
+![The repos folder inside the C: drive](../../images/file-explorer-find-repos-folder.png)
+
+1. If there ISN'T one, press the **New folder** button and name the new folder `repos` (no spaces, no punctuation).
+![The New folder button and the new folder it makes](../../images/file-picker-create-new-folder.png)
+
+1. Click once on the `repos` folder so it is highlighted, then press **Select as Repository Destination**.
+![The repos folder highlighted and the Select as Repository Destination button](../../images/file-picker-select-repos-as-destination.png)
+
+1. When VS Code asks if you would like to open the cloned repository, click **Open**.
 
 ***
 
@@ -55,18 +76,33 @@ Follow [Get your own copy](../../README.md#get-your-own-copy) in the main README
 
 Look at the bottom left corner of VS Code. It should say `main`. Your new branch is a copy of the branch you are on, so make sure it is `main` first. (If it says something else, click it and choose `main`.)
 
-Follow [Make your own branch](../../README.md#make-your-own-branch) in the main README, and name it `yourName-practice`. That section ends with **Publish Branch**, so when you finish, your branch is already on GitHub.
+1. Click the **Source Control** button in the VS Code sidebar (it looks like a tree).
+![The Source Control button in the VS Code sidebar](../../images/vscode-open-source-control.png)
+
+1. Press the three white dots in the corner, hover your mouse over **Branch**, then select **Create Branch...**
+![The three dots menu, then Branch, then Create Branch](../../images/vscode-create-branch-menu.png)
+
+1. In the bar that appears at the top, type `yourName-practice` and press enter.
+![Typing a new branch name](../../images/vscode-enter-branch-name.png)
+
+1. Still in Source Control, click **Publish Branch**, so your branch is on GitHub.
+![The Publish Branch button in Source Control](../../images/vscode-publish-branch.png)
 
 Look at the bottom left again. It should now show `yourName-practice`. **Always check it before you start working.**
 
 > Want to do this from the terminal? See [Create a branch](../../Helpers/gitHelper.md#4-create-a-branch) in the Git Helper.
+
+### Read a tutorial in VS Code
+
+Open a tutorial (a file ending in `.md`), then press the preview button in the top right corner to see the instructions with formatting and pictures.
+![Opening HelloWorld.md, then pressing the preview button](../../images/vscode-open-markdown-preview.png)
 
 ***
 
 ## Step 3. Make your folder and a file
 
 1. Click the **Explorer** icon (top icon on the left).
-1. Open `03_ProgrammingTheRobot`, then right-click the `UserChallenges` folder and choose **New Folder...**. If `UserChallenges` isn't there, make it inside `03_ProgrammingTheRobot` first.
+1. Right-click the `UserSubmissions` folder at the top of the repo and choose **New Folder...**. If `UserSubmissions` isn't there, make it at the top of the repo first.
 1. Name the new folder after yourself, with no spaces (for example `donn`).
 1. Right-click your new folder and choose **New File...**. Name it `hello.txt`.
 1. Type one sentence in it about what you want to program on the robot, and save with **Ctrl+S**.
@@ -84,7 +120,7 @@ Do this every time you finish a chunk of work, and **always** before you leave f
 
 Check that it worked: on GitHub, open the repo, click the branch dropdown, choose `yourName-practice`, and find your folder. Then click **Commits** to see your message at the top.
 
-> If you don't push your commits, your work is only on that one laptop. When you switch laptops (or someone else uses yours), it is gone!
+> **Important:** publish your branch, and commit and sync your changes before you stop for the day. If you don't, your work is only on that one laptop, and you could lose it when you switch computers or someone else uses yours!
 
 ***
 
@@ -94,7 +130,7 @@ This is the loop you will repeat for every tutorial:
 
 1. **Pull.** Click **Sync Changes** in Source Control (or the circular arrows next to the branch name at the bottom left). This gets new commits from GitHub for your branch.
 1. **Check the branch** at the bottom left says `yourName-practice`.
-1. **Work** in your `UserChallenges/yourName` folder.
+1. **Work** in your `UserSubmissions/yourName` folder.
 1. **Commit and sync**, as in Step 4.
 
 > **If something goes wrong:** VS Code or Git may say you have changes in the way, or a conflict. Don't panic and don't delete anything. See [Pull](../../Helpers/gitHelper.md#2-pull-get-the-newest-code), [Fix a merge conflict](../../Helpers/gitHelper.md#extra-fix-a-merge-conflict) and [Undo things](../../Helpers/gitHelper.md#extra-undo-things) in the Git Helper, or ask a mentor.
@@ -136,7 +172,7 @@ For your next tutorial, make a new branch from the updated `main` (Step 2). For 
 ## Challenge
 
 1. Clone **mb-tutorials** (if you haven't already) and make your `yourName-practice` branch from `main`.
-1. Make your named folder in `UserChallenges`, with `hello.txt` inside it.
+1. Make your named folder in `UserSubmissions`, with `hello.txt` inside it.
 1. Commit it with a good message and push it.
 1. Open a pull request into `main`.
 1. Show a mentor or captain your pull request. Once a mentor or captain tells you it is merged, clean up your branch.

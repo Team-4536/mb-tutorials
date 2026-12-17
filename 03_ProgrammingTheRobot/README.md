@@ -13,7 +13,7 @@ You should have finished [Laptop Setup](../01_LaptopSetup/laptopSetup.md) (Git, 
 | # | Tutorial | What you will be able to do at the end |
 | --- | ---------- | ---------------------------------------- |
 | 1 | [Robot Laptop Setup](01_RobotLaptopSetup/robotLaptopSetup.md) | Add RobotPy to your laptop with uv |
-| 2 | [Clone and Branch](02_CloneAndBranch/cloneAndBranch.md) | Get a copy of a team robot repository and make your own branch |
+| 2 | [Clone and Branch](02_CloneAndBranch/cloneAndBranch.md) | Get your own copy of the team's repository, make branches, and open pull requests (you did the first part before the Python basics, so here you review it and make a new branch for each tutorial) |
 | 3 | [Your First Robot Project](03_FirstRobotProject/firstRobotProject.md) | Create a 2026 robot project from scratch with uv and understand each file |
 | 4 | [The Robot Lifecycle](04_RobotLifecycle/robotLifecycle.md) | Explain when the `Init`, `Periodic` and `Exit` methods run |
 | 5 | [Running the Simulator](05_Simulator/simulator.md) | Run robot code on your laptop without a robot, drive it with a controller or keyboard, and view NetworkTables |
@@ -56,7 +56,7 @@ donn/
 └── .venv/              installed packages: NOT committed
 ```
 
-[Tutorial 3](03_FirstRobotProject/firstRobotProject.md#what-are-these-files) explains each file and which ones to commit. The [sample project](UserChallenges/donn) shows these files.
+[Tutorial 3](03_FirstRobotProject/firstRobotProject.md#what-are-these-files) explains each file and which ones to commit. The [sample project](../UserSubmissions/donn) shows these files.
 
 > RobotPy 2026 uses `camelCase` names such as `teleopPeriodic`. The tutorials use those names from the start. The `RobotCode/robotPeriodicAndInit` project is a historical RobotPy 2025 example; do not use it as the version reference for these lessons.
 >
