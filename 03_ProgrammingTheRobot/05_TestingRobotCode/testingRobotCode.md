@@ -9,13 +9,13 @@ By the end you will be able to run the built-in robot tests, read the results, a
 ## Prerequisites
 
 * [4. Running the Simulator](../04_Simulator/simulator.md)
-* You are still on your `yourName-robot` branch (check the bottom left of VS Code) and in your `UserSubmissions/yourName/robot/` folder. You keep this one branch from Tutorial 2 through Tutorial 6.
+* You are still on your `yourName-robot` branch (check the bottom left of VS Code) and in your `UserCode/yourName/robot/` folder. You keep this one branch from Tutorial 2 through Tutorial 6.
 
 ***
 
 ## Step 1. Add the built-in tests
 
-In your `UserSubmissions/yourName/robot/` folder:
+In your `UserCode/yourName/robot/` folder:
 
 ```bash
 uv run robotpy add-tests

@@ -29,7 +29,7 @@ Follow these in order. Each tutorial has something to read, then a challenge or 
 
 ### Everything else
 
-* [UserSubmissions](UserSubmissions): **your** folder. Make a folder here named after yourself, with `pythonBasics` inside it for the Python tutorials and `robot` for the robot project. It is the only part of the repository you change.
+* [UserCode](UserCode): **your** folder. Make a folder here named after yourself, with `pythonBasics` inside it for the Python tutorials and `robot` for the robot project. It is the only part of the repository you change.
 * [Using GitHub](using%20GitHub%20tutorial.md): what GitHub is, and how the team uses issues
 * [Git Helper](Helpers/gitHelper.md): fetch, pull, rebase, branch, merge and pull requests, as a quick reference
 * [RobotCode](RobotCode): an example robot project that the tutorials read
@@ -40,7 +40,7 @@ Follow these in order. Each tutorial has something to read, then a challenge or 
 ## How the team works with this repository
 
 1. Everyone has their own **branch** (for example `yourName-practice`) that starts as a copy of `main`, the team's official branch.
-1. You work only in your own folder in `UserSubmissions`, and **commit** and **push** often.
+1. You work only in your own folder in `UserCode`, and **commit** and **push** often.
 1. When you finish a tutorial, you open a **pull request**. A mentor or captain reviews it, merges it into `main`, and tells you.
 1. For the next tutorial you start again with a fresh branch from the updated `main`.
 
@@ -48,4 +48,4 @@ Follow these in order. Each tutorial has something to read, then a challenge or 
 
 ## Ready to start?
 
-If your laptop doesn't have Git, VS Code and Python yet, start with [Laptop Setup](01_LaptopSetup/laptopSetup.md). Then do [Clone and Branch](02_HowToBeginProgramming/00_CloneAndBranch/cloneAndBranch.md), the first tutorial in How to Begin Programming, and after that start with [Hello World](02_HowToBeginProgramming/00_HelloWorld/HelloWorld.md).
+Verify your laptops configuration with [Laptop Setup](01_LaptopSetup/laptopSetup.md) First. Follow the instructions through learning python basics through program our FRC Robot.

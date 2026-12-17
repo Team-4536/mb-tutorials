@@ -55,7 +55,7 @@ donn/
 └── .venv/              installed packages: NOT committed
 ```
 
-[Tutorial 2](02_FirstRobotProject/firstRobotProject.md#what-are-these-files) explains each file and which ones to commit. The [sample project](../UserSubmissions/donn/robot) shows these files.
+[Tutorial 2](02_FirstRobotProject/firstRobotProject.md#what-are-these-files) explains each file and which ones to commit. The [sample project](../UserCode/donn/robot) shows these files.
 
 > RobotPy 2026 uses `camelCase` names such as `teleopPeriodic`. The tutorials use those names from the start. The `RobotCode/robotPeriodicAndInit` project is a historical RobotPy 2025 example; do not use it as the version reference for these lessons.
 >

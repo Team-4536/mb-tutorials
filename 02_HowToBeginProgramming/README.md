@@ -8,12 +8,12 @@ These tutorials get you started with this project and teach you the Python basic
 
 ## Where your work goes
 
-The first tutorial, [Clone and Branch](00_CloneAndBranch/cloneAndBranch.md), shows you how to get your own copy of this project and make your own folder in `UserSubmissions`. From then on, **all of your practice goes in `UserSubmissions/yourName/pythonBasics/`**. Each tutorial tells you which file to copy there. Leave the original files in the tutorial folders alone.
+The first tutorial, [Clone and Branch](00_CloneAndBranch/cloneAndBranch.md), shows you how to get your own copy of this project and make your own folder in `UserCode`. From then on, **all of your practice goes in `UserCode/yourName/pythonBasics/`**. Each tutorial tells you which file to copy there. Leave the original files in the tutorial folders alone.
 
 To run a file in your folder, open a terminal (**Terminal --> New Terminal**) and type (replace `yourName` with your folder's name, and `1practice.py` with the file you want to run):
 
 ```bash
-cd UserSubmissions/yourName/pythonBasics
+cd UserCode/yourName/pythonBasics
 uv run --python 3.14 1practice.py
 ```
 

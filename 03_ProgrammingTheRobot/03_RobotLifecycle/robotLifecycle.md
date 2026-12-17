@@ -9,7 +9,7 @@ By the end you will be able to say exactly when each `Init`, `Periodic` and `Exi
 ## Prerequisites
 
 * [2. Your First Robot Project](../02_FirstRobotProject/firstRobotProject.md)
-* You are still on your `yourName-robot` branch (check the bottom left of VS Code) and in your `UserSubmissions/yourName/robot/` folder. You keep this one branch from Tutorial 2 through Tutorial 6.
+* You are still on your `yourName-robot` branch (check the bottom left of VS Code) and in your `UserCode/yourName/robot/` folder. You keep this one branch from Tutorial 2 through Tutorial 6.
 
 ***
 
@@ -64,7 +64,7 @@ When a mode changes, WPILib calls the old mode's exit method, then the new mode'
 
 ## Activity A. See it for yourself
 
-1. In your `UserSubmissions/yourName/robot/` folder, replace `robot.py` with this:
+1. In your `UserCode/yourName/robot/` folder, replace `robot.py` with this:
 
    ```python
    import wpilib
