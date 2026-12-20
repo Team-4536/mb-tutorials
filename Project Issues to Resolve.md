@@ -4,19 +4,19 @@ Outstanding work on the tutorials as of 2026-12-13 (v0.1.7), ready to copy into 
 
 ## New items
 
-| # | Suggested issue title | What's wrong | Where |
-| --- | ----------------------- | -------------- | ------- |
-| 1 | Fix "commit to main" in How to make a tutorial | It tells students to commit straight to `main`, against the branch steps everywhere else | [how to make a tutorial.md](how%20to%20make%20a%20tutorial.md) |
-| 2 | Fix the For Loops song example | It fails with `IndentationError` if copied, because it mixes tabs and spaces | [forLoops.md](02_HowToBeginProgramming/3.%20For%20Loops/forLoops.md) |
-| 3 | Fix For Loops prerequisites | It requires Functions, which are taught later | [forLoops.md](02_HowToBeginProgramming/3.%20For%20Loops/forLoops.md) |
-| 4 | Finish Import Statements | "How do I use them?" and the practice problems are empty | [importStatements.md](02_HowToBeginProgramming/6.%20Import%20Statements/importStatements.md) |
-| 5 | Finish PhotonVision (may already be covered by #23 or #33) | It stops mid-sentence at "Once you" | [photonVision.md](03_ProgrammingTheRobot/PhotonVision/photonVision.md) |
-| 6 | Finish Updating Laptops | The macOS section just says "TODO: fix" | [updatingLaptops.md](01_LaptopSetup/UpdatingLaptops/updatingLaptops.md) |
-| 7 | Fix the sample project `robot.py` | Every line is commented out, so there is no robot to run | [UserCode/donn/robot/robot.py](UserCode/donn/robot/robot.py) |
-| 8 | Match practice branch names | **Fixed in v0.1.12:** the `practice.py` files now say to copy them into `UserCode/yourName/pythonBasics/` instead of naming a branch | [02_HowToBeginProgramming](02_HowToBeginProgramming/README.md) |
-| 9 | Update or remove the 2025 `RobotCode` example | It uses RobotPy 2025, and Tutorial 3 still has students read it | [RobotCode](RobotCode), [Tutorial 3](03_ProgrammingTheRobot/03_RobotLifecycle/robotLifecycle.md) |
-| 10 | Test the tutorials on a Windows laptop and a robot | Check the uv setup, VS Code debugging and deploying. So far only the main uv commands have been run, on Linux | All tutorials |
-| 11 | Move the tutorials to RobotPy 2027 | Do this after the 2026 season | [Programming the Robot](03_ProgrammingTheRobot/README.md) |
+| # | Suggested issue title | What's wrong | Where | Issue |
+| --- | ----------------------- | -------------- | ------- | ------- |
+| 1 | Fix "commit to main" in How to make a tutorial | It tells students to commit straight to `main`, against the branch steps everywhere else | [how to make a tutorial.md](how%20to%20make%20a%20tutorial.md) | [62](https://github.com/Team-4536/mb-tutorials/issues/62) |
+| 2 | Fix the For Loops song example | It fails with `IndentationError` if copied, because it mixes tabs and spaces | [forLoops.md](02_HowToBeginProgramming/3.%20For%20Loops/forLoops.md) | [53](https://github.com/Team-4536/mb-tutorials/issues/53) |
+| 3 | Fix For Loops prerequisites | It requires Functions, which are taught later | [forLoops.md](02_HowToBeginProgramming/3.%20For%20Loops/forLoops.md) | [54](https://github.com/Team-4536/mb-tutorials/issues/54) |
+| 4 | Finish Import Statements | "How do I use them?" and the practice problems are empty | [importStatements.md](02_HowToBeginProgramming/6.%20Import%20Statements/importStatements.md) | [55](https://github.com/Team-4536/mb-tutorials/issues/55) |
+| 5 | Finish PhotonVision (may already be covered by #23, #24 or #33) | It stops mid-sentence at "Once you" | [photonVision.md](03_ProgrammingTheRobot/PhotonVision/photonVision.md) | [23](https://github.com/Team-4536/mb-tutorials/issues/23), [24](https://github.com/Team-4536/mb-tutorials/issues/24), [33](https://github.com/Team-4536/mb-tutorials/issues/33) |
+| 6 | Finish Updating Laptops | The macOS section just says "TODO: fix" | [updatingLaptops.md](01_LaptopSetup/UpdatingLaptops/updatingLaptops.md) | [56](https://github.com/Team-4536/mb-tutorials/issues/56) |
+| 7 | Fix the sample project `robot.py` | Every line is commented out, so there is no robot to run | [UserCode/donn/robot/robot.py](UserCode/donn/robot/robot.py) | [57](https://github.com/Team-4536/mb-tutorials/issues/57) |
+| 8 | Match practice branch names | **Fixed in v0.1.12:** the `practice.py` files now say to copy them into `UserCode/yourName/pythonBasics/` instead of naming a branch | [02_HowToBeginProgramming](02_HowToBeginProgramming/README.md) | [58](https://github.com/Team-4536/mb-tutorials/issues/58) |
+| 9 | Update or remove the 2025 `RobotCode` example | It uses RobotPy 2025, and Tutorial 3 still has students read it | [RobotCode](RobotCode), [Tutorial 3](03_ProgrammingTheRobot/03_RobotLifecycle/robotLifecycle.md) | [59](https://github.com/Team-4536/mb-tutorials/issues/59) |
+| 10 | Test the tutorials on a Windows laptop and a robot | Check the uv setup, VS Code debugging and deploying. So far only the main uv commands have been run, on Linux | All tutorials | [60](https://github.com/Team-4536/mb-tutorials/issues/60) |
+| 11 | Move the tutorials to RobotPy 2027 | Do this after the 2026 season | [Programming the Robot](03_ProgrammingTheRobot/README.md) | [61](https://github.com/Team-4536/mb-tutorials/issues/61) |
 
 ## Subsystem tutorials (new)
 
