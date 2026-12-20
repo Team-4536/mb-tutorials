@@ -28,7 +28,7 @@ RobotPy 2027 renames almost everything to **snake_case** (lowercase words joined
 | `motor.setInverted(True)` | `motor.set_inverted(True)` |
 | `wpilib.MotorControllerGroup` | Being phased out. Use `motor.add_follower(other_motor)` for PWM motors |
 
-> **Stopping a motor is still changing.** In `2027.0.0a8`, `motor.stop_motor()` (used in our tutorials) and `motor.disable()` both exist. The WPILib `2027.1` beta removes `disable()` too. `motor.set_throttle(0)` works in both.
+> **Stopping a motor is still changing.** In `2027.0.0a8`, `motor.stop_motor()` and `motor.disable()` both exist. The WPILib `2027.1` beta removes `disable()` too, so our tutorials use `motor.set_throttle(0)`, which works in both.
 
 ## Xbox controller (`wpilib.XboxController`)
 

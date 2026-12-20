@@ -100,4 +100,4 @@
 #         self.motor.set_throttle(speed)
 
 #     def disabled_init(self) -> None:
-#         self.motor.stop_motor()
+#         self.motor.set_throttle(0)

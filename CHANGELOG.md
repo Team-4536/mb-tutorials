@@ -10,7 +10,7 @@ All notable changes to the MinuteBots tutorials are recorded here.
 
 - Programming the Robot now teaches **RobotPy 2027** (pre-release `2027.0.0a8`) for the **SystemCore**, replacing RobotPy 2026 and the roboRIO.
 - **Python 3.15** replaces 3.14 in all tutorials, because this RobotPy version puts Python 3.15 on the robot.
-- Code uses the 2027 names: `snake_case` methods (`teleop_periodic`), motor controllers from `wpilib_drivers`, `set_throttle()` / `get_throttle()`, and Utility mode instead of Test mode.
+- Code uses the 2027 names: `snake_case` methods (`teleop_periodic`), motor controllers from `wpilib_drivers`, `set_throttle()` / `get_throttle()` (`set_throttle(0)` to stop a motor), and Utility mode instead of Test mode.
 - Testing: the built-in tests are now `tests/robot_test.py` from `wpilib.testing`.
 - Deploying and Driver Station steps use the new FIRST Driver Station.
 - The keyboard controller page uses the 2027 axis and button numbers.

@@ -42,12 +42,12 @@ class MyRobot(wpilib.TimedRobot):
         self.motor.set_throttle(speed)
 
     def disabled_init(self) -> None:
-        self.motor.stop_motor()
+        self.motor.set_throttle(0)
 ```
 
 * `XboxController(0)` reads the controller plugged into **port 0** of the Driver Station.
 * `PWMSparkMax(0)` is a motor controller plugged into **SmartIO port 0** on the SystemCore. (A simulated PWM motor is the easiest way to see the value change.)
-* `motor.set_throttle()` takes a number from **-1.0** (full backward) to **1.0** (full forward). `motor.stop_motor()` stops it. `wpilib_drivers` is the library that holds motor controllers like this one; before 2027 they were in `wpilib`.
+* `motor.set_throttle()` takes a number from **-1.0** (full backward) to **1.0** (full forward). `motor.set_throttle(0)` stops it. `wpilib_drivers` is the library that holds motor controllers like this one; before 2027 they were in `wpilib`.
 * **Why the minus sign?** On a controller, pushing the stick **up** gives a **negative** Y value. We flip it so up = forward.
 * `wpimath.apply_deadband(speed, 0.05)` treats anything between -0.05 and 0.05 as **0**. Real sticks rarely rest at exactly 0, so without a deadband the motor would creep. In 2027 `XboxController` already applies a 0.1 deadband to the sticks by itself; this line shows how to add your own.
 * `robot_periodic` runs in **every** mode, so the dashboard shows the motor's real value (`motor.get_throttle()`) even while disabled.
@@ -86,7 +86,7 @@ Keyboard 0 starts with only part of an Xbox controller. To set up **all** of it 
 1. In **Robot State**, click **Teleoperated**.
 1. Push the left stick up and down (or press W/S).
 1. Watch **PWM[0]** in **PWM Outputs** and `/Tutorial/Motor Speed` in **NetworkTables** change.
-1. Click **Disabled** and push the stick again. `disabled_init` calls `stop_motor()`, which sets the motor to 0, and WPILib also blocks motor output while the robot is disabled.
+1. Click **Disabled** and push the stick again. `disabled_init` calls `set_throttle(0)`, which sets the motor to 0, and WPILib also blocks motor output while the robot is disabled.
 
 ## Step 5. Stop the simulator
 

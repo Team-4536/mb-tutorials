@@ -104,7 +104,7 @@ Do this in the same `tests/teleop_test.py` file, with the same controller robot.
            assert robot.motor.get_throttle() == 0
    ```
 
-   This passes because the Tutorial 4 robot calls `stop_motor()` in `disabled_init`. WPILib blocks hardware output while disabled, but a motor controller's getter can still report its last commanded setpoint unless your code clears it.
+   This passes because the Tutorial 4 robot calls `set_throttle(0)` in `disabled_init`. WPILib blocks hardware output while disabled, but a motor controller's getter can still report its last commanded setpoint unless your code clears it.
 
 1. Commit and sync your work ([Clone and Branch, Step 4](../../02_HowToBeginProgramming/00_CloneAndBranch/README.md#step-4-save-your-work-commit-and-push)).
 
