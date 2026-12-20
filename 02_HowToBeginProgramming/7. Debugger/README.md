@@ -88,4 +88,4 @@ when stopped, it'll highlight the line its viewing, then to the right it'll prin
 
 ## Save your work
 
-Copy [7practice.py](7practice.py) into your `UserCode/yourName/pythonBasics` folder, and do the practice in your copy, not in this folder. When you finish, commit and sync ([Clone and Branch, Step 4](../00_CloneAndBranch/cloneAndBranch.md#step-4-save-your-work-commit-and-push)).
+Copy [7practice.py](7practice.py) into your `UserCode/yourName/pythonBasics` folder, and do the practice in your copy, not in this folder. When you finish, commit and sync ([Clone and Branch, Step 4](../00_CloneAndBranch/README.md#step-4-save-your-work-commit-and-push)).

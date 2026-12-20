@@ -4,7 +4,7 @@ No Xbox controller? You can set up the simulator so your keyboard has **every** 
 
 > ⚠️ **2027 pre-release:** 2027 changed the order of the axes and the numbers of the buttons. The numbers below come from the RobotPy `2027.0.0a8` library, but these clicks have **not** been checked in the 2027 simulator window yet. If a menu or box looks different, tell a mentor.
 
-Do this after [Step 2 of Running the Simulator](simulator.md#step-2-start-the-simulator), with the simulator open.
+Do this after [Step 2 of Running the Simulator](README.md#step-2-start-the-simulator), with the simulator open.
 
 > The keyboard only works in the **simulator**. To drive the real robot you still need a real controller.
 
@@ -98,4 +98,4 @@ Each project folder has its own copy. To reuse your keys in another project, clo
 | A key that worked before stopped working | You gave that key another job. Set it again. |
 | Holding several keys at once misses one | Many laptop keyboards can't read every combination. Try fewer keys, or borrow a controller. |
 
-**Back to:** [Running the Simulator](simulator.md#step-3-connect-a-controller)
+**Back to:** [Running the Simulator](README.md#step-3-connect-a-controller)

@@ -26,3 +26,11 @@ In our 2026 code, all of the information about what the robot should be doing, w
 Therefore, in autonomous mode our code for autos updates desiredState based on our pre planned auto-stages. In teleoperated mode, our inputs file updates desiredState with information from our controllers.
 
 ![alt text](Subsystem.jpg)
+
+---
+## What is in this folder ##
+
+| Item | What it is |
+| ------ | ------------ |
+| [src](src/README.md) | The example robot project |
+| `Subsystem.jpg` | The picture above |

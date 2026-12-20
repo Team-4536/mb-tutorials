@@ -8,11 +8,11 @@ By the end you will have **mb-tutorials** open in VS Code on your own published 
 
 ## Prerequisites
 
-* [Laptop Setup](../../01_LaptopSetup/laptopSetup.md), so that Git and VS Code are installed (you can read it right here on GitHub)
+* [Laptop Setup](../../01_LaptopSetup/README.md), so that Git and VS Code are installed (you can read it right here on GitHub)
 * A GitHub account that has been added to the Team-4536 organization (ask a mentor)
 * Read [using GitHub tutorial](../../using%20GitHub%20tutorial.md) for what GitHub, repositories and issues are
 
-> **Need the commands instead of the buttons?** Everything here is also in the [Git Helper](../../Helpers/gitHelper.md). Keep it handy. This tutorial links to the part you need at each step.
+> **Need the commands instead of the buttons?** Everything here is also in the [Git Helper](../../Helpers/README.md). Keep it handy. This tutorial links to the part you need at each step.
 
 ***
 
@@ -92,12 +92,12 @@ Look at the bottom left corner of VS Code. It should say `main`. Your new branch
 
 Look at the bottom left again. It should now show `yourName-practice`. **Always check it before you start working.**
 
-> Want to do this from the terminal? See [Create a branch](../../Helpers/gitHelper.md#4-create-a-branch) in the Git Helper.
+> Want to do this from the terminal? See [Create a branch](../../Helpers/README.md#4-create-a-branch) in the Git Helper.
 
 ### Read a tutorial in VS Code
 
 Open a tutorial (a file ending in `.md`), then press the preview button in the top right corner to see the instructions with formatting and pictures.
-![Opening HelloWorld.md, then pressing the preview button](../../images/vscode-open-markdown-preview.png)
+![Opening a tutorial, then pressing the preview button](../../images/vscode-open-markdown-preview.png)
 
 ***
 
@@ -135,7 +135,7 @@ This is the loop you will repeat for every tutorial:
 1. **Work** in your `UserCode/yourName` folder.
 1. **Commit and sync**, as in Step 4.
 
-> **If something goes wrong:** VS Code or Git may say you have changes in the way, or a conflict. Don't panic and don't delete anything. See [Pull](../../Helpers/gitHelper.md#2-pull-get-the-newest-code), [Fix a merge conflict](../../Helpers/gitHelper.md#extra-fix-a-merge-conflict) and [Undo things](../../Helpers/gitHelper.md#extra-undo-things) in the Git Helper, or ask a mentor.
+> **If something goes wrong:** VS Code or Git may say you have changes in the way, or a conflict. Don't panic and don't delete anything. See [Pull](../../Helpers/README.md#2-pull-get-the-newest-code), [Fix a merge conflict](../../Helpers/README.md#extra-fix-a-merge-conflict) and [Undo things](../../Helpers/README.md#extra-undo-things) in the Git Helper, or ask a mentor.
 
 ***
 
@@ -151,7 +151,7 @@ A pull request asks a mentor to review your branch and merge it into `main`. The
     git merge origin/main
     ```
 
-    If Git reports a conflict, see [Fix a merge conflict](../../Helpers/gitHelper.md#extra-fix-a-merge-conflict). Then click **Sync Changes**.
+    If Git reports a conflict, see [Fix a merge conflict](../../Helpers/README.md#extra-fix-a-merge-conflict). Then click **Sync Changes**.
 
     > **Want a cleaner history?** `git merge` adds an extra "Merge branch 'main'..." commit to your branch. To keep your branch in one straight line, rebase instead. See the advanced tutorial [Clone and Branch 2: Update Your Branch with Rebase](rebaseYourBranch.md).
 1. On GitHub, open the repo. A yellow bar says **yourName-practice had recent pushes**. Click **Compare & pull request**. (If you don't see it, click **Pull requests**, then **New pull request**.)
@@ -171,7 +171,7 @@ git pull
 git branch -d yourName-practice
 ```
 
-For your next tutorial (the Python basics), make a new branch from the updated `main` (Step 2). For every command here, see [Create a pull request](../../Helpers/gitHelper.md#6-create-a-pull-request) in the Git Helper.
+For your next tutorial (the Python basics), make a new branch from the updated `main` (Step 2). For every command here, see [Create a pull request](../../Helpers/README.md#6-create-a-pull-request) in the Git Helper.
 
 ***
 
@@ -185,4 +185,4 @@ For your next tutorial (the Python basics), make a new branch from the updated `
 
 **Optional, advanced:** [Clone and Branch 2: Update Your Branch with Rebase](rebaseYourBranch.md). Do it with a partner, now or any time later.
 
-**Next:** [Hello World](../00_HelloWorld/HelloWorld.md)
+**Next:** [Hello World](../00_HelloWorld/README.md)

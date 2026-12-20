@@ -81,4 +81,4 @@ Try running this code, it will print the words “hello world” to the console,
 
 ## Save your work
 
-Copy [4practice.py](4practice.py) into your `UserCode/yourName/pythonBasics` folder, and do the practice in your copy, not in this folder. When you finish, commit and sync ([Clone and Branch, Step 4](../00_CloneAndBranch/cloneAndBranch.md#step-4-save-your-work-commit-and-push)).
+Copy [4practice.py](4practice.py) into your `UserCode/yourName/pythonBasics` folder, and do the practice in your copy, not in this folder. When you finish, commit and sync ([Clone and Branch, Step 4](../00_CloneAndBranch/README.md#step-4-save-your-work-commit-and-push)).

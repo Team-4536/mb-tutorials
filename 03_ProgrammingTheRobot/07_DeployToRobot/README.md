@@ -16,8 +16,8 @@ By the end you will have deployed code to the robot, enabled it from the Driver 
 
 ## Prerequisites
 
-* [5. Testing Robot Code](../05_TestingRobotCode/testingRobotCode.md). Deploy runs the tests first!
-* A laptop with the **FIRST Driver Station** installed ([Tutorial 1, Step 3](../01_RobotLaptopSetup/robotLaptopSetup.md#step-3-driver-station-software))
+* [5. Testing Robot Code](../05_TestingRobotCode/README.md). Deploy runs the tests first!
+* A laptop with the **FIRST Driver Station** installed ([Tutorial 1, Step 3](../01_RobotLaptopSetup/README.md#step-3-driver-station-software))
 * A robot (or just a SystemCore on the bench) that has a mentor's OK
 
 ***
@@ -34,7 +34,7 @@ uv run robotpy sync --no-install
 * `uv sync` makes sure **your laptop's** `.venv` matches `uv.lock` (so tests run with the right versions).
 * `uv run robotpy sync --no-install` downloads what the **SystemCore** needs, using the `[tool.robotpy]` section of `pyproject.toml`.
 
-Run both again whenever `pyproject.toml` changes (a new RobotPy version, or a new component like `commands2` or a motor vendor's library). Remember that a new package has to be in **both** sections of `pyproject.toml` (see [Tutorial 2](../02_FirstRobotProject/firstRobotProject.md)).
+Run both again whenever `pyproject.toml` changes (a new RobotPy version, or a new component like `commands2` or a motor vendor's library). Remember that a new package has to be in **both** sections of `pyproject.toml` (see [Tutorial 2](../02_FirstRobotProject/README.md)).
 
 ## Step 2. Make sure the tests pass
 
@@ -125,7 +125,7 @@ uv run robotpy deploy --nc
 
 With a mentor or captain watching:
 
-1. Deploy the controller robot from [Tutorial 4](../04_Simulator/simulator.md) (or this season's robot code from your branch).
+1. Deploy the controller robot from [Tutorial 4](../04_Simulator/README.md) (or this season's robot code from your branch).
 1. Enable in teleop and drive.
 1. Run `uv run robotpy deploy-info` and show that **your branch** is the one on the robot.
 

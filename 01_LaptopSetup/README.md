@@ -1,6 +1,6 @@
 # Laptop Setup
 
-In this tutorial you will install the tools you need to write and run Python programs. You will add the robot tools later, in [Robot Laptop Setup](../03_ProgrammingTheRobot/01_RobotLaptopSetup/robotLaptopSetup.md).
+In this tutorial you will install the tools you need to write and run Python programs. You will add the robot tools later, in [Robot Laptop Setup](../03_ProgrammingTheRobot/01_RobotLaptopSetup/README.md).
 
 ## Goal
 
@@ -8,7 +8,7 @@ By the end you will have Git, VS Code and Python 3.15 working on your laptop, wi
 
 ## Prerequisites
 
-* A computer running Windows, macOS or Linux. Update it first (Windows users: see [Updating Laptops](UpdatingLaptops/updatingLaptops.md)).
+* A computer running Windows, macOS or Linux. Update it first (Windows users: see [Updating Laptops](UpdatingLaptops/README.md)).
 * An internet connection (the MinuteBots wifi is fine, but **not** the robot's wifi, because the robot has no internet)
 * Ask a mentor first if the laptop needs an administrator password to install programs
 
@@ -142,4 +142,4 @@ uv --version
 uv python find 3.15
 ```
 
-**Next:** [Clone and Branch](../02_HowToBeginProgramming/00_CloneAndBranch/cloneAndBranch.md), to get your own copy of this project and your own branch. Then start [How to Begin Programming](../02_HowToBeginProgramming/README.md).
+**Next:** [Clone and Branch](../02_HowToBeginProgramming/00_CloneAndBranch/README.md), to get your own copy of this project and your own branch. Then start [How to Begin Programming](../02_HowToBeginProgramming/README.md).

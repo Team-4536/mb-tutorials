@@ -13,9 +13,9 @@ By the end you will be able to:
 
 ## Prerequisites
 
-* [Clone and Branch](cloneAndBranch.md), including the pull request step
+* [Clone and Branch](README.md), including the pull request step
 * A partner (a teammate who is also doing this tutorial), and a mentor or captain who can merge pull requests. No partner? See [Working alone](#working-alone).
-* Read [Pull with rebase](../../Helpers/gitHelper.md#3-pull-with-rebase-keep-a-straight-history) in the Git Helper
+* Read [Pull with rebase](../../Helpers/README.md#3-pull-with-rebase-keep-a-straight-history) in the Git Helper
 
 > **Terminal only:** the steps below use the VS Code terminal (**Terminal --> New Terminal**), because the Source Control buttons can't do a rebase. After a rebase, **don't click Sync Changes**. Use the commands in Step 7.
 
@@ -88,7 +88,7 @@ git push -u origin yourName-rebase
 
 ## Step 3. Your partner's work gets merged first
 
-1. **Partner only:** open a pull request for `partnerName-rebase` into `main` (see [Create a pull request](../../Helpers/gitHelper.md#6-create-a-pull-request)).
+1. **Partner only:** open a pull request for `partnerName-rebase` into `main` (see [Create a pull request](../../Helpers/README.md#6-create-a-pull-request)).
 1. A mentor or captain reviews it, merges it, and tells you.
 1. **You:** don't open your pull request yet, and don't merge anything yourself. `main` has now moved on without you.
 
@@ -192,7 +192,7 @@ Your two commits sit in a straight line on top of your partner's merge.
 
 ## Step 9. Open your pull request
 
-Open a pull request for `yourName-rebase` into `main`, like you did in [Clone and Branch, Step 6](cloneAndBranch.md#step-6-open-a-pull-request). On the pull request's **Commits** tab you should see only your **two** commits, and GitHub should say it can merge with no conflicts. A mentor or captain merges it and tells you.
+Open a pull request for `yourName-rebase` into `main`, like you did in [Clone and Branch, Step 6](README.md#step-6-open-a-pull-request). On the pull request's **Commits** tab you should see only your **two** commits, and GitHub should say it can merge with no conflicts. A mentor or captain merges it and tells you.
 
 Then clean up, like before:
 
@@ -208,7 +208,7 @@ git branch -d yourName-rebase
 
 You won't hit this in the steps above, because you and your partner changed different files. It happens when you both changed the same lines. Git stops in the middle of the rebase and lists the file.
 
-1. Open the file and fix it ([Fix a merge conflict](../../Helpers/gitHelper.md#extra-fix-a-merge-conflict)). Make sure no `<<<<<<<`, `=======` or `>>>>>>>` lines are left.
+1. Open the file and fix it ([Fix a merge conflict](../../Helpers/README.md#extra-fix-a-merge-conflict)). Make sure no `<<<<<<<`, `=======` or `>>>>>>>` lines are left.
 1. Stage it and continue:
 
    ```bash
@@ -231,7 +231,7 @@ You can play both people. Make two branches from the same `main`, `yourName-reba
 ## Make it a habit
 
 * Before you open a pull request, and any time you hear that `main` has changed, run `git fetch` and `git rebase origin/main`.
-* If you only want the newest commits of your own branch, `git pull --rebase` does a fetch and a rebase together. See the [Git Helper](../../Helpers/gitHelper.md#3-pull-with-rebase-keep-a-straight-history).
+* If you only want the newest commits of your own branch, `git pull --rebase` does a fetch and a rebase together. See the [Git Helper](../../Helpers/README.md#3-pull-with-rebase-keep-a-straight-history).
 
 ***
 
@@ -241,4 +241,4 @@ You can play both people. Make two branches from the same `main`, `yourName-reba
 1. Show a mentor or captain the output of `git log --oneline --graph` for your branch, with a straight line and no "Merge branch" commit.
 1. Swap roles: this time **you** get merged first, and your partner rebases.
 
-**Back to:** [Clone and Branch](cloneAndBranch.md)
+**Back to:** [Clone and Branch](README.md)

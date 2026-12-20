@@ -8,8 +8,8 @@ By the end you will be able to get other people's changes, keep your branch up t
 
 ## Prerequisites
 
-* Git and VS Code installed ([Laptop Setup](../01_LaptopSetup/laptopSetup.md))
-* A repo cloned on your laptop and your own branch published ([Clone the repository](../02_HowToBeginProgramming/00_CloneAndBranch/cloneAndBranch.md#step-1-clone-the-repository) and [Make your own branch](../02_HowToBeginProgramming/00_CloneAndBranch/cloneAndBranch.md#step-2-make-your-own-branch))
+* Git and VS Code installed ([Laptop Setup](../01_LaptopSetup/README.md))
+* A repo cloned on your laptop and your own branch published ([Clone the repository](../02_HowToBeginProgramming/00_CloneAndBranch/README.md#step-1-clone-the-repository) and [Make your own branch](../02_HowToBeginProgramming/00_CloneAndBranch/README.md#step-2-make-your-own-branch))
 * Read [using GitHub tutorial](../using%20GitHub%20tutorial.md) for what GitHub and repositories are
 
 > **Where to type the commands:** open the VS Code terminal with **Terminal --> New Terminal**. It opens inside your repo folder. Most of these also have a button in the **Source Control** sidebar, shown in each section.
@@ -144,7 +144,7 @@ Useful branch commands:
 | `git branch -d oldBranch` | Delete a branch on your laptop (only if it is already merged). |
 | `git push origin --delete oldBranch` | Delete a branch on GitHub. |
 
-**In VS Code:** Source Control, three dots, **Branch**, **Create Branch...** (with pictures in [Clone and Branch](../02_HowToBeginProgramming/00_CloneAndBranch/cloneAndBranch.md#step-2-make-your-own-branch)). The branch you are on is always shown at the bottom left.
+**In VS Code:** Source Control, three dots, **Branch**, **Create Branch...** (with pictures in [Clone and Branch](../02_HowToBeginProgramming/00_CloneAndBranch/README.md#step-2-make-your-own-branch)). The branch you are on is always shown at the bottom left.
 
 > Name branches so a teammate can tell what they are for, for example `yourName-add-intake-timer`.
 
@@ -214,7 +214,7 @@ git pull --rebase          # get anything new first
 git push
 ```
 
-**In VS Code:** type a message and click **Commit**, then **Sync Changes**. See [Clone a Robot Repository and Make a Branch](../02_HowToBeginProgramming/00_CloneAndBranch/cloneAndBranch.md).
+**In VS Code:** type a message and click **Commit**, then **Sync Changes**. See [Clone a Robot Repository and Make a Branch](../02_HowToBeginProgramming/00_CloneAndBranch/README.md).
 
 ### Extra: fix a merge conflict
 

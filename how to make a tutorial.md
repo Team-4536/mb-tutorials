@@ -20,6 +20,8 @@ _press 'code' and then 'new file'._
 
 ## 2. name it accordingly and add '.md' (should say `mb-tutorials/<name>.md in main`)
 
+Give each tutorial its own folder and name the file `README.md`, so it shows up when someone opens the folder. Type `<folder name>/README.md` as the file name.
+
 <img width="533.5" height="71" alt="Screenshot 2026-10-27 164951" src="https://github.com/user-attachments/assets/84bf0fae-825f-408f-8444-dfd23c36b2fa" />
 
 _name the file according to the tutorial you're creating._
@@ -30,11 +32,11 @@ _name the file according to the tutorial you're creating._
 _press the green commit button to the right and then press commit to main. this will save the file and allow you to exit without deleting it._
 ***
 
-## 4. copy the code in the 'readme.md' file in '00_blankTutrial' folder
+## 4. copy the code in the 'README.md' file in '00_blankTutrial' folder
 
 <img width="3782" height="1465" alt="Screenshot 2026-10-27 165238" src="https://github.com/user-attachments/assets/cff004ce-1af6-4ad6-b55f-950d234bb057" />
 
-_open the file 'readme.md' and then press 'code'. from here highlight all of the code and copy (ctrl+c)._
+_open the file 'README.md' and then press 'code'. from here highlight all of the code and copy (ctrl+c)._
 ***
 
 ## 5. paste the code

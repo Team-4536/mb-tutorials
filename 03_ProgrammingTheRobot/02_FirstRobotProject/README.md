@@ -11,10 +11,10 @@ for (plus `uv.lock` and `.python-version`).
 
 ## Prerequisites
 
-* [Clone and Branch](../../02_HowToBeginProgramming/00_CloneAndBranch/cloneAndBranch.md). You should
+* [Clone and Branch](../../02_HowToBeginProgramming/00_CloneAndBranch/README.md). You should
   have **mb-tutorials** cloned and know how to commit, push and open a pull request.
 * Your laptop set up as described in
-  [Tutorial 1](../01_RobotLaptopSetup/robotLaptopSetup.md), with uv. Ask a mentor for the team's exact RobotPy
+  [Tutorial 1](../01_RobotLaptopSetup/README.md), with uv. Ask a mentor for the team's exact RobotPy
   version (these tutorials use `2027.0.0a8`).
 * Know what a **class** is. If you don't, that's OK. Read the
   "What is a class?" box below.
@@ -25,12 +25,12 @@ for (plus `uv.lock` and `.python-version`).
 
 Tutorials 2 to 6 all build on the same robot project, so they share **one** branch. You make it now, and you open the pull request at the end of Tutorial 6.
 
-1. Switch to `main` and pull, so you have the newest code. If your last pull request has been merged, also delete that old branch, as in [Clone and Branch](../../02_HowToBeginProgramming/00_CloneAndBranch/cloneAndBranch.md#step-6-open-a-pull-request). If it hasn't been merged yet, leave the old branch alone.
+1. Switch to `main` and pull, so you have the newest code. If your last pull request has been merged, also delete that old branch, as in [Clone and Branch](../../02_HowToBeginProgramming/00_CloneAndBranch/README.md#step-6-open-a-pull-request). If it hasn't been merged yet, leave the old branch alone.
 1. Look at the bottom left of VS Code. It should say `main`. If it doesn't, click it and choose `main`, then click **Sync Changes**.
-1. Make a new branch named `yourName-robot` and publish it. Use the same steps as before: [Make your own branch](../../02_HowToBeginProgramming/00_CloneAndBranch/cloneAndBranch.md#step-2-make-your-own-branch).
+1. Make a new branch named `yourName-robot` and publish it. Use the same steps as before: [Make your own branch](../../02_HowToBeginProgramming/00_CloneAndBranch/README.md#step-2-make-your-own-branch).
 1. Check that the bottom left now says `yourName-robot`.
 
-> Need the commands? See [Create a branch](../../Helpers/gitHelper.md#4-create-a-branch) in the Git Helper.
+> Need the commands? See [Create a branch](../../Helpers/README.md#4-create-a-branch) in the Git Helper.
 
 ***
 
@@ -39,7 +39,7 @@ Tutorials 2 to 6 all build on the same robot project, so they share **one** bran
 1. In VS Code, in the **Explorer** (top icon on the left), open the
    `UserCode` folder at the top of the repo.
 2. Find the folder named after yourself (for example, `donn`). You made it in
-   [Clone and Branch](../../02_HowToBeginProgramming/00_CloneAndBranch/cloneAndBranch.md). If it isn't
+   [Clone and Branch](../../02_HowToBeginProgramming/00_CloneAndBranch/README.md). If it isn't
    there, create it now. Inside it, create a new folder named `robot`. Your
    Python practice files are in `pythonBasics`, next to it.
 3. Open a terminal (**Terminal --> New Terminal**) and move into that
@@ -194,7 +194,7 @@ those.
 ### Point VS Code at the project's `.venv`
 
 So that VS Code understands `import wpilib` (and the debugger in
-[Tutorial 6](../06_DebuggingRobotCode/debuggingRobotCode.md) works):
+[Tutorial 6](../06_DebuggingRobotCode/README.md) works):
 
 1. Open `robot.py`.
 1. Press **CTRL-SHIFT-P** (**CMD-SHIFT-P** on macOS) and run
@@ -260,7 +260,7 @@ uv run robotpy sim
 ```
 
 A simulator window opens. You will learn to use it in
-[Tutorial 4](../04_Simulator/simulator.md). For now, close the window (or
+[Tutorial 4](../04_Simulator/README.md). For now, close the window (or
 click in the terminal and press **CTRL-C**) to stop the robot.
 
 ***
@@ -282,4 +282,4 @@ click in the terminal and press **CTRL-C**) to stop the robot.
 > uv reads `pyproject.toml`, `uv.lock` and
 > `.python-version` and builds a `.venv` that matches everyone else's.
 
-**Next:** [3. The Robot Lifecycle](../03_RobotLifecycle/robotLifecycle.md)
+**Next:** [3. The Robot Lifecycle](../03_RobotLifecycle/README.md)

@@ -59,4 +59,4 @@ Define a function that takes in a string and returns true if one of the followin
 
 ## Save your work
 
-Copy [5practice.py](5practice.py) into your `UserCode/yourName/pythonBasics` folder, and do the practice in your copy, not in this folder. When you finish, commit and sync ([Clone and Branch, Step 4](../00_CloneAndBranch/cloneAndBranch.md#step-4-save-your-work-commit-and-push)).
+Copy [5practice.py](5practice.py) into your `UserCode/yourName/pythonBasics` folder, and do the practice in your copy, not in this folder. When you finish, commit and sync ([Clone and Branch, Step 4](../00_CloneAndBranch/README.md#step-4-save-your-work-commit-and-push)).

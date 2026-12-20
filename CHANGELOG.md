@@ -16,6 +16,8 @@ All notable changes to the MinuteBots tutorials are recorded here.
 - The keyboard controller page uses the 2027 axis and button numbers.
 - The sample project in `UserCode/donn/robot` is on RobotPy 2027.
 - Fixed a broken link from The Robot Lifecycle to the `RobotCode` example.
+- Every folder now opens on a `README.md`. Each folder's main page was renamed to `README.md` (for example `laptopSetup.md` is now `01_LaptopSetup/README.md`), and links were updated.
+- Added `README.md` pages for `RobotCode`, `UserCode`, `images` and the code folders inside them.
 
 ### Still to check
 

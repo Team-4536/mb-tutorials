@@ -8,7 +8,7 @@ By the end you will be able to run the built-in robot tests, read the results, a
 
 ## Prerequisites
 
-* [4. Running the Simulator](../04_Simulator/simulator.md)
+* [4. Running the Simulator](../04_Simulator/README.md)
 * You are still on your `yourName-robot` branch (check the bottom left of VS Code) and in your `UserCode/yourName/robot/` folder. You keep this one branch from Tutorial 2 through Tutorial 6.
 
 ***
@@ -61,7 +61,7 @@ Built-in tests only check that the robot doesn't **crash**. Your own tests can c
 
 Create a new file: `tests/teleop_test.py`. (Test files must end in `_test.py` or start with `test_`, and test functions must start with `test_`.)
 
-This test goes with the controller robot from [Tutorial 4](../04_Simulator/simulator.md) (the `robot.py` you have now). It pushes a pretend stick all the way up and checks that the motor follows:
+This test goes with the controller robot from [Tutorial 4](../04_Simulator/README.md) (the `robot.py` you have now). It pushes a pretend stick all the way up and checks that the motor follows:
 
 ```python
 from wpilib.simulation import XboxControllerSim
@@ -106,6 +106,6 @@ Do this in the same `tests/teleop_test.py` file, with the same controller robot.
 
    This passes because the Tutorial 4 robot calls `stop_motor()` in `disabled_init`. WPILib blocks hardware output while disabled, but a motor controller's getter can still report its last commanded setpoint unless your code clears it.
 
-1. Commit and sync your work ([Clone and Branch, Step 4](../../02_HowToBeginProgramming/00_CloneAndBranch/cloneAndBranch.md#step-4-save-your-work-commit-and-push)).
+1. Commit and sync your work ([Clone and Branch, Step 4](../../02_HowToBeginProgramming/00_CloneAndBranch/README.md#step-4-save-your-work-commit-and-push)).
 
-**Next:** [6. Debugging Robot Code](../06_DebuggingRobotCode/debuggingRobotCode.md)
+**Next:** [6. Debugging Robot Code](../06_DebuggingRobotCode/README.md)

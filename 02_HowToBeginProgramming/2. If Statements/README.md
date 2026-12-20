@@ -213,4 +213,4 @@ Use the random module to create a different number to guess each time.
 
 ## Save your work
 
-Copy [2practice.py](2practice.py) (and the `2warmup.py` template) into your `UserCode/yourName/pythonBasics` folder, and do the practice in your copy, not in this folder. When you finish, commit and sync ([Clone and Branch, Step 4](../00_CloneAndBranch/cloneAndBranch.md#step-4-save-your-work-commit-and-push)).
+Copy [2practice.py](2practice.py) (and the `2warmup.py` template) into your `UserCode/yourName/pythonBasics` folder, and do the practice in your copy, not in this folder. When you finish, commit and sync ([Clone and Branch, Step 4](../00_CloneAndBranch/README.md#step-4-save-your-work-commit-and-push)).

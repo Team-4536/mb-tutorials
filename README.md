@@ -23,17 +23,17 @@ Follow these in order. Each tutorial has something to read, then a challenge or 
 
 | Step | Where | What you will do |
 | ------ | ------- | ------------------ |
-| 1 | [Laptop Setup](01_LaptopSetup/laptopSetup.md) | Install Git, VS Code and Python with uv. [Updating Laptops](01_LaptopSetup/UpdatingLaptops/updatingLaptops.md) covers keeping them current |
-| 2 | [How to Begin Programming](02_HowToBeginProgramming/README.md) | Start with [Clone and Branch](02_HowToBeginProgramming/00_CloneAndBranch/cloneAndBranch.md): get your own copy of this repository, make your own branch and folder, save your work, and open a pull request. Then learn the Python basics. There is also an advanced, optional [rebase tutorial](02_HowToBeginProgramming/00_CloneAndBranch/rebaseYourBranch.md) for updating your branch after a teammate's work is merged |
+| 1 | [Laptop Setup](01_LaptopSetup/README.md) | Install Git, VS Code and Python with uv. [Updating Laptops](01_LaptopSetup/UpdatingLaptops/README.md) covers keeping them current |
+| 2 | [How to Begin Programming](02_HowToBeginProgramming/README.md) | Start with [Clone and Branch](02_HowToBeginProgramming/00_CloneAndBranch/README.md): get your own copy of this repository, make your own branch and folder, save your work, and open a pull request. Then learn the Python basics. There is also an advanced, optional [rebase tutorial](02_HowToBeginProgramming/00_CloneAndBranch/rebaseYourBranch.md) for updating your branch after a teammate's work is merged |
 | 3 | [Programming the Robot](03_ProgrammingTheRobot/README.md) | Add RobotPy to your laptop, then write, simulate, test, debug and deploy robot code |
 
 ### Everything else
 
 * [UserCode](UserCode): **your** folder. Make a folder here named after yourself, with `pythonBasics` inside it for the Python tutorials and `robot` for the robot project. It is the only part of the repository you change.
 * [Using GitHub](using%20GitHub%20tutorial.md): what GitHub is, and how the team uses issues
-* [Git Helper](Helpers/gitHelper.md): fetch, pull, rebase, branch, merge and pull requests, as a quick reference
+* [Git Helper](Helpers/README.md): fetch, pull, rebase, branch, merge and pull requests, as a quick reference
 * [RobotCode](RobotCode): an example robot project that the tutorials read
-* [How to make a tutorial](how%20to%20make%20a%20tutorial.md): add your own tutorial, starting from the [blank tutorial](00_blankTutorial/readme.md)
+* [How to make a tutorial](how%20to%20make%20a%20tutorial.md): add your own tutorial, starting from the [blank tutorial](00_blankTutorial/README.md)
 * [Project Issues to Resolve](Project%20Issues%20to%20Resolve.md): known problems and planned tutorials
 * [Changelog](CHANGELOG.md): what has changed in these tutorials
 
@@ -44,8 +44,8 @@ Follow these in order. Each tutorial has something to read, then a challenge or 
 1. When you finish a tutorial, you open a **pull request**. A mentor or captain reviews it, merges it into `main`, and tells you.
 1. For the next tutorial you start again with a fresh branch from the updated `main`.
 
-[Clone and Branch](02_HowToBeginProgramming/00_CloneAndBranch/cloneAndBranch.md) teaches every one of these steps, with pictures.
+[Clone and Branch](02_HowToBeginProgramming/00_CloneAndBranch/README.md) teaches every one of these steps, with pictures.
 
 ## Ready to start?
 
-Verify your laptops configuration with [Laptop Setup](01_LaptopSetup/laptopSetup.md) First. Follow the instructions through learning python basics through program our FRC Robot.
+Verify your laptops configuration with [Laptop Setup](01_LaptopSetup/README.md) First. Follow the instructions through learning python basics through program our FRC Robot.
