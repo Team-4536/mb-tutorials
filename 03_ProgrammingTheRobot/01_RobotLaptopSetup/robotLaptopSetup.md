@@ -1,6 +1,6 @@
-# 1. Robot Laptop Setup (2026)
+# 1. Robot Laptop Setup (2027)
 
-In this tutorial you will add the robot tools to a laptop that already runs Python, so that you can write, test and simulate MinuteBots robot code with RobotPy 2026.
+In this tutorial you will add the robot tools to a laptop that already runs Python, so that you can write, test and simulate MinuteBots robot code with RobotPy 2027.
 
 ## Goal
 
@@ -8,7 +8,7 @@ By the end you will have RobotPy working on your laptop, using **uv**, which you
 
 ## Prerequisites
 
-* [Laptop Setup](../../01_LaptopSetup/laptopSetup.md): Git, VS Code with the Python extension, and Python 3.14 (with uv). The same internet and administrator password notes apply here.
+* [Laptop Setup](../../01_LaptopSetup/laptopSetup.md): Git, VS Code with the Python extension, and Python 3.15 (with uv). The same internet and administrator password notes apply here.
 
 > **Team laptops:** many of these steps may already be done. Do the **"Check it"** step first where there is one. If it works, skip to the next section.
 
@@ -45,12 +45,12 @@ Every robot command starts with `uv run`, for example `uv run robotpy sim`. `uv 
 
 ### Check that RobotPy runs
 
-With uv, you don't install RobotPy on the laptop in general. Each robot project installs its own copy, at the exact version written in its `pyproject.toml` (the team uses `2026.2.2`; ask a mentor if that has changed).
+With uv, you don't install RobotPy on the laptop in general. Each robot project installs its own copy, at the exact version written in its `pyproject.toml` (the team uses `2027.0.0a8`; ask a mentor if that has changed).
 
 To prove RobotPy works on this laptop, have uv run it once in a temporary environment:
 
 ```bash
-uvx --python 3.14 --from "robotpy==2026.2.2" robotpy --help
+uvx --python 3.15 --from "robotpy==2027.0.0a8" robotpy --help
 ```
 
 The first time, this downloads a lot of packages, so it can take a few minutes. You should see a list of commands that includes `init`, `sim`, `sync`, `test` and `deploy`. You may also see a `warning:` that the `robotpy` command comes from the `robotpy-cli` package. That's normal, so ignore it.
@@ -63,7 +63,7 @@ Later, when a robot project has a `.venv` folder, you will point VS Code at it (
 
 You do not need a Driver Station to run the simulator.
 
-To drive the real robot in [Tutorial 7](../07_DeployToRobot/deployToRobot.md), you need the NI **FRC Driver Station**, which comes with the **2026 FRC Game Tools**. It runs only on Windows: you can write, test and simulate on macOS or Linux, but you need a Windows laptop to drive the real robot. Ask a mentor before installing it; team laptops usually already have it.
+To drive the real robot in [Tutorial 7](../07_DeployToRobot/deployToRobot.md), you need the **FIRST Driver Station**. It is new for 2027 and replaces the NI FRC Driver Station, which does not work with SystemCore. Download it from the [FIRST Driver Station releases](https://github.com/wpilibsuite/FirstDriverStation-Public/releases/latest) and follow its [setup notes](https://github.com/wpilibsuite/FirstDriverStation-Public#readme). It runs on Windows, macOS and Linux, but only Windows will work with the field system at competitions. Ask a mentor before installing it, and ask which version matches the robot.
 
 ***
 
@@ -71,9 +71,10 @@ To drive the real robot in [Tutorial 7](../07_DeployToRobot/deployToRobot.md), y
 
 | What you see | What to try |
 | -------------- | ------------- |
-| `uv` not found, or Python isn't 3.14 | Go back to [Laptop Setup](../../01_LaptopSetup/laptopSetup.md#common-problems). |
+| `uv` not found, or Python isn't 3.15 | Go back to [Laptop Setup](../../01_LaptopSetup/laptopSetup.md#common-problems). |
 | `DLL load failed` on Windows | Install the Visual C++ Redistributable (Step 1). |
-| uv picked a different Python version | Run `uv python install 3.14`. In a robot project, check that `.python-version` says `3.14`. |
+| uv picked a different Python version | Run `uv python install 3.15`. In a robot project, check that `.python-version` says `3.15`. |
+| No matching version of `robotpy` on macOS or Linux | RobotPy 2027 needs macOS 13 or newer, or a Linux as new as Ubuntu 24.04. |
 | You used `pip install robotpy` in the past and now use uv | That's OK. uv projects ignore it. Use `uv run robotpy ...` from now on. |
 
 ***
@@ -83,7 +84,7 @@ To drive the real robot in [Tutorial 7](../07_DeployToRobot/deployToRobot.md), y
 Show a mentor or captain a terminal that has the output of this command:
 
 ```bash
-uvx --python 3.14 --from "robotpy==2026.2.2" robotpy --help
+uvx --python 3.15 --from "robotpy==2027.0.0a8" robotpy --help
 ```
 
 **Next:** [2. Your First Robot Project](../02_FirstRobotProject/firstRobotProject.md)

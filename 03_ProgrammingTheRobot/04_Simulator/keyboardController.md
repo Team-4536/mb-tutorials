@@ -2,6 +2,8 @@
 
 No Xbox controller? You can set up the simulator so your keyboard has **every** stick, trigger, button and D-pad direction. Then you can finish the rest of the tutorials in the simulator without a controller.
 
+> ⚠️ **2027 pre-release:** 2027 changed the order of the axes and the numbers of the buttons. The numbers below come from the RobotPy `2027.0.0a8` library, but these clicks have **not** been checked in the 2027 simulator window yet. If a menu or box looks different, tell a mentor.
+
 Do this after [Step 2 of Running the Simulator](simulator.md#step-2-start-the-simulator), with the simulator open.
 
 > The keyboard only works in the **simulator**. To drive the real robot you still need a real controller.
@@ -24,73 +26,59 @@ A key can only do one job. If you give a key a new job, the simulator removes it
 
 ## Step 2. Set up the 6 axes
 
-An **axis** is a number that moves smoothly: a stick direction or a trigger. An Xbox controller has 6, and Keyboard 0 starts with only 3.
+An **axis** is a number that moves smoothly: a stick direction or a trigger. An Xbox controller has 6.
 
-In the **Axes** section, change **Count** to **6**. Then set each axis. Go in order, from Axis 0 to Axis 5.
+In the **Axes** section, change **Count** to **6**. Then set each axis.
 
 | Axis | Xbox control | Increase | Decrease | Code |
 | ------ | -------------- | ---------- | ---------- | ------ |
-| Axis 0 | Left stick, left/right | **D** | **A** | `getLeftX()` |
-| Axis 1 | Left stick, up/down | **S** | **W** | `getLeftY()` |
-| Axis 2 | Left trigger | **E** | (None) | `getLeftTriggerAxis()` |
-| Axis 3 | Right trigger | **R** | (None) | `getRightTriggerAxis()` |
-| Axis 4 | Right stick, left/right | **L** | **J** | `getRightX()` |
-| Axis 5 | Right stick, up/down | **K** | **I** | `getRightY()` |
-
-Axis 0 and Axis 1 are already correct.
+| Axis 0 | Left stick, left/right | **D** | **A** | `get_left_x()` |
+| Axis 1 | Left stick, up/down | **S** | **W** | `get_left_y()` |
+| Axis 2 | Right stick, left/right | **L** | **J** | `get_right_x()` |
+| Axis 3 | Right stick, up/down | **K** | **I** | `get_right_y()` |
+| Axis 4 | Left trigger | **E** | (None) | `get_left_trigger()` |
+| Axis 5 | Right trigger | **R** | (None) | `get_right_trigger()` |
 
 For **all 6** axes, check that **Key Rate** is **0.05**, **Decay Rate** is **0.05** and **Max Absolute Value** is **1**.
 
-* **Axis 2 needs this change.** It starts with a Key Rate of 0.01 and a Decay Rate of 0, so it stays where you leave it instead of springing back.
-* **Key Rate** is how fast the value moves while you hold the key. **Decay Rate** is how fast it returns to 0 when you let go.
-* **W is up, but it makes a negative number.** A real controller does the same, which is why the code says `-self.controller.getLeftY()`.
+* **Key Rate** is how fast the value moves while you hold the key. **Decay Rate** is how fast it returns to 0 when you let go. With a Decay Rate of 0 it stays where you leave it.
+* **W is up, but it makes a negative number.** A real controller does the same, which is why the code says `-self.controller.get_left_y()`.
 * **Triggers have no Decrease key** because a real trigger only goes from 0 to 1.
 
-## Step 3. Set up the 10 buttons
+## Step 3. Set up the buttons
 
-In the **Buttons** section, change **Count** to **10**.
+In the **Buttons** section, change **Count** to **15**. The library counts buttons from **0**. If the simulator's list starts at 1, the A button is the first one in the list.
 
 | Button | Xbox control | Key | Code |
 | -------- | -------------- | ----- | ------ |
-| Button 1 | A | **Z** | `getAButton()` |
-| Button 2 | B | **X** | `getBButton()` |
-| Button 3 | X | **C** | `getXButton()` |
-| Button 4 | Y | **V** | `getYButton()` |
-| Button 5 | Left bumper | **Q** | `getLeftBumperButton()` |
-| Button 6 | Right bumper | **O** | `getRightBumperButton()` |
-| Button 7 | Back | **B** | `getBackButton()` |
-| Button 8 | Start | **N** | `getStartButton()` |
-| Button 9 | Press the left stick | **F** | `getLeftStickButton()` |
-| Button 10 | Press the right stick | **H** | `getRightStickButton()` |
+| 0 | A | **Z** | `get_a_button()` |
+| 1 | B | **X** | `get_b_button()` |
+| 2 | X | **C** | `get_x_button()` |
+| 3 | Y | **V** | `get_y_button()` |
+| 4 | View (was Back) | **B** | `get_view_button()` |
+| 5 | Xbox (guide) | (None) | `get_xbox_button()` |
+| 6 | Menu (was Start) | **N** | `get_menu_button()` |
+| 7 | Press the left stick | **F** | `get_left_stick_button()` |
+| 8 | Press the right stick | **H** | `get_right_stick_button()` |
+| 9 | Left bumper | **Q** | `get_left_bumper_button()` |
+| 10 | Right bumper | **O** | `get_right_bumper_button()` |
+| 11 | D-pad up | **Up arrow** | `get_dpad_up_button()` |
+| 12 | D-pad down | **Down arrow** | `get_dpad_down_button()` |
+| 13 | D-pad left | **Left arrow** | `get_dpad_left_button()` |
+| 14 | D-pad right | **Right arrow** | `get_dpad_right_button()` |
 
-Buttons 1 to 4 are already correct. Notice that the **X** button is the **C** key, and the **X** key is the **B** button.
+In 2027 `XboxController` reads the D-pad as four buttons, not as a POV angle.
 
-## Step 4. Set up the D-pad
+## Step 4. Check your work
 
-The D-pad is called the **POV** in code. `getPOV()` returns an angle, or **-1** when nothing is pressed.
-
-Keyboard 0 starts with the D-pad on the number pad. Many laptops don't have one, so use the arrow keys. In the **POVs** section, open **POV 0** and set:
-
-| Setting | D-pad direction | Key | `getPOV()` |
-| --------- | ----------------- | ----- | ------------ |
-| 0 deg | Up | **Up arrow** | `0` |
-| 90 deg | Right | **Right arrow** | `90` |
-| 180 deg | Down | **Down arrow** | `180` |
-| 270 deg | Left | **Left arrow** | `270` |
-
-Leave the diagonal settings (45, 135, 225 and 315) alone.
-
-## Step 5. Check your work
-
-You don't need any code for this. Look at **Joystick[0]** in the **Joysticks** window, then press each key and check that the matching axis, button or POV changes.
+You don't need any code for this. Look at **Joystick[0]** in the **Joysticks** window, then press each key and check that the matching axis or button changes.
 
 | Hold this | You should see |
 | ----------- | ---------------- |
 | **W**, then **S** | Axis 1 goes toward -1, then toward 1 |
-| **E**, then **R** | Axis 2, then Axis 3, goes to 1 and returns to 0 when you let go |
-| **I**, then **K** | Axis 5 goes toward -1, then toward 1 |
-| **Z** | Button 1 lights up |
-| **Up arrow** | The POV shows up (0 degrees) |
+| **E**, then **R** | Axis 4, then Axis 5, goes to 1 and returns to 0 when you let go |
+| **I**, then **K** | Axis 3 goes toward -1, then toward 1 |
+| **Z** | The first button lights up |
 
 ***
 

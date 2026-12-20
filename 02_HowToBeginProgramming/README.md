@@ -14,7 +14,7 @@ To run a file in your folder, open a terminal (**Terminal --> New Terminal**) an
 
 ```bash
 cd UserCode/yourName/pythonBasics
-uv run --python 3.14 1practice.py
+uv run --python 3.15 1practice.py
 ```
 
 You don't need RobotPy for any of these. To run a file, use the uv command from [Hello World](00_HelloWorld/HelloWorld.md#which-command-runs-python-on-your-laptop).

@@ -5,19 +5,19 @@
 # import ntcore
 # import wpilib
 
-# class MyRobot(wpilib .TimedRobot):
+# class MyRobot(wpilib.TimedRobot):
 #   def __init__(self) -> None:
 #     super().__init__()
 #     self.timer = wpilib.Timer()
-#     table = ntcore.NetworkTableInstance.getDefault().getTable("Tutorials")
-#     self.teleop_seconds = table.getDoubleTopic("Teleop Seconds").publish()
+#     table = ntcore.NetworkTableInstance.get_default().get_table("Tutorials")
+#     self.teleop_seconds = table.get_double_topic("Teleop Seconds").publish()
 #     self.count = 0
 
-#   def teleopInit(self) -> None:
+#   def teleop_init(self) -> None:
 #     print("Teleop Started")
 #     self.timer.restart()
 
-#   def teleopPeriodic(self) -> None:
+#   def teleop_periodic(self) -> None:
 #     self.teleop_seconds.set(self.timer.get())
 
 
@@ -31,27 +31,27 @@
 # class MyRobot(wpilib.TimedRobot):
 #     def __init__(self) -> None:
 #         super().__init__()
-#         table = ntcore.NetworkTableInstance.getDefault().getTable("Tutorials")
-#         self.counter_topic = table.getDoubleTopic("Counter").publish()
-#         self.rawCounter_topic = table.getDoubleTopic("Raw Counter").publish()
+#         table = ntcore.NetworkTableInstance.get_default().get_table("Tutorials")
+#         self.counter_topic = table.get_double_topic("Counter").publish()
+#         self.rawCounter_topic = table.get_double_topic("Raw Counter").publish()
 #         self.counter = 0
 #         self.rawCounter = 0
 
-#     def disabledInit(self) -> None:
-#         print("disabledInit")
+#     def disabled_init(self) -> None:
+#         print("disabled_init")
 
-#     def autonomousInit(self) -> None:
-#         print("autonomousInit")
+#     def autonomous_init(self) -> None:
+#         print("autonomous_init")
 
-#     def autonomousExit(self) -> None:
-#         print("autonomousExit")
+#     def autonomous_exit(self) -> None:
+#         print("autonomous_exit")
 
-#     def teleopInit(self) -> None:
+#     def teleop_init(self) -> None:
 #         self.counter = 0
 #         self.rawCounter = 0
-#         print("teleopInit")
+#         print("teleop_init")
 
-#     def teleopPeriodic(self) -> None:
+#     def teleop_periodic(self) -> None:
 #         self.rawCounter += 1
 #         if(self.rawCounter % 50 == 0):
 #           self.counter += 1
@@ -59,12 +59,12 @@
 
 #         self.rawCounter_topic.set(self.rawCounter)
 #         self.counter_topic.set(self.counter)
-#         #print("teleopPeriodic")
+#         #print("teleop_periodic")
 
-#     def teleopExit(self) -> None:
+#     def teleop_exit(self) -> None:
 #         print("final raw count:", self.rawCounter)
 #         print("final counter:", self.counter)
-#         print("teleopExit")
+#         print("teleop_exit")
 
 
 ####################################################
@@ -72,6 +72,7 @@
 # # Tutorial 5 - Simulator
 # import ntcore
 # import wpilib
+# import wpilib_drivers
 # import wpimath
 
 # class MyRobot(wpilib.TimedRobot):
@@ -79,24 +80,24 @@
 #         super().__init__()
 #         self.timer = wpilib.Timer()
 #         self.controller = wpilib.XboxController(0)
-#         self.motor = wpilib.PWMSparkMax(0)
-#         table = ntcore.NetworkTableInstance.getDefault().getTable("Tutorial")
-#         self.speed_publisher = table.getDoubleTopic("Motor Speed").publish()        
-#         self.teleop_seconds = table.getDoubleTopic("Teleop Seconds").publish()
+#         self.motor = wpilib_drivers.PWMSparkMax(0)
+#         table = ntcore.NetworkTableInstance.get_default().get_table("Tutorial")
+#         self.speed_publisher = table.get_double_topic("Motor Speed").publish()        
+#         self.teleop_seconds = table.get_double_topic("Teleop Seconds").publish()
 
-#     def teleopInit(self) -> None:
+#     def teleop_init(self) -> None:
 #         print("Teleop Started")
 #         self.timer.restart()
 
-#     def robotPeriodic(self) -> None:
-#         speed = self.motor.get()
+#     def robot_periodic(self) -> None:
+#         speed = self.motor.get_throttle()
 #         self.speed_publisher.set(speed)
 
-#     def teleopPeriodic(self) -> None:
+#     def teleop_periodic(self) -> None:
 #         self.teleop_seconds.set(self.timer.get())
-#         speed = -self.controller.getLeftY()
-#         speed = wpimath.applyDeadband(speed, 0.05)
-#         self.motor.set(speed)
+#         speed = -self.controller.get_left_y()
+#         speed = wpimath.apply_deadband(speed, 0.05)
+#         self.motor.set_throttle(speed)
 
-#     def disabledInit(self) -> None:
-#         self.motor.stopMotor()
+#     def disabled_init(self) -> None:
+#         self.motor.stop_motor()

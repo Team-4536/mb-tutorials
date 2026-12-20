@@ -1,6 +1,6 @@
-# 2. Your First 2026 Robot Project
+# 2. Your First 2027 Robot Project
 
-In this tutorial you will create a RobotPy 2026 project from nothing and
+In this tutorial you will create a RobotPy 2027 project from nothing and
 learn what each file in it does.
 
 ## Goal
@@ -15,7 +15,7 @@ for (plus `uv.lock` and `.python-version`).
   have **mb-tutorials** cloned and know how to commit, push and open a pull request.
 * Your laptop set up as described in
   [Tutorial 1](../01_RobotLaptopSetup/robotLaptopSetup.md), with uv. Ask a mentor for the team's exact RobotPy
-  version (these tutorials use `2026.2.2`).
+  version (these tutorials use `2027.0.0a8`).
 * Know what a **class** is. If you don't, that's OK. Read the
   "What is a class?" box below.
 
@@ -62,18 +62,18 @@ Tutorials 2 to 6 all build on the same robot project, so they share **one** bran
 
 Run these three commands, one at a time, in your folder. Replace
 `donn-robot` with your own name (use only lowercase letters, numbers and
-`-`), and `2026.2.2` with the team's exact RobotPy version if a mentor
+`-`), and `2027.0.0a8` with the team's exact RobotPy version if a mentor
 gave you a different one:
 
 ```powershell
-uv init --bare --name donn-robot --python 3.14
-uv python pin 3.14
-uv add "robotpy==2026.2.2"
+uv init --bare --name donn-robot --python 3.15
+uv python pin 3.15
+uv add "robotpy==2027.0.0a8"
 ```
 
 * `uv init --bare` creates `pyproject.toml`.
-* `uv python pin 3.14` creates `.python-version`, so this project always
-  uses Python 3.14.
+* `uv python pin 3.15` creates `.python-version`, so this project always
+  uses Python 3.15.
 * `uv add` adds RobotPy to `pyproject.toml`, creates the `.venv` folder,
   installs RobotPy into it and writes `uv.lock`. The first time takes a
   few minutes.
@@ -96,13 +96,13 @@ INFO : init : Created ...\.gitignore
 ## Step 5. Tell RobotPy what the robot needs
 
 RobotPy reads its own `[tool.robotpy]` section of `pyproject.toml` to
-decide what to install **on the roboRIO**. uv doesn't make this section,
+decide what to install **on the SystemCore**. uv doesn't make this section,
 so you add it. Open `pyproject.toml` and paste this at the bottom:
 
 ```toml
 [tool.robotpy]
 # Must match the robotpy version in [project] dependencies above
-robotpy_version = "2026.2.2"
+robotpy_version = "2027.0.0a8"
 components = []
 requires = []
 ```
@@ -113,7 +113,9 @@ Then, while you are on the internet, run:
 uv run robotpy sync --no-install
 ```
 
-This downloads the files the **roboRIO** will need, so you can deploy
+If it asks to update `robotpy_version` to a newer version, answer **n** (the team changes versions together).
+
+This downloads the files the **SystemCore** will need, so you can deploy
 later without internet. `--no-install` tells RobotPy not to install
 anything on your laptop, because uv already did that.
 
@@ -130,14 +132,14 @@ Your file has two sections. It should look like this:
 [project]
 name = "donn-robot"
 version = "0.1.0"
-requires-python = ">=3.14"
+requires-python = ">=3.15"
 dependencies = [
-    "robotpy==2026.2.2",
+    "robotpy==2027.0.0a8",
 ]
 
 [tool.robotpy]
 # Must match the robotpy version in [project] dependencies above
-robotpy_version = "2026.2.2"
+robotpy_version = "2027.0.0a8"
 components = []
 requires = []
 ```
@@ -147,7 +149,7 @@ It has two parts, for two different computers:
 | Section | Used by | For which computer |
 | --------- | --------- | -------------------- |
 | `[project]` | **uv** | Your **laptop** (`uv run`, the simulator and tests) |
-| `[tool.robotpy]` | **RobotPy** (`sync`, `deploy`) | The **roboRIO** |
+| `[tool.robotpy]` | **RobotPy** (`sync`, `deploy`) | The **SystemCore** |
 
 * `robotpy_version` is the version of RobotPy the robot runs. **Everyone
   on the team should use the same one.**
@@ -160,10 +162,10 @@ that passes tests on your laptop might crash on the robot. To add a
 package, change **both** sections. For example, to add the commands2
 component:
 
-1. `uv add "robotpy[commands2]==2026.2.2"` (updates `[project]` and
+1. `uv add "robotpy[commands2]==2027.0.0a8"` (updates `[project]` and
    `uv.lock`)
 1. Add `"commands2"` to `components` in `[tool.robotpy]`
-1. `uv run robotpy sync --no-install` (downloads it for the roboRIO)
+1. `uv run robotpy sync --no-install` (downloads it for the SystemCore)
 
 For a vendor library, use `uv add "<package>==<version>"` and add the
 same `"<package>==<version>"` to `requires`.
@@ -182,7 +184,7 @@ those.
 * **`uv.lock`** lists the exact version of every package in `.venv`, so
   every laptop gets the same versions. uv writes it; never edit it by
   hand. **Commit it** whenever it changes.
-* **`.python-version`** contains `3.14`. uv reads it to choose Python.
+* **`.python-version`** contains `3.15`. uv reads it to choose Python.
   Commit it.
 * **`.venv`** holds the packages uv installed for this project. It is big
   and different on each laptop, so it is **never** committed (the
@@ -227,14 +229,14 @@ class MyRobot(wpilib.TimedRobot):
     def __init__(self) -> None:
         super().__init__()
         self.timer = wpilib.Timer()
-        table = ntcore.NetworkTableInstance.getDefault().getTable("Tutorial")
-        self.teleop_seconds = table.getDoubleTopic("Teleop Seconds").publish()
+        table = ntcore.NetworkTableInstance.get_default().get_table("Tutorial")
+        self.teleop_seconds = table.get_double_topic("Teleop Seconds").publish()
 
-    def teleopInit(self) -> None:
+    def teleop_init(self) -> None:
         print("Teleop started")
         self.timer.restart()
 
-    def teleopPeriodic(self) -> None:
+    def teleop_periodic(self) -> None:
         self.teleop_seconds.set(self.timer.get())
 ```
 
@@ -243,11 +245,11 @@ What it does:
 * `import wpilib` loads the FRC library.
 * `__init__` runs when WPILib creates the robot object.
   `super().__init__()` must be first.
-* `teleopInit` runs once each time teleop starts. It restarts the timer at
+* `teleop_init` runs once each time teleop starts. It restarts the timer at
   0.
-* `teleopPeriodic` runs about 50 times a second while teleop is enabled.
+* `teleop_periodic` runs about 50 times a second while teleop is enabled.
   It publishes the timer value under the `Tutorial` NetworkTables table.
-* RobotPy 2026.2.2 uses camelCase names for these `TimedRobot` lifecycle methods.
+* RobotPy 2027 uses `snake_case` names for these `TimedRobot` lifecycle methods (2026 used `camelCase`).
 
 (You'll learn exactly when every method runs in the next tutorial.)
 
@@ -265,9 +267,9 @@ click in the terminal and press **CTRL-C**) to stop the robot.
 
 ## Challenge
 
-1. Change the message in `teleopInit` to include your name.
-1. Add a `teleopExit` method that prints `Teleop is over!`:
-   `def teleopExit(self) -> None:`.
+1. Change the message in `teleop_init` to include your name.
+1. Add a `teleop_exit` method that prints `Teleop is over!`:
+   `def teleop_exit(self) -> None:`.
 1. Run the simulator, then commit and push `robot.py`, `pyproject.toml`
    and `.gitignore` on your branch. Also commit `uv.lock` and
    `.python-version`, and check that `.venv` is **not** in the list of

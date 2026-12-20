@@ -4,7 +4,7 @@ In this tutorial you will install the tools you need to write and run Python pro
 
 ## Goal
 
-By the end you will have Git, VS Code and Python 3.14 working on your laptop, with Python installed by **uv**.
+By the end you will have Git, VS Code and Python 3.15 working on your laptop, with Python installed by **uv**.
 
 ## Prerequisites
 
@@ -96,29 +96,29 @@ Close the terminal, open a **new** one and run `uv --version` again. If the comm
 
 > **Already have uv?** Run `uv self update` once at the start of the season to get the latest version.
 
-### 3.2 Install Python 3.14 with uv
+### 3.2 Install Python 3.15 with uv
 
 #### Check it
 
 ```bash
-uv python find 3.14
+uv python find 3.15
 ```
 
-If it prints the path to a Python 3.14 program, you're done. Go to the [Challenge](#challenge).
+If it prints the path to a Python 3.15 program, you're done. Go to the [Challenge](#challenge).
 
 #### Install it
 
 ```bash
-uv python install 3.14
+uv python install 3.15
 ```
 
-uv downloads its own copy of Python 3.14. It doesn't change any other Python already on the laptop, and you don't need the python.org installer.
+uv downloads its own copy of Python 3.15. It doesn't change any other Python already on the laptop, and you don't need the python.org installer.
 
 ***
 
-## Why Python 3.14?
+## Why Python 3.15?
 
-The robot tools (RobotPy) only work with certain Python versions, and the robot itself runs Python 3.14. Using the same version from the start means you won't have to change it later.
+The robot tools (RobotPy) only work with certain Python versions, and the robot itself runs Python 3.15 (with the RobotPy 2027 version these tutorials use). Using the same version from the start means you won't have to change it later.
 
 ***
 
@@ -139,7 +139,7 @@ Show a mentor or captain a terminal that has the output of these commands.
 git --version
 code --version
 uv --version
-uv python find 3.14
+uv python find 3.15
 ```
 
 **Next:** [Clone and Branch](../02_HowToBeginProgramming/00_CloneAndBranch/cloneAndBranch.md), to get your own copy of this project and your own branch. Then start [How to Begin Programming](../02_HowToBeginProgramming/README.md).

@@ -1,10 +1,10 @@
-# 6. Debugging 2026 Robot Code
+# 6. Debugging 2027 Robot Code
 
 The [debugger tutorial](../../02_HowToBeginProgramming/7.%20Debugger/debugger.md) showed you breakpoints and stepping through a normal Python file. Robot code is a little different: you don't run `robot.py` directly, you run `robotpy sim`. In this tutorial you will set up VS Code so the debugger can pause robot code while the simulator is running.
 
 ## Goal
 
-By the end you will be able to press **F5** to start the simulator in the debugger, stop on a breakpoint inside `teleopPeriodic`, look at variables, and debug a test.
+By the end you will be able to press **F5** to start the simulator in the debugger, stop on a breakpoint inside `teleop_periodic`, look at variables, and debug a test.
 
 ## Prerequisites
 
@@ -66,7 +66,7 @@ What these settings mean:
 
 Use the controller robot from [Tutorial 4](../04_Simulator/simulator.md).
 
-1. Open `robot.py`. Click to the left of the line number on `self.motor.set(speed)` so a **red dot** appears.
+1. Open `robot.py`. Click to the left of the line number on `self.motor.set_throttle(speed)` so a **red dot** appears.
 1. At the top of **Run and Debug**, choose **RobotPy: Simulate** from the dropdown, then press the green play button (or press **F5**).
 1. The simulator opens like normal. Connect Keyboard 0 to Joystick[0] and click **Teleoperated**.
 1. VS Code jumps to the front and highlights the breakpoint line. The robot is paused!

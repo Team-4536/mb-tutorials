@@ -16,7 +16,19 @@ Outstanding work on the tutorials as of 2026-12-13 (v0.1.7), ready to copy into 
 | 8 | Match practice branch names | **Fixed in v0.1.12:** the `practice.py` files now say to copy them into `UserCode/yourName/pythonBasics/` instead of naming a branch | [02_HowToBeginProgramming](02_HowToBeginProgramming/README.md) |
 | 9 | Update or remove the 2025 `RobotCode` example | It uses RobotPy 2025, and Tutorial 3 still has students read it | [RobotCode](RobotCode), [Tutorial 3](03_ProgrammingTheRobot/03_RobotLifecycle/robotLifecycle.md) |
 | 10 | Test the tutorials on a Windows laptop and a robot | Check the uv setup, VS Code debugging and deploying. So far only the main uv commands have been run, on Linux | All tutorials |
-| 11 | Move the tutorials to RobotPy 2027 | Do this after the 2026 season | [Programming the Robot](03_ProgrammingTheRobot/README.md) |
+| 11 | Update the tutorials for the final RobotPy 2027 release | **Moved to the `2027.0.0a8` pre-release in v0.1.15.** See [the checklist](#when-the-final-2027-release-comes-out) | [Programming the Robot](03_ProgrammingTheRobot/README.md) |
+
+## When the final 2027 release comes out
+
+The tutorials use the pre-release RobotPy `2027.0.0a8`. When the final release is out:
+
+- [ ] Change `2027.0.0a8` to the final version in Programming the Robot (README, Tutorials 1, 2 and 5, keyboard page) and in `UserCode/donn/robot/pyproject.toml`, then run `uv lock` there
+- [ ] Check which Python version the final release puts on the robot (`2027.0.0a8` uses 3.15) and change the tutorials if it differs
+- [ ] Run every code example and test again. Check names that are still changing, especially motor and controller methods
+- [ ] In the simulator, check the menus and the [keyboard page](03_ProgrammingTheRobot/04_Simulator/keyboardController.md) (axis and button numbers, **Map gamepad**, **Utility**)
+- [ ] With a SystemCore: check USB port, connecting, first deploy, and `--nc`
+- [ ] With the final FIRST Driver Station: check the steps in [Tutorial 7](03_ProgrammingTheRobot/07_DeployToRobot/deployToRobot.md)
+- [ ] Remove the pre-release warnings
 
 ## Subsystem tutorials (new)
 
@@ -62,7 +74,7 @@ Copy this checklist into each of those issues.
 
 #### 13. Create a subsystem starter project
 
-- Make a RobotPy 2026 project that uses the pattern from item 12. It should have the shared structure but no robot parts yet.
+- Make a RobotPy 2027 project that uses the pattern from item 12. It should have the shared structure but no robot parts yet.
 - Decide where the project goes, and how students copy it into their `UserCode` folder.
 - **Done when:** a student can copy it, start the simulator and pass the built-in tests, with the uv setup.
 

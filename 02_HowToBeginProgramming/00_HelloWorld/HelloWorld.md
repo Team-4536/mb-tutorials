@@ -25,15 +25,15 @@ Use **uv**, which you installed in [Laptop Setup](../../01_LaptopSetup/laptopSet
 
 | What it does | Command |
 | ------------ | ------- |
-| Checks the Python version | `uv run --python 3.14 python --version` |
-| Runs a program | `uv run --python 3.14 MyHelloWorld.py` |
+| Checks the Python version | `uv run --python 3.15 python --version` |
+| Runs a program | `uv run --python 3.15 MyHelloWorld.py` |
 
 ## Check that Python is installed correctly
 
 Type the "Checks the Python version" command into the new terminal. You should see something like this:
 
 ```text
-Python 3.14.7
+Python 3.15.2
 ```
 
 (The last number may be different, that's ok!)
@@ -51,7 +51,7 @@ If you see an error such as `not recognized` or `command not found`, check [Comm
 2. Type the "Runs a program" command.
 
    ```bash
-   uv run --python 3.14 MyHelloWorld.py
+   uv run --python 3.15 MyHelloWorld.py
    ```
 
    You should see:

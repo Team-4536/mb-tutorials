@@ -13,7 +13,7 @@ By the end you will be able to:
 * Set up a laptop with Git, VS Code, Python and the robot tools
 * Use Git and GitHub: clone a repository, make a branch, commit, push, and open a pull request
 * Write Python: variables, `if` statements, loops, functions, imports and the debugger
-* Write robot code with RobotPy: create a robot project, understand the robot lifecycle, run it in the simulator, test it, debug it, and deploy it to the robot
+* Write robot code for the 2027 SystemCore with RobotPy: create a robot project, understand the robot lifecycle, run it in the simulator, test it, debug it, and deploy it to the robot
 
 ## What is in this repository
 
