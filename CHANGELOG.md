@@ -4,7 +4,7 @@ All notable changes to the MinuteBots tutorials are recorded here.
 
 **How to update:** every merged change gets its own version. Bump the patch number (`0.1.0` → `0.1.1`) unless a mentor says otherwise, add a section at the top of this list, and put the version in the PR title (for example `v0.1.1: Fix typo in deploy tutorial`).
 
-## 0.1.15 (2026-12-20)
+## 0.1.16 (2026-12-20)
 
 ### Changed
 
@@ -17,11 +17,13 @@ All notable changes to the MinuteBots tutorials are recorded here.
 - The sample project in `UserCode/donn/robot` is on RobotPy 2027.
 - Fixed a broken link from The Robot Lifecycle to the `RobotCode` example.
 - Every folder now opens on a `README.md`. Each folder's main page was renamed to `README.md` (for example `laptopSetup.md` is now `01_LaptopSetup/README.md`), and links were updated.
+- Reset `Project Issues to Resolve.md` to list only the items that are not in the issues log yet.
 - Added `README.md` pages for `RobotCode`, `UserCode`, `images` and the code folders inside them.
 
 ### Still to check
 
-- The simulator window steps, deploying and the Driver Station steps have not been tried. See `Project Issues to Resolve.md`.
+- The simulator window steps, deploying and the Driver Station steps have not been tried (#60, #61).
+- Some screenshots still show old file and folder names. See `Project Issues to Resolve.md`.
 
 ## 0.1.14 (2026-12-17)
 
