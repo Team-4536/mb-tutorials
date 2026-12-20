@@ -1,5 +1,52 @@
 # Project Issues to Resolve
 
+## Issue cleanup recommendations (2026-12-20)
+
+These are proposals. Apart from [#58](https://github.com/Team-4536/mb-tutorials/issues/58), which is already closed, none of them has been carried out.
+
+There are 68 open issues in scope: 33 in `mb-tutorials` and 35 in `off-season-practice-problems` under [#16](https://github.com/Team-4536/mb-tutorials/issues/16). Following this list leaves about 30.
+
+### The tree under [#16](https://github.com/Team-4536/mb-tutorials/issues/16)
+
+| Parent | Sub-issues | Open | Closed |
+| ------ | ---------- | ---- | ------ |
+| [off-season #9](https://github.com/Team-4536/off-season-practice-problems/issues/9) How to Begin in Programming | 10 | 5 | 5 |
+| [off-season #11](https://github.com/Team-4536/off-season-practice-problems/issues/11) Understanding GitHub (includes [#26](https://github.com/Team-4536/mb-tutorials/issues/26)) | 12 | 12 | 0 |
+| [off-season #13](https://github.com/Team-4536/off-season-practice-problems/issues/13) Subsystems and Robot Structure | 6 | 6 | 0 |
+| [off-season #41](https://github.com/Team-4536/off-season-practice-problems/issues/41) Miscellaneous and Basic | 9 | 9 | 0 |
+
+### 1. Retire the [#16](https://github.com/Team-4536/mb-tutorials/issues/16) tree
+
+Coverage was judged from page headings, mostly on the RobotPy 2027 branch, so check each page before closing its issue.
+
+| Action | Issues | Covered by |
+| ------ | ------ | ---------- |
+| Close | [off-season #22](https://github.com/Team-4536/off-season-practice-problems/issues/22), [off-season #23](https://github.com/Team-4536/off-season-practice-problems/issues/23), [off-season #34](https://github.com/Team-4536/off-season-practice-problems/issues/34), [off-season #35](https://github.com/Team-4536/off-season-practice-problems/issues/35), [off-season #42](https://github.com/Team-4536/off-season-practice-problems/issues/42) | Laptop Setup |
+| Close | [off-season #21](https://github.com/Team-4536/off-season-practice-problems/issues/21), [off-season #24](https://github.com/Team-4536/off-season-practice-problems/issues/24), [off-season #25](https://github.com/Team-4536/off-season-practice-problems/issues/25), [off-season #27](https://github.com/Team-4536/off-season-practice-problems/issues/27), [off-season #30](https://github.com/Team-4536/off-season-practice-problems/issues/30), [off-season #53](https://github.com/Team-4536/off-season-practice-problems/issues/53) | Clone and Branch, and the GitHub page |
+| Close | [off-season #28](https://github.com/Team-4536/off-season-practice-problems/issues/28), [off-season #29](https://github.com/Team-4536/off-season-practice-problems/issues/29), [off-season #43](https://github.com/Team-4536/off-season-practice-problems/issues/43), [off-season #44](https://github.com/Team-4536/off-season-practice-problems/issues/44), [off-season #45](https://github.com/Team-4536/off-season-practice-problems/issues/45) | Programming the Robot, tutorials 3, 4 and 7 |
+| Close | [off-season #31](https://github.com/Team-4536/off-season-practice-problems/issues/31), [off-season #32](https://github.com/Team-4536/off-season-practice-problems/issues/32), [off-season #54](https://github.com/Team-4536/off-season-practice-problems/issues/54) | [#67](https://github.com/Team-4536/mb-tutorials/issues/67) and [#69](https://github.com/Team-4536/mb-tutorials/issues/69) |
+| Fold in | [off-season #33](https://github.com/Team-4536/off-season-practice-problems/issues/33), [off-season #51](https://github.com/Team-4536/off-season-practice-problems/issues/51) | [#55](https://github.com/Team-4536/mb-tutorials/issues/55) (imports) |
+| Fold in | [off-season #39](https://github.com/Team-4536/off-season-practice-problems/issues/39) | [#23](https://github.com/Team-4536/mb-tutorials/issues/23) (PhotonVision) |
+| Fold in | [off-season #40](https://github.com/Team-4536/off-season-practice-problems/issues/40) | [#34](https://github.com/Team-4536/mb-tutorials/issues/34) (Limelight) |
+| Move to `mb-tutorials` | [off-season #16](https://github.com/Team-4536/off-season-practice-problems/issues/16) with [off-season #47](https://github.com/Team-4536/off-season-practice-problems/issues/47) (classes and objects), [off-season #37](https://github.com/Team-4536/off-season-practice-problems/issues/37) (typing), [off-season #46](https://github.com/Team-4536/off-season-practice-problems/issues/46) (reading documentation), [off-season #36](https://github.com/Team-4536/off-season-practice-problems/issues/36) (NetworkTables), [off-season #38](https://github.com/Team-4536/off-season-practice-problems/issues/38) (autos), [off-season #20](https://github.com/Team-4536/off-season-practice-problems/issues/20) (GitHub account), [off-season #12](https://github.com/Team-4536/off-season-practice-problems/issues/12) (Pi Pico, if still wanted) | Not covered yet |
+
+Then close [off-season #9](https://github.com/Team-4536/off-season-practice-problems/issues/9), [off-season #11](https://github.com/Team-4536/off-season-practice-problems/issues/11), [off-season #13](https://github.com/Team-4536/off-season-practice-problems/issues/13), [off-season #41](https://github.com/Team-4536/off-season-practice-problems/issues/41) and [#16](https://github.com/Team-4536/mb-tutorials/issues/16).
+
+### 2. Tidy `mb-tutorials`
+
+- **Combine:** [#54](https://github.com/Team-4536/mb-tutorials/issues/54) into [#53](https://github.com/Team-4536/mb-tutorials/issues/53), [#35](https://github.com/Team-4536/mb-tutorials/issues/35) into [#30](https://github.com/Team-4536/mb-tutorials/issues/30), and [#59](https://github.com/Team-4536/mb-tutorials/issues/59) into [#67](https://github.com/Team-4536/mb-tutorials/issues/67).
+- **Cameras:** keep [#20](https://github.com/Team-4536/mb-tutorials/issues/20) as the one parent, with [#22](https://github.com/Team-4536/mb-tutorials/issues/22), [#23](https://github.com/Team-4536/mb-tutorials/issues/23) and [#34](https://github.com/Team-4536/mb-tutorials/issues/34). Close [#24](https://github.com/Team-4536/mb-tutorials/issues/24), fold [#33](https://github.com/Team-4536/mb-tutorials/issues/33) into [#23](https://github.com/Team-4536/mb-tutorials/issues/23), and fold [#32](https://github.com/Team-4536/mb-tutorials/issues/32) into [#20](https://github.com/Team-4536/mb-tutorials/issues/20).
+- **Move to the robot code repo:** [#22](https://github.com/Team-4536/mb-tutorials/issues/22), [#28](https://github.com/Team-4536/mb-tutorials/issues/28), [#30](https://github.com/Team-4536/mb-tutorials/issues/30) and [#31](https://github.com/Team-4536/mb-tutorials/issues/31).
+- **Rewrite:** [#57](https://github.com/Team-4536/mb-tutorials/issues/57) (remove the commented-out sample), [#61](https://github.com/Team-4536/mb-tutorials/issues/61) (final RobotPy 2027 release, with its checklist) and [#60](https://github.com/Team-4536/mb-tutorials/issues/60) (add the untried deploy steps).
+- **Keep as they are:** [#26](https://github.com/Team-4536/mb-tutorials/issues/26), [#55](https://github.com/Team-4536/mb-tutorials/issues/55), [#56](https://github.com/Team-4536/mb-tutorials/issues/56), [#62](https://github.com/Team-4536/mb-tutorials/issues/62) and [#67](https://github.com/Team-4536/mb-tutorials/issues/67) to [#77](https://github.com/Team-4536/mb-tutorials/issues/77). Add one parent, "Subsystem tutorials", for [#67](https://github.com/Team-4536/mb-tutorials/issues/67) to [#77](https://github.com/Team-4536/mb-tutorials/issues/77).
+
+### Before closing anything
+
+- Ask the assignees first, since some may have drafts in progress. When folding issues together, carry their names across.
+- `off-season-practice-problems` has 4 more open issues that are not under [#16](https://github.com/Team-4536/mb-tutorials/issues/16). They were not reviewed.
+
+## Earlier issue log
+
 Outstanding work on the tutorials as of 2026-12-13 (v0.1.7), ready to copy into the GitHub issues log. When an item is logged, add its issue number here.
 
 ## New items

@@ -10,6 +10,7 @@ All notable changes to the MinuteBots tutorials are recorded here.
 
 - `Project Issues to Resolve.md` now links every item to its GitHub issue (#53 to #62 and #67 to #77).
 - Updated the already-open list: #25 and #29 are closed.
+- Added recommendations for simplifying the issues at the top of that file.
 
 ## 0.1.14 (2026-12-17)
 
