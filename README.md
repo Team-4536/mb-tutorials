@@ -34,7 +34,7 @@ Follow these in order. Each tutorial has something to read, then a challenge or 
 * [Git Helper](Helpers/README.md): fetch, pull, rebase, branch, merge and pull requests, as a quick reference
 * [RobotCode](RobotCode): an example robot project that the tutorials read
 * [How to make a tutorial](how%20to%20make%20a%20tutorial.md): add your own tutorial, starting from the [blank tutorial](00_blankTutorial/README.md)
-* [Project Issues to Resolve](Project%20Issues%20to%20Resolve.md): known problems and planned tutorials
+* [Project Issues to Resolve](Project%20Issues%20to%20Resolve.md): known problems not yet in the issues log
 * [Changelog](CHANGELOG.md): what has changed in these tutorials
 
 ## How the team works with this repository
