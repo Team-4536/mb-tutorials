@@ -22,6 +22,8 @@ You should have finished [Laptop Setup](../01_LaptopSetup/README.md) (Git, VS Co
 | 6 | [Debugging Robot Code](06_DebuggingRobotCode/README.md) | Pause robot code with breakpoints while the simulator is running |
 | 7 | [Deploying to the Robot](07_DeployToRobot/README.md) | Deploy your code to the SystemCore and drive with the FIRST Driver Station |
 
+Coming from 2026? The [2026 → 2027 Name Cheat Sheet](cheatSheet2026to2027.md) lists the new names.
+
 Extra: [PhotonVision](PhotonVision/README.md) covers setting up the robot's vision computer (this one isn't finished yet).
 
 ## Quick command cheat sheet

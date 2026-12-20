@@ -19,6 +19,7 @@ All notable changes to the MinuteBots tutorials are recorded here.
 - Every folder now opens on a `README.md`. Each folder's main page was renamed to `README.md` (for example `laptopSetup.md` is now `01_LaptopSetup/README.md`), and links were updated.
 - Reset `Project Issues to Resolve.md` to list only the items that are not in the issues log yet.
 - Added `README.md` pages for `RobotCode`, `UserCode`, `images` and the code folders inside them.
+- Added a [2026 → 2027 Name Cheat Sheet](03_ProgrammingTheRobot/cheatSheet2026to2027.md), linked from Programming the Robot.
 
 ### Still to check
 
