@@ -24,19 +24,19 @@ Outstanding work on the tutorials as of 2026-12-13 (v0.1.7), ready to copy into 
 
 Do items 12 to 14 first, in order. After that, different people can take items 15 to 20 at the same time, as long as the items listed under "Needs" are done.
 
-| # | Suggested issue title | Main new idea | Needs |
-| --- | ----------------------- | --------------- | ------- |
-| 12 | Choose the subsystem pattern the tutorials will teach | Match our real robot code | - |
-| 13 | Create a subsystem starter project | Project layout | 12 |
-| 14 | Write the first subsystem tutorial: intake | What a subsystem is; one motor | 13 |
-| 15 | Write the indexer subsystem tutorial | Reading a sensor | 14 |
-| 16 | Write the drive subsystem tutorial | Several motors working together | 14 |
-| 17 | Write the shooter subsystem tutorial | Holding a speed | 14 |
-| 18 | Write the turret subsystem tutorial | Moving to an angle, with limits | 14 |
-| 19 | Write the climber subsystem tutorial | Safety limits | 14 |
-| 20 | Write the vision subsystem tutorial | Using camera data | 14, and 5 for real cameras |
-| 21 | Write the "subsystems working together" tutorial | Coordinating subsystems | 15, 17 |
-| 22 | Write the "work on OUR robot" tutorial | Changing the real robot code | 14 |
+| # | Suggested issue title | Main new idea | Needs | Issue |
+| --- | ----------------------- | --------------- | ------- | ------- |
+| 12 | Choose the subsystem pattern the tutorials will teach | Match our real robot code | - | [67](https://github.com/Team-4536/mb-tutorials/issues/67) |
+| 13 | Create a subsystem starter project | Project layout | 12 | [68](https://github.com/Team-4536/mb-tutorials/issues/68) |
+| 14 | Write the first subsystem tutorial: intake | What a subsystem is; one motor | 13 | [69](https://github.com/Team-4536/mb-tutorials/issues/69) |
+| 15 | Write the indexer subsystem tutorial | Reading a sensor | 14 | [70](https://github.com/Team-4536/mb-tutorials/issues/70) |
+| 16 | Write the drive subsystem tutorial | Several motors working together | 14 | [71](https://github.com/Team-4536/mb-tutorials/issues/71) |
+| 17 | Write the shooter subsystem tutorial | Holding a speed | 14 | [72](https://github.com/Team-4536/mb-tutorials/issues/72) |
+| 18 | Write the turret subsystem tutorial | Moving to an angle, with limits | 14 | [73](https://github.com/Team-4536/mb-tutorials/issues/73) |
+| 19 | Write the climber subsystem tutorial | Safety limits | 14 | [74](https://github.com/Team-4536/mb-tutorials/issues/74) |
+| 20 | Write the vision subsystem tutorial | Using camera data | 14, and 5 for real cameras | [75](https://github.com/Team-4536/mb-tutorials/issues/75) |
+| 21 | Write the "subsystems working together" tutorial | Coordinating subsystems | 15, 17 | [76](https://github.com/Team-4536/mb-tutorials/issues/76) |
+| 22 | Write the "work on OUR robot" tutorial | Changing the real robot code | 14 | [77](https://github.com/Team-4536/mb-tutorials/issues/77) |
 
 ### Every subsystem tutorial (items 14 to 20) is done when
 
@@ -128,8 +128,8 @@ Copy this checklist into each of those issues.
 
 | Issue | Status |
 | ------- | -------- |
-| #23 finish photonvision tutorial, #33 photonvision | Both cover PhotonVision. Use one of them for item 5 |
-| #29 Teach Use of the Python Debugger in VSCode | A [tutorial](02_HowToBeginProgramming/7.%20Debugger/debugger.md) exists. Check it against the issue, then close |
-| #25 how to create tutorials | A [tutorial](how%20to%20make%20a%20tutorial.md) exists. Check it against the issue (and item 1), then close |
-| #28 Write Tutorials for Making FRC Tests | [Tutorial 5](03_ProgrammingTheRobot/05_TestingRobotCode/testingRobotCode.md) covers the teaching part. The issue also asks for tests on FRC-2026 |
-| #26 how to log in and out of github | Not covered by any tutorial |
+| [#23](https://github.com/Team-4536/mb-tutorials/issues/23) finish photonvision tutorial, [#33](https://github.com/Team-4536/mb-tutorials/issues/33) photonvision | Both cover PhotonVision. Use one of them for item 5 |
+| [#29](https://github.com/Team-4536/mb-tutorials/issues/29) Teach Use of the Python Debugger in VSCode | A [tutorial](02_HowToBeginProgramming/7.%20Debugger/debugger.md) exists. Issue is now closed |
+| [#25](https://github.com/Team-4536/mb-tutorials/issues/25) how to create tutorials | A [tutorial](how%20to%20make%20a%20tutorial.md) exists. Issue is now closed. Item 1 is tracked in [#62](https://github.com/Team-4536/mb-tutorials/issues/62) |
+| [#28](https://github.com/Team-4536/mb-tutorials/issues/28) Write Tutorials for Making FRC Tests | [Tutorial 5](03_ProgrammingTheRobot/05_TestingRobotCode/testingRobotCode.md) covers the teaching part. The issue also asks for tests on FRC-2026 |
+| [#26](https://github.com/Team-4536/mb-tutorials/issues/26) how to log in and out of github | Not covered by any tutorial |
