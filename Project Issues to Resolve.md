@@ -1,22 +1,69 @@
 # Project Issues to Resolve
 
+## Issue cleanup recommendations (2026-12-20)
+
+These are proposals. Apart from [#58](https://github.com/Team-4536/mb-tutorials/issues/58), which is already closed, none of them has been carried out.
+
+There are 68 open issues in scope: 33 in `mb-tutorials` and 35 in `off-season-practice-problems` under [#16](https://github.com/Team-4536/mb-tutorials/issues/16). Following this list leaves about 30.
+
+### The tree under [#16](https://github.com/Team-4536/mb-tutorials/issues/16)
+
+| Parent | Sub-issues | Open | Closed |
+| ------ | ---------- | ---- | ------ |
+| [off-season #9](https://github.com/Team-4536/off-season-practice-problems/issues/9) How to Begin in Programming | 10 | 5 | 5 |
+| [off-season #11](https://github.com/Team-4536/off-season-practice-problems/issues/11) Understanding GitHub (includes [#26](https://github.com/Team-4536/mb-tutorials/issues/26)) | 12 | 12 | 0 |
+| [off-season #13](https://github.com/Team-4536/off-season-practice-problems/issues/13) Subsystems and Robot Structure | 6 | 6 | 0 |
+| [off-season #41](https://github.com/Team-4536/off-season-practice-problems/issues/41) Miscellaneous and Basic | 9 | 9 | 0 |
+
+### 1. Retire the [#16](https://github.com/Team-4536/mb-tutorials/issues/16) tree
+
+Coverage was judged from page headings, mostly on the RobotPy 2027 branch, so check each page before closing its issue.
+
+| Action | Issues | Covered by |
+| ------ | ------ | ---------- |
+| Close | [off-season #22](https://github.com/Team-4536/off-season-practice-problems/issues/22), [off-season #23](https://github.com/Team-4536/off-season-practice-problems/issues/23), [off-season #34](https://github.com/Team-4536/off-season-practice-problems/issues/34), [off-season #35](https://github.com/Team-4536/off-season-practice-problems/issues/35), [off-season #42](https://github.com/Team-4536/off-season-practice-problems/issues/42) | Laptop Setup |
+| Close | [off-season #21](https://github.com/Team-4536/off-season-practice-problems/issues/21), [off-season #24](https://github.com/Team-4536/off-season-practice-problems/issues/24), [off-season #25](https://github.com/Team-4536/off-season-practice-problems/issues/25), [off-season #27](https://github.com/Team-4536/off-season-practice-problems/issues/27), [off-season #30](https://github.com/Team-4536/off-season-practice-problems/issues/30), [off-season #53](https://github.com/Team-4536/off-season-practice-problems/issues/53) | Clone and Branch, and the GitHub page |
+| Close | [off-season #28](https://github.com/Team-4536/off-season-practice-problems/issues/28), [off-season #29](https://github.com/Team-4536/off-season-practice-problems/issues/29), [off-season #43](https://github.com/Team-4536/off-season-practice-problems/issues/43), [off-season #44](https://github.com/Team-4536/off-season-practice-problems/issues/44), [off-season #45](https://github.com/Team-4536/off-season-practice-problems/issues/45) | Programming the Robot, tutorials 3, 4 and 7 |
+| Close | [off-season #31](https://github.com/Team-4536/off-season-practice-problems/issues/31), [off-season #32](https://github.com/Team-4536/off-season-practice-problems/issues/32), [off-season #54](https://github.com/Team-4536/off-season-practice-problems/issues/54) | [#67](https://github.com/Team-4536/mb-tutorials/issues/67) and [#69](https://github.com/Team-4536/mb-tutorials/issues/69) |
+| Fold in | [off-season #33](https://github.com/Team-4536/off-season-practice-problems/issues/33), [off-season #51](https://github.com/Team-4536/off-season-practice-problems/issues/51) | [#55](https://github.com/Team-4536/mb-tutorials/issues/55) (imports) |
+| Fold in | [off-season #39](https://github.com/Team-4536/off-season-practice-problems/issues/39) | [#23](https://github.com/Team-4536/mb-tutorials/issues/23) (PhotonVision) |
+| Fold in | [off-season #40](https://github.com/Team-4536/off-season-practice-problems/issues/40) | [#34](https://github.com/Team-4536/mb-tutorials/issues/34) (Limelight) |
+| Move to `mb-tutorials` | [off-season #16](https://github.com/Team-4536/off-season-practice-problems/issues/16) with [off-season #47](https://github.com/Team-4536/off-season-practice-problems/issues/47) (classes and objects), [off-season #37](https://github.com/Team-4536/off-season-practice-problems/issues/37) (typing), [off-season #46](https://github.com/Team-4536/off-season-practice-problems/issues/46) (reading documentation), [off-season #36](https://github.com/Team-4536/off-season-practice-problems/issues/36) (NetworkTables), [off-season #38](https://github.com/Team-4536/off-season-practice-problems/issues/38) (autos), [off-season #20](https://github.com/Team-4536/off-season-practice-problems/issues/20) (GitHub account), [off-season #12](https://github.com/Team-4536/off-season-practice-problems/issues/12) (Pi Pico, if still wanted) | Not covered yet |
+
+Then close [off-season #9](https://github.com/Team-4536/off-season-practice-problems/issues/9), [off-season #11](https://github.com/Team-4536/off-season-practice-problems/issues/11), [off-season #13](https://github.com/Team-4536/off-season-practice-problems/issues/13), [off-season #41](https://github.com/Team-4536/off-season-practice-problems/issues/41) and [#16](https://github.com/Team-4536/mb-tutorials/issues/16).
+
+### 2. Tidy `mb-tutorials`
+
+- **Combine:** [#54](https://github.com/Team-4536/mb-tutorials/issues/54) into [#53](https://github.com/Team-4536/mb-tutorials/issues/53), [#35](https://github.com/Team-4536/mb-tutorials/issues/35) into [#30](https://github.com/Team-4536/mb-tutorials/issues/30), and [#59](https://github.com/Team-4536/mb-tutorials/issues/59) into [#67](https://github.com/Team-4536/mb-tutorials/issues/67).
+- **Cameras:** keep [#20](https://github.com/Team-4536/mb-tutorials/issues/20) as the one parent, with [#23](https://github.com/Team-4536/mb-tutorials/issues/23) and [#34](https://github.com/Team-4536/mb-tutorials/issues/34) under it. Close [#24](https://github.com/Team-4536/mb-tutorials/issues/24), fold [#33](https://github.com/Team-4536/mb-tutorials/issues/33) into [#23](https://github.com/Team-4536/mb-tutorials/issues/23), and fold [#32](https://github.com/Team-4536/mb-tutorials/issues/32) into [#20](https://github.com/Team-4536/mb-tutorials/issues/20).
+- **Move to the robot code repo:** [#22](https://github.com/Team-4536/mb-tutorials/issues/22), [#28](https://github.com/Team-4536/mb-tutorials/issues/28), [#30](https://github.com/Team-4536/mb-tutorials/issues/30) and [#31](https://github.com/Team-4536/mb-tutorials/issues/31).
+- **Rewrite:** [#57](https://github.com/Team-4536/mb-tutorials/issues/57) (remove the commented-out sample), [#61](https://github.com/Team-4536/mb-tutorials/issues/61) (final RobotPy 2027 release, with its checklist) and [#60](https://github.com/Team-4536/mb-tutorials/issues/60) (add the untried deploy steps).
+- **Keep as they are:** [#26](https://github.com/Team-4536/mb-tutorials/issues/26), [#55](https://github.com/Team-4536/mb-tutorials/issues/55), [#56](https://github.com/Team-4536/mb-tutorials/issues/56), [#62](https://github.com/Team-4536/mb-tutorials/issues/62) and [#67](https://github.com/Team-4536/mb-tutorials/issues/67) to [#77](https://github.com/Team-4536/mb-tutorials/issues/77). Add one parent, "Subsystem tutorials", for [#67](https://github.com/Team-4536/mb-tutorials/issues/67) to [#77](https://github.com/Team-4536/mb-tutorials/issues/77).
+
+### Before closing anything
+
+- Ask the assignees first, since some may have drafts in progress. When folding issues together, carry their names across.
+- `off-season-practice-problems` has 4 more open issues that are not under [#16](https://github.com/Team-4536/mb-tutorials/issues/16). They were not reviewed.
+
+## Earlier issue log
+
 Outstanding work on the tutorials as of 2026-12-13 (v0.1.7), ready to copy into the GitHub issues log. When an item is logged, add its issue number here.
 
 ## New items
 
-| # | Suggested issue title | What's wrong | Where |
-| --- | ----------------------- | -------------- | ------- |
-| 1 | Fix "commit to main" in How to make a tutorial | It tells students to commit straight to `main`, against the branch steps everywhere else | [how to make a tutorial.md](how%20to%20make%20a%20tutorial.md) |
-| 2 | Fix the For Loops song example | It fails with `IndentationError` if copied, because it mixes tabs and spaces | [forLoops.md](02_HowToBeginProgramming/3.%20For%20Loops/forLoops.md) |
-| 3 | Fix For Loops prerequisites | It requires Functions, which are taught later | [forLoops.md](02_HowToBeginProgramming/3.%20For%20Loops/forLoops.md) |
-| 4 | Finish Import Statements | "How do I use them?" and the practice problems are empty | [importStatements.md](02_HowToBeginProgramming/6.%20Import%20Statements/importStatements.md) |
-| 5 | Finish PhotonVision (may already be covered by #23 or #33) | It stops mid-sentence at "Once you" | [photonVision.md](03_ProgrammingTheRobot/PhotonVision/photonVision.md) |
-| 6 | Finish Updating Laptops | The macOS section just says "TODO: fix" | [updatingLaptops.md](01_LaptopSetup/UpdatingLaptops/updatingLaptops.md) |
-| 7 | Fix the sample project `robot.py` | Every line is commented out, so there is no robot to run | [UserCode/donn/robot/robot.py](UserCode/donn/robot/robot.py) |
-| 8 | Match practice branch names | **Fixed in v0.1.12:** the `practice.py` files now say to copy them into `UserCode/yourName/pythonBasics/` instead of naming a branch | [02_HowToBeginProgramming](02_HowToBeginProgramming/README.md) |
-| 9 | Update or remove the 2025 `RobotCode` example | It uses RobotPy 2025, and Tutorial 3 still has students read it | [RobotCode](RobotCode), [Tutorial 3](03_ProgrammingTheRobot/03_RobotLifecycle/robotLifecycle.md) |
-| 10 | Test the tutorials on a Windows laptop and a robot | Check the uv setup, VS Code debugging and deploying. So far only the main uv commands have been run, on Linux | All tutorials |
-| 11 | Move the tutorials to RobotPy 2027 | Do this after the 2026 season | [Programming the Robot](03_ProgrammingTheRobot/README.md) |
+| # | Suggested issue title | What's wrong | Where | Issue |
+| --- | ----------------------- | -------------- | ------- | ------- |
+| 1 | Fix "commit to main" in How to make a tutorial | It tells students to commit straight to `main`, against the branch steps everywhere else | [how to make a tutorial.md](how%20to%20make%20a%20tutorial.md) | [62](https://github.com/Team-4536/mb-tutorials/issues/62) |
+| 2 | Fix the For Loops song example | It fails with `IndentationError` if copied, because it mixes tabs and spaces | [forLoops.md](02_HowToBeginProgramming/3.%20For%20Loops/forLoops.md) | [53](https://github.com/Team-4536/mb-tutorials/issues/53) |
+| 3 | Fix For Loops prerequisites | It requires Functions, which are taught later | [forLoops.md](02_HowToBeginProgramming/3.%20For%20Loops/forLoops.md) | [54](https://github.com/Team-4536/mb-tutorials/issues/54) |
+| 4 | Finish Import Statements | "How do I use them?" and the practice problems are empty | [importStatements.md](02_HowToBeginProgramming/6.%20Import%20Statements/importStatements.md) | [55](https://github.com/Team-4536/mb-tutorials/issues/55) |
+| 5 | Finish PhotonVision (may already be covered by #23, #24 or #33) | It stops mid-sentence at "Once you" | [photonVision.md](03_ProgrammingTheRobot/PhotonVision/photonVision.md) | [23](https://github.com/Team-4536/mb-tutorials/issues/23), [24](https://github.com/Team-4536/mb-tutorials/issues/24), [33](https://github.com/Team-4536/mb-tutorials/issues/33) |
+| 6 | Finish Updating Laptops | The macOS section just says "TODO: fix" | [updatingLaptops.md](01_LaptopSetup/UpdatingLaptops/updatingLaptops.md) | [56](https://github.com/Team-4536/mb-tutorials/issues/56) |
+| 7 | Fix the sample project `robot.py` | Every line is commented out, so there is no robot to run | [UserCode/donn/robot/robot.py](UserCode/donn/robot/robot.py) | [57](https://github.com/Team-4536/mb-tutorials/issues/57) |
+| 8 | Match practice branch names | **Fixed in v0.1.12:** the `practice.py` files now say to copy them into `UserCode/yourName/pythonBasics/` instead of naming a branch | [02_HowToBeginProgramming](02_HowToBeginProgramming/README.md) | [58](https://github.com/Team-4536/mb-tutorials/issues/58) |
+| 9 | Update or remove the 2025 `RobotCode` example | It uses RobotPy 2025, and Tutorial 3 still has students read it | [RobotCode](RobotCode), [Tutorial 3](03_ProgrammingTheRobot/03_RobotLifecycle/robotLifecycle.md) | [59](https://github.com/Team-4536/mb-tutorials/issues/59) |
+| 10 | Test the tutorials on a Windows laptop and a robot | Check the uv setup, VS Code debugging and deploying. So far only the main uv commands have been run, on Linux | All tutorials | [60](https://github.com/Team-4536/mb-tutorials/issues/60) |
+| 11 | Move the tutorials to RobotPy 2027 | Do this after the 2026 season | [Programming the Robot](03_ProgrammingTheRobot/README.md) | [61](https://github.com/Team-4536/mb-tutorials/issues/61) |
 
 ## Subsystem tutorials (new)
 
@@ -24,19 +71,19 @@ Outstanding work on the tutorials as of 2026-12-13 (v0.1.7), ready to copy into 
 
 Do items 12 to 14 first, in order. After that, different people can take items 15 to 20 at the same time, as long as the items listed under "Needs" are done.
 
-| # | Suggested issue title | Main new idea | Needs |
-| --- | ----------------------- | --------------- | ------- |
-| 12 | Choose the subsystem pattern the tutorials will teach | Match our real robot code | - |
-| 13 | Create a subsystem starter project | Project layout | 12 |
-| 14 | Write the first subsystem tutorial: intake | What a subsystem is; one motor | 13 |
-| 15 | Write the indexer subsystem tutorial | Reading a sensor | 14 |
-| 16 | Write the drive subsystem tutorial | Several motors working together | 14 |
-| 17 | Write the shooter subsystem tutorial | Holding a speed | 14 |
-| 18 | Write the turret subsystem tutorial | Moving to an angle, with limits | 14 |
-| 19 | Write the climber subsystem tutorial | Safety limits | 14 |
-| 20 | Write the vision subsystem tutorial | Using camera data | 14, and 5 for real cameras |
-| 21 | Write the "subsystems working together" tutorial | Coordinating subsystems | 15, 17 |
-| 22 | Write the "work on OUR robot" tutorial | Changing the real robot code | 14 |
+| # | Suggested issue title | Main new idea | Needs | Issue |
+| --- | ----------------------- | --------------- | ------- | ------- |
+| 12 | Choose the subsystem pattern the tutorials will teach | Match our real robot code | - | [67](https://github.com/Team-4536/mb-tutorials/issues/67) |
+| 13 | Create a subsystem starter project | Project layout | 12 | [68](https://github.com/Team-4536/mb-tutorials/issues/68) |
+| 14 | Write the first subsystem tutorial: intake | What a subsystem is; one motor | 13 | [69](https://github.com/Team-4536/mb-tutorials/issues/69) |
+| 15 | Write the indexer subsystem tutorial | Reading a sensor | 14 | [70](https://github.com/Team-4536/mb-tutorials/issues/70) |
+| 16 | Write the drive subsystem tutorial | Several motors working together | 14 | [71](https://github.com/Team-4536/mb-tutorials/issues/71) |
+| 17 | Write the shooter subsystem tutorial | Holding a speed | 14 | [72](https://github.com/Team-4536/mb-tutorials/issues/72) |
+| 18 | Write the turret subsystem tutorial | Moving to an angle, with limits | 14 | [73](https://github.com/Team-4536/mb-tutorials/issues/73) |
+| 19 | Write the climber subsystem tutorial | Safety limits | 14 | [74](https://github.com/Team-4536/mb-tutorials/issues/74) |
+| 20 | Write the vision subsystem tutorial | Using camera data | 14, and 5 for real cameras | [75](https://github.com/Team-4536/mb-tutorials/issues/75) |
+| 21 | Write the "subsystems working together" tutorial | Coordinating subsystems | 15, 17 | [76](https://github.com/Team-4536/mb-tutorials/issues/76) |
+| 22 | Write the "work on OUR robot" tutorial | Changing the real robot code | 14 | [77](https://github.com/Team-4536/mb-tutorials/issues/77) |
 
 ### Every subsystem tutorial (items 14 to 20) is done when
 
@@ -128,8 +175,8 @@ Copy this checklist into each of those issues.
 
 | Issue | Status |
 | ------- | -------- |
-| #23 finish photonvision tutorial, #33 photonvision | Both cover PhotonVision. Use one of them for item 5 |
-| #29 Teach Use of the Python Debugger in VSCode | A [tutorial](02_HowToBeginProgramming/7.%20Debugger/debugger.md) exists. Check it against the issue, then close |
-| #25 how to create tutorials | A [tutorial](how%20to%20make%20a%20tutorial.md) exists. Check it against the issue (and item 1), then close |
-| #28 Write Tutorials for Making FRC Tests | [Tutorial 5](03_ProgrammingTheRobot/05_TestingRobotCode/testingRobotCode.md) covers the teaching part. The issue also asks for tests on FRC-2026 |
-| #26 how to log in and out of github | Not covered by any tutorial |
+| [#23](https://github.com/Team-4536/mb-tutorials/issues/23) finish photonvision tutorial, [#33](https://github.com/Team-4536/mb-tutorials/issues/33) photonvision | Both cover PhotonVision. Use one of them for item 5 |
+| [#29](https://github.com/Team-4536/mb-tutorials/issues/29) Teach Use of the Python Debugger in VSCode | A [tutorial](02_HowToBeginProgramming/7.%20Debugger/debugger.md) exists. Issue is now closed |
+| [#25](https://github.com/Team-4536/mb-tutorials/issues/25) how to create tutorials | A [tutorial](how%20to%20make%20a%20tutorial.md) exists. Issue is now closed. Item 1 is tracked in [#62](https://github.com/Team-4536/mb-tutorials/issues/62) |
+| [#28](https://github.com/Team-4536/mb-tutorials/issues/28) Write Tutorials for Making FRC Tests | [Tutorial 5](03_ProgrammingTheRobot/05_TestingRobotCode/testingRobotCode.md) covers the teaching part. The issue also asks for tests on FRC-2026 |
+| [#26](https://github.com/Team-4536/mb-tutorials/issues/26) how to log in and out of github | Not covered by any tutorial |
